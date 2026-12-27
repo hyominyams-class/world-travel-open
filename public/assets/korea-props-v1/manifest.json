@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "id": "M-L01",
+      "slug": "reading-chair",
+      "url": "/assets/korea-props-v1/reading-chair.glb",
+      "triangles": 6133,
+      "bytes": 300692,
+      "heightOrExtent": 0.85,
+      "sha256": "8f5968ee706ca507478b0dc80b9e9d34c3bd07742a8d6ba4e5948fa6479e9e53"
+    },
+    {
+      "id": "M-L02a",
+      "slug": "square-cushion",
+      "url": "/assets/korea-props-v1/square-cushion.glb",
+      "triangles": 6247,
+      "bytes": 203776,
+      "heightOrExtent": 0.42,
+      "sha256": "6412915c98c30e17ce9b13f8a7702910ebb9241977eadaa6800966fbbd5ddc25"
+    },
+    {
+      "id": "M-L02b",
+      "slug": "lumbar-cushion",
+      "url": "/assets/korea-props-v1/lumbar-cushion.glb",
+      "triangles": 6256,
+      "bytes": 321388,
+      "heightOrExtent": 0.5,
+      "sha256": "0e0cb0a37e37cdf354e90818bd74bc92d35640b28e0ae6377583efedaf64140d"
+    },
+    {
+      "id": "M-L03",
+      "slug": "indoor-plant",
+      "url": "/assets/korea-props-v1/indoor-plant.glb",
+      "triangles": 6241,
+      "bytes": 391492,
+      "heightOrExtent": 1.15,
+      "sha256": "8be19a0554a2e9fda5bd0f8dd299f990df7d8855494f84adb8f92a12ce68379a"
+    },
+    {
+      "id": "M-C01a",
+      "slug": "salt-bread",
+      "url": "/assets/korea-props-v1/salt-bread.glb",
+      "triangles": 6270,
+      "bytes": 339216,
+      "heightOrExtent": 0.15,
+      "sha256": "1169ea383d65eee0148522dfabd10ecff98610cf0ac1138b2cb560e49ed63d19"
+    },
+    {
+      "id": "M-C01b",
+      "slug": "madeleine",
+      "url": "/assets/korea-props-v1/madeleine.glb",
+      "triangles": 6208,
+      "bytes": 317244,
+      "heightOrExtent": 0.085,
+      "sha256": "be8337bcb126e37829c0403a71670466eae532f66961ceda780efbc66b2cd9ef"
+    },
+    {
+      "id": "M-C02",
+      "slug": "ceramic-vase",
+      "url": "/assets/korea-props-v1/ceramic-vase.glb",
+      "triangles": 6286,
+      "bytes": 185112,
+      "heightOrExtent": 0.2,
+      "sha256": "c3dc18926379df217efcbb346390d3401d15097e6fb1c5fdb0821714a0861fa4"
+    },
+    {
+      "id": "M-X01",
+      "slug": "umbrella-basket",
+      "url": "/assets/korea-props-v1/umbrella-basket.glb",
+      "triangles": 3823,
+      "bytes": 383636,
+      "heightOrExtent": 0.48,
+      "sha256": "4314b7e787af2b3bcdda5780c3b5b1a72542b245b676bf41940fa7cb8b95294e"
+    },
+    {
+      "id": "M-N01",
+      "slug": "hero-pine",
+      "url": "/assets/korea-props-v1/hero-pine.glb",
+      "triangles": 6961,
+      "bytes": 488288,
+      "heightOrExtent": 5,
+      "lodUrl": "/assets/korea-props-v1/hero-pine-lod.glb",
+      "sha256": "f65f9c8ce15be4c6ec6a50cc5c85fec96c1a55c4e59f7468e0487e3b1f6b132f"
+    },
+    {
+      "id": "M-N02",
+      "slug": "hero-deciduous",
+      "url": "/assets/korea-props-v1/hero-deciduous.glb",
+      "triangles": 10135,
+      "bytes": 409376,
+      "heightOrExtent": 4.5,
+      "lodUrl": "/assets/korea-props-v1/hero-deciduous-lod.glb",
+      "sha256": "31dc5e7bc219cd50b84c8114b405b7ec2bba7baf21101d2ddb636a2261eb4a12"
+    },
+    {
+      "id": "M-N03",
+      "slug": "low-shrub",
+      "url": "/assets/korea-props-v1/low-shrub.glb",
+      "triangles": 3014,
+      "bytes": 268912,
+      "heightOrExtent": 0.75,
+      "lodUrl": "/assets/korea-props-v1/low-shrub-lod.glb",
+      "sha256": "c6d84616b884cb3c5ca2025ef10140ae893ae746b2aeec2a86807957d1f8907d"
+    },
+    {
+      "id": "M-N04a",
+      "slug": "granite-rock-a",
+      "url": "/assets/korea-props-v1/granite-rock-a.glb",
+      "triangles": 6289,
+      "bytes": 502664,
+      "heightOrExtent": 0.8,
+      "sha256": "9d0ac0e68be2d06305263263b7f036ada997663e0bd2760af65c999c8c6bc684"
+    },
+    {
+      "id": "M-N04b",
+      "slug": "granite-rock-b",
+      "url": "/assets/korea-props-v1/granite-rock-b.glb",
+      "triangles": 6252,
+      "bytes": 574516,
+      "heightOrExtent": 0.65,
+      "sha256": "70426485b902ff0166b9251de346ec5c890f835c78ed317a2d67b5a147d26f28"
+    }
+  ]
+}

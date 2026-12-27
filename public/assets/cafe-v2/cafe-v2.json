@@ -1,0 +1,260 @@
+{
+  "schemaVersion": 1,
+  "id": "cafe",
+  "name": "산책 카페",
+  "glb": "/assets/cafe-v2/cafe-v2.glb",
+  "floorY": 0.005,
+  "walkBounds": {
+    "minX": -3.65,
+    "maxX": 3.15,
+    "minZ": -4.65,
+    "maxZ": 4.9
+  },
+  "spawn": [
+    0,
+    1.655,
+    4.1
+  ],
+  "lookAt": [
+    -0.4,
+    1.3,
+    -1.5
+  ],
+  "spawns": {
+    "entrance": {
+      "position": [
+        0,
+        1.655,
+        4.1
+      ],
+      "lookAt": [
+        -0.4,
+        1.3,
+        -1.5
+      ]
+    }
+  },
+  "orbit": {
+    "target": [
+      0,
+      1.3,
+      0
+    ],
+    "alpha": 1.0,
+    "beta": 1.25,
+    "radius": 7
+  },
+  "colliders": [
+    {
+      "x": -3.52,
+      "z": -0.1,
+      "width": 0.58,
+      "depth": 6.75
+    },
+    {
+      "x": -3.1,
+      "z": 2.7,
+      "width": 0.42,
+      "depth": 0.42
+    },
+    {
+      "x": -3.1,
+      "z": 0.55,
+      "width": 0.42,
+      "depth": 0.42
+    },
+    {
+      "x": -3.1,
+      "z": -1.7,
+      "width": 0.42,
+      "depth": 0.42
+    },
+    {
+      "x": -1.1,
+      "z": -4.52,
+      "width": 4.95,
+      "depth": 0.9
+    },
+    {
+      "x": -2.3,
+      "z": -3.46,
+      "width": 0.7,
+      "depth": 0.67
+    },
+    {
+      "x": -2.3,
+      "z": -2.65,
+      "width": 0.49,
+      "depth": 0.52
+    },
+    {
+      "x": 0.25,
+      "z": -3.46,
+      "width": 0.7,
+      "depth": 0.67
+    },
+    {
+      "x": 0.25,
+      "z": -2.65,
+      "width": 0.49,
+      "depth": 0.52
+    },
+    {
+      "x": -0.95,
+      "z": 1.35,
+      "width": 0.7,
+      "depth": 0.67
+    },
+    {
+      "x": -0.95,
+      "z": 2.02,
+      "width": 0.49,
+      "depth": 0.52
+    },
+    {
+      "x": -0.95,
+      "z": 0.68,
+      "width": 0.49,
+      "depth": 0.52
+    },
+    {
+      "x": -0.95,
+      "z": -0.7,
+      "width": 0.7,
+      "depth": 0.67
+    },
+    {
+      "x": -0.95,
+      "z": -0.029999999999999916,
+      "width": 0.49,
+      "depth": 0.52
+    },
+    {
+      "x": -0.95,
+      "z": -1.37,
+      "width": 0.49,
+      "depth": 0.52
+    },
+    {
+      "x": 2.25,
+      "z": -0.7,
+      "width": 1.16,
+      "depth": 5.75
+    },
+    {
+      "x": -2.95,
+      "z": 3.95,
+      "width": 0.76,
+      "depth": 0.49
+    },
+    {
+      "x": 2.9,
+      "z": 3.89,
+      "width": 0.76,
+      "depth": 0.49
+    }
+  ],
+  "collisionPolygons": [],
+  "interactions": [
+    {
+      "id": "cafe-weather",
+      "label": "창밖 날씨와 실내 비교하기",
+      "position": [
+        -2.55,
+        0,
+        -1.65
+      ],
+      "radius": 1.9,
+      "action": "cafe-weather"
+    },
+    {
+      "id": "cafe-rest",
+      "label": "쉬고 물 보충하기",
+      "position": [
+        -2.45,
+        0,
+        3.4
+      ],
+      "radius": 1.6,
+      "action": "cafe-rest"
+    },
+    {
+      "id": "cafe-exit",
+      "label": "명동 가로로 나가기",
+      "position": [
+        0,
+        0,
+        4.3
+      ],
+      "radius": 1.2,
+      "targetZone": "myeongdong",
+      "targetSpawn": "from-cafe"
+    }
+  ],
+  "shelters": [
+    {
+      "id": "cafe-interior",
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "width": 8,
+      "depth": 10.2,
+      "rainBlock": 1,
+      "windBlock": 1,
+      "shade": 1,
+      "indoors": true
+    }
+  ],
+  "viewpoints": [
+    {
+      "id": "interior",
+      "label": "입구에서",
+      "position": [
+        0.25,
+        1.65,
+        3.7
+      ],
+      "target": [
+        -0.25,
+        1.42,
+        -1.3
+      ]
+    },
+    {
+      "id": "counter",
+      "label": "주문대 앞",
+      "position": [
+        -0.05,
+        1.65,
+        2.7
+      ],
+      "target": [
+        2.5,
+        1.18,
+        -1.25
+      ]
+    },
+    {
+      "id": "window",
+      "label": "창가에서",
+      "position": [
+        1.0,
+        1.65,
+        -2.15
+      ],
+      "target": [
+        -3.2,
+        1.25,
+        1.0
+      ]
+    }
+  ],
+  "source": {
+    "type": "research-led fictional cafe",
+    "referenceLedger": "data/processed/korean-cafe-reference-ledger.json",
+    "dimensions": "authored room 7.8x10m; equipment sized against manufacturer data",
+    "visualReview": "v2 first proof, not user approved"
+  }
+}

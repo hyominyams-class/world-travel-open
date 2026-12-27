@@ -1,0 +1,517 @@
+{
+  "schemaVersion": 1,
+  "id": "seoul-scenery-kit-v1",
+  "units": "metres",
+  "assets": [
+    {
+      "id": "park-bench",
+      "name": {
+        "ko": "목재 공원 벤치",
+        "en": "Timber park bench",
+        "es": "Banco de parque"
+      },
+      "glb": "/assets/scenery-kit-v1/park-bench.glb",
+      "blend": "assets-src/blender/scenery-kit-v1/park-bench.blend",
+      "preview": "/assets/scenery-kit-v1/previews/park-bench.png",
+      "boundsBlender": {
+        "min": [
+          -0.9300000071525574,
+          -0.26499998569488525,
+          0.0
+        ],
+        "max": [
+          0.9300000071525574,
+          0.32006436586380005,
+          0.9061078429222107
+        ]
+      },
+      "dimensionsM": [
+        1.8600000143051147,
+        0.5850643515586853,
+        0.9061078429222107
+      ],
+      "triangles": 8340,
+      "drawBatches": 3,
+      "bytes": 4394980,
+      "sha256": "4b6773a135b9cc22efa58529c1004904c6f246078fd99ecaab615f8bc20e2988",
+      "status": "standalone authored asset; not placed in game maps",
+      "lod": "LOD0 only; scene-level LOD and collider integration pending"
+    },
+    {
+      "id": "backless-bench",
+      "name": {
+        "ko": "등받이 없는 벤치",
+        "en": "Backless bench",
+        "es": "Banco sin respaldo"
+      },
+      "glb": "/assets/scenery-kit-v1/backless-bench.glb",
+      "blend": "assets-src/blender/scenery-kit-v1/backless-bench.blend",
+      "preview": "/assets/scenery-kit-v1/previews/backless-bench.png",
+      "boundsBlender": {
+        "min": [
+          -0.7599999904632568,
+          -0.26499998569488525,
+          0.0
+        ],
+        "max": [
+          0.7599999904632568,
+          0.26499998569488525,
+          0.4889499843120575
+        ]
+      },
+      "dimensionsM": [
+        1.5199999809265137,
+        0.5299999713897705,
+        0.4889499843120575
+      ],
+      "triangles": 5908,
+      "drawBatches": 3,
+      "bytes": 4182068,
+      "sha256": "8a1851fcfd615b9964c7c82e48997e5e36b068dfa5e4224227d914f4494209e6",
+      "status": "standalone authored asset; not placed in game maps",
+      "lod": "LOD0 only; scene-level LOD and collider integration pending"
+    },
+    {
+      "id": "fan-leaf-tree",
+      "name": {
+        "ko": "부채잎 가로수",
+        "en": "Fan-leaf street tree",
+        "es": "Árbol de hojas de abanico"
+      },
+      "glb": "/assets/scenery-kit-v1/fan-leaf-tree.glb",
+      "blend": "assets-src/blender/scenery-kit-v1/fan-leaf-tree.blend",
+      "preview": "/assets/scenery-kit-v1/previews/fan-leaf-tree.png",
+      "boundsBlender": {
+        "min": [
+          -2.2307286262512207,
+          -1.9772077798843384,
+          -0.004025845788419247
+        ],
+        "max": [
+          2.2500040531158447,
+          2.09024977684021,
+          5.891834259033203
+        ]
+      },
+      "dimensionsM": [
+        4.4807329177856445,
+        4.067457675933838,
+        5.895860195159912
+      ],
+      "triangles": 36864,
+      "drawBatches": 2,
+      "bytes": 8050488,
+      "sha256": "46d5f096e57f37df13a0e60bffe11ba86bd66a1889b17debefa34dadea4a645f",
+      "status": "standalone authored asset; not placed in game maps",
+      "lod": "LOD0 only; scene-level LOD and collider integration pending"
+    },
+    {
+      "id": "multi-stem-tree",
+      "name": {
+        "ko": "다간형 정원수",
+        "en": "Multi-stem garden tree",
+        "es": "Árbol de varios troncos"
+      },
+      "glb": "/assets/scenery-kit-v1/multi-stem-tree.glb",
+      "blend": "assets-src/blender/scenery-kit-v1/multi-stem-tree.blend",
+      "preview": "/assets/scenery-kit-v1/previews/multi-stem-tree.png",
+      "boundsBlender": {
+        "min": [
+          -2.0168707370758057,
+          -2.1661040782928467,
+          -0.004047471098601818
+        ],
+        "max": [
+          1.941245198249817,
+          1.92794930934906,
+          4.6147003173828125
+        ]
+      },
+      "dimensionsM": [
+        3.958116054534912,
+        4.094053268432617,
+        4.618747711181641
+      ],
+      "triangles": 97656,
+      "drawBatches": 2,
+      "bytes": 12631660,
+      "sha256": "ab9dc45cfdf571fc705f9d2aac216b2887a249c50f23bdb3117dc9ee57908810",
+      "status": "standalone authored asset; not placed in game maps",
+      "lod": "LOD0 only; scene-level LOD and collider integration pending"
+    },
+    {
+      "id": "evergreen-shrub",
+      "name": {
+        "ko": "상록 관목",
+        "en": "Evergreen shrub",
+        "es": "Arbusto perenne"
+      },
+      "glb": "/assets/scenery-kit-v1/evergreen-shrub.glb",
+      "blend": "assets-src/blender/scenery-kit-v1/evergreen-shrub.blend",
+      "preview": "/assets/scenery-kit-v1/previews/evergreen-shrub.png",
+      "boundsBlender": {
+        "min": [
+          -0.4825533926486969,
+          -0.33325424790382385,
+          -0.005153195466846228
+        ],
+        "max": [
+          0.3866043984889984,
+          0.4929182231426239,
+          0.8302129507064819
+        ]
+      },
+      "dimensionsM": [
+        0.8691577911376953,
+        0.8261724710464478,
+        0.8353661298751831
+      ],
+      "triangles": 26160,
+      "drawBatches": 2,
+      "bytes": 7399140,
+      "sha256": "9821d003efb1e625194dbd6d497599dd9728b90b4fa27b6c13d3cad045b95d02",
+      "status": "standalone authored asset; not placed in game maps",
+      "lod": "LOD0 only; scene-level LOD and collider integration pending"
+    },
+    {
+      "id": "ornamental-grass",
+      "name": {
+        "ko": "장식풀 군락",
+        "en": "Ornamental grasses",
+        "es": "Gramíneas ornamentales"
+      },
+      "glb": "/assets/scenery-kit-v1/ornamental-grass.glb",
+      "blend": "assets-src/blender/scenery-kit-v1/ornamental-grass.blend",
+      "preview": "/assets/scenery-kit-v1/previews/ornamental-grass.png",
+      "boundsBlender": {
+        "min": [
+          -0.5793408155441284,
+          -0.6336196064949036,
+          -0.01176327746361494
+        ],
+        "max": [
+          0.5619845390319824,
+          0.5441939830780029,
+          1.0115022659301758
+        ]
+      },
+      "dimensionsM": [
+        1.1413253545761108,
+        1.1778135299682617,
+        1.0232656002044678
+      ],
+      "triangles": 48650,
+      "drawBatches": 2,
+      "bytes": 3115636,
+      "sha256": "f8fc27ba87565b0da192aa94e8d51635cdb3d28c2f0ff16c9abb70e23c4f9171",
+      "status": "standalone authored asset; not placed in game maps",
+      "lod": "LOD0 only; scene-level LOD and collider integration pending"
+    },
+    {
+      "id": "turf-patch",
+      "name": {
+        "ko": "입체 잔디 패치",
+        "en": "Detailed turf patch",
+        "es": "Parche de césped"
+      },
+      "glb": "/assets/scenery-kit-v1/turf-patch.glb",
+      "blend": "assets-src/blender/scenery-kit-v1/turf-patch.blend",
+      "preview": "/assets/scenery-kit-v1/previews/turf-patch.png",
+      "boundsBlender": {
+        "min": [
+          -1.0089415311813354,
+          -1.0090540647506714,
+          0.011003458872437477
+        ],
+        "max": [
+          1.0110759735107422,
+          1.008853554725647,
+          0.08365797251462936
+        ]
+      },
+      "dimensionsM": [
+        2.020017623901367,
+        2.0179076194763184,
+        0.07265451550483704
+      ],
+      "triangles": 45548,
+      "drawBatches": 2,
+      "bytes": 7530356,
+      "sha256": "9501b550f7bd2e6ffd956f11a706871a485181f9c00c42ca951fd5c05280c24a",
+      "status": "standalone authored asset; not placed in game maps",
+      "lod": "LOD0 only; scene-level LOD and collider integration pending"
+    },
+    {
+      "id": "granite-rocks",
+      "name": {
+        "ko": "자연석 군집",
+        "en": "Landscape rock cluster",
+        "es": "Grupo de rocas"
+      },
+      "glb": "/assets/scenery-kit-v1/granite-rocks.glb",
+      "blend": "assets-src/blender/scenery-kit-v1/granite-rocks.blend",
+      "preview": "/assets/scenery-kit-v1/previews/granite-rocks.png",
+      "boundsBlender": {
+        "min": [
+          -0.9899582266807556,
+          -0.6536564230918884,
+          0.0
+        ],
+        "max": [
+          0.9123580455780029,
+          0.5485563278198242,
+          0.9011829495429993
+        ]
+      },
+      "dimensionsM": [
+        1.9023163318634033,
+        1.2022128105163574,
+        0.9011829495429993
+      ],
+      "triangles": 960,
+      "drawBatches": 1,
+      "bytes": 4522416,
+      "sha256": "d9846cd60f61bbe6ffcc58660bc3c0561771ecc7fc766fa4ea66f041e2557375",
+      "status": "standalone authored asset; not placed in game maps",
+      "lod": "LOD0 only; scene-level LOD and collider integration pending"
+    },
+    {
+      "id": "planted-trough",
+      "name": {
+        "ko": "꽃과 관목 화단",
+        "en": "Planted stone trough",
+        "es": "Jardinera con flores"
+      },
+      "glb": "/assets/scenery-kit-v1/planted-trough.glb",
+      "blend": "assets-src/blender/scenery-kit-v1/planted-trough.blend",
+      "preview": "/assets/scenery-kit-v1/previews/planted-trough.png",
+      "boundsBlender": {
+        "min": [
+          -0.75,
+          -0.38499999046325684,
+          0.0
+        ],
+        "max": [
+          0.75,
+          0.38499999046325684,
+          1.098259687423706
+        ]
+      },
+      "dimensionsM": [
+        1.5,
+        0.7699999809265137,
+        1.098259687423706
+      ],
+      "triangles": 80420,
+      "drawBatches": 6,
+      "bytes": 14513972,
+      "sha256": "024474ad312f9022a1e6af02d5798ee9d75ecd08c9e806d645b0177f56616054",
+      "status": "standalone authored asset; not placed in game maps",
+      "lod": "LOD0 only; scene-level LOD and collider integration pending"
+    },
+    {
+      "id": "round-planter",
+      "name": {
+        "ko": "장식풀 원형 화분",
+        "en": "Round grass planter",
+        "es": "Maceta redonda"
+      },
+      "glb": "/assets/scenery-kit-v1/round-planter.glb",
+      "blend": "assets-src/blender/scenery-kit-v1/round-planter.blend",
+      "preview": "/assets/scenery-kit-v1/previews/round-planter.png",
+      "boundsBlender": {
+        "min": [
+          -0.39777499437332153,
+          -0.3972485065460205,
+          0.0
+        ],
+        "max": [
+          0.4081098139286041,
+          0.42434701323509216,
+          1.1288962364196777
+        ]
+      },
+      "dimensionsM": [
+        0.805884838104248,
+        0.8215955495834351,
+        1.1288962364196777
+      ],
+      "triangles": 51074,
+      "drawBatches": 5,
+      "bytes": 3274008,
+      "sha256": "e1cc52bfd291197ae954da37ee3230d17e97efc65c01995414e138b104d1a09b",
+      "status": "standalone authored asset; not placed in game maps",
+      "lod": "LOD0 only; scene-level LOD and collider integration pending"
+    },
+    {
+      "id": "park-light",
+      "name": {
+        "ko": "공원 가로등",
+        "en": "Park light",
+        "es": "Farola de parque"
+      },
+      "glb": "/assets/scenery-kit-v1/park-light.glb",
+      "blend": "assets-src/blender/scenery-kit-v1/park-light.blend",
+      "preview": "/assets/scenery-kit-v1/previews/park-light.png",
+      "boundsBlender": {
+        "min": [
+          -0.18000000715255737,
+          -0.18000000715255737,
+          0.0
+        ],
+        "max": [
+          0.9549999833106995,
+          0.18000000715255737,
+          3.5480000972747803
+        ]
+      },
+      "dimensionsM": [
+        1.1349999904632568,
+        0.36000001430511475,
+        3.5480000972747803
+      ],
+      "triangles": 3376,
+      "drawBatches": 4,
+      "bytes": 335588,
+      "sha256": "f430e705f997091b7786f2e5e7a1334cd0260e15e21d880de9074f77e720d566",
+      "status": "standalone authored asset; not placed in game maps",
+      "lod": "LOD0 only; scene-level LOD and collider integration pending"
+    },
+    {
+      "id": "bollard",
+      "name": {
+        "ko": "금속 볼라드",
+        "en": "Metal bollard",
+        "es": "Bolardo metálico"
+      },
+      "glb": "/assets/scenery-kit-v1/bollard.glb",
+      "blend": "assets-src/blender/scenery-kit-v1/bollard.blend",
+      "preview": "/assets/scenery-kit-v1/previews/bollard.png",
+      "boundsBlender": {
+        "min": [
+          -0.15000000596046448,
+          -0.15000000596046448,
+          0.0
+        ],
+        "max": [
+          0.15000000596046448,
+          0.15000000596046448,
+          0.871999979019165
+        ]
+      },
+      "dimensionsM": [
+        0.30000001192092896,
+        0.30000001192092896,
+        0.871999979019165
+      ],
+      "triangles": 2116,
+      "drawBatches": 2,
+      "bytes": 152024,
+      "sha256": "f643e7e9c467d12501dc5611e6835fc1730502debe9b56eb1b9269124559b763",
+      "status": "standalone authored asset; not placed in game maps",
+      "lod": "LOD0 only; scene-level LOD and collider integration pending"
+    },
+    {
+      "id": "litter-bin",
+      "name": {
+        "ko": "목재 가로 쓰레기통",
+        "en": "Timber litter bin",
+        "es": "Papelera de madera"
+      },
+      "glb": "/assets/scenery-kit-v1/litter-bin.glb",
+      "blend": "assets-src/blender/scenery-kit-v1/litter-bin.blend",
+      "preview": "/assets/scenery-kit-v1/previews/litter-bin.png",
+      "boundsBlender": {
+        "min": [
+          -0.29499998688697815,
+          -0.2849999964237213,
+          0.0
+        ],
+        "max": [
+          0.29499998688697815,
+          0.2849999964237213,
+          0.9925000071525574
+        ]
+      },
+      "dimensionsM": [
+        0.5899999737739563,
+        0.5699999928474426,
+        0.9925000071525574
+      ],
+      "triangles": 7324,
+      "drawBatches": 3,
+      "bytes": 4384516,
+      "sha256": "5773738bf95a2ced67194a3ad2502ba93fa288b9cc3c0e29f309e70204ac7373",
+      "status": "standalone authored asset; not placed in game maps",
+      "lod": "LOD0 only; scene-level LOD and collider integration pending"
+    },
+    {
+      "id": "heritage-window",
+      "name": {
+        "ko": "석재 창문 모듈",
+        "en": "Stone window module",
+        "es": "Módulo de ventana"
+      },
+      "glb": "/assets/scenery-kit-v1/heritage-window.glb",
+      "blend": "assets-src/blender/scenery-kit-v1/heritage-window.blend",
+      "preview": "/assets/scenery-kit-v1/previews/heritage-window.png",
+      "boundsBlender": {
+        "min": [
+          -1.0750000476837158,
+          -0.35500001907348633,
+          0.0650000050663948
+        ],
+        "max": [
+          1.0750000476837158,
+          0.20499999821186066,
+          2.7899999618530273
+        ]
+      },
+      "dimensionsM": [
+        2.1500000953674316,
+        0.5600000023841858,
+        2.7249999046325684
+      ],
+      "triangles": 8236,
+      "drawBatches": 7,
+      "bytes": 3798136,
+      "sha256": "199e62b0609746772c3cfad5f789eccd0047a6be7da6690411e31771e42ed12b",
+      "status": "standalone authored asset; not placed in game maps",
+      "lod": "LOD0 only; scene-level LOD and collider integration pending"
+    },
+    {
+      "id": "wall-clock",
+      "name": {
+        "ko": "청동 외벽 시계",
+        "en": "Bronze wall clock",
+        "es": "Reloj de pared de bronce"
+      },
+      "glb": "/assets/scenery-kit-v1/wall-clock.glb",
+      "blend": "assets-src/blender/scenery-kit-v1/wall-clock.blend",
+      "preview": "/assets/scenery-kit-v1/previews/wall-clock.png",
+      "boundsBlender": {
+        "min": [
+          -0.625,
+          -0.2224999964237213,
+          0.004999987315386534
+        ],
+        "max": [
+          0.625,
+          2.66639474943986e-08,
+          1.2549999952316284
+        ]
+      },
+      "dimensionsM": [
+        1.25,
+        0.2225000262260437,
+        1.25
+      ],
+      "triangles": 15140,
+      "drawBatches": 5,
+      "bytes": 1872136,
+      "sha256": "cdcf5419a60df6d2f5bcc3c9768d06af184eb223f775bc055d8eaee1e12dc6ba",
+      "status": "standalone authored asset; not placed in game maps",
+      "lod": "LOD0 only; scene-level LOD and collider integration pending"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "generator": "src/life/bakeOutdoorEnvironment.ts",
+  "attribution": "Project-authored procedural atmosphere; no external media",
+  "maps": [
+    {
+      "kind": "clear",
+      "bytes": 127905,
+      "size": 256,
+      "filterSamples": 4096,
+      "linear": true,
+      "invertZ": true,
+      "source": "Authored project atmosphere shader, frozen at 30 seconds; neutral lower hemisphere. No external HDR image.",
+      "path": "public/assets/environment/architecture/clear.env",
+      "sha256": "dc582c3312965e9d6cd904d6a879cf0490a73b806082d2aed3a79ddff88496d3"
+    },
+    {
+      "kind": "overcast",
+      "bytes": 195416,
+      "size": 256,
+      "filterSamples": 4096,
+      "linear": true,
+      "invertZ": true,
+      "source": "Authored project atmosphere shader, frozen at 30 seconds; neutral lower hemisphere. No external HDR image.",
+      "path": "public/assets/environment/architecture/overcast.env",
+      "sha256": "eb815516d8be4f9d06c39f22e62d1dc2cbf7ff0c53bf9ec410d0d3ec5184d8a3"
+    },
+    {
+      "kind": "night",
+      "bytes": 90510,
+      "size": 256,
+      "filterSamples": 4096,
+      "linear": true,
+      "invertZ": true,
+      "source": "Authored project atmosphere shader, frozen at 30 seconds; neutral lower hemisphere. No external HDR image.",
+      "path": "public/assets/environment/architecture/night.env",
+      "sha256": "98ed82cad860a7d963109d6bf2618efa30d9cc6a324a87220dd7a368f5700408"
+    }
+  ]
+}

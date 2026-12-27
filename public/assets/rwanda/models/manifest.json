@@ -1,0 +1,676 @@
+{
+  "version": 1,
+  "country": "rwanda",
+  "models": {
+    "kigali": {
+      "id": "kigali",
+      "url": "/assets/map-render-v1/rwanda-kigali-ktx2-3d55719a6f1c.glb",
+      "bytes": 1533396,
+      "sha256": "3d55719a6f1cd831f7babf44ab6fd8ba9b2ba4e934d4eb7cbe0d194dbb03f44f",
+      "source": "public/assets/rwanda/models/kigali-9a714af86f45.glb",
+      "sourceSha256": "9a714af86f4517f6b52fb87a2fae4ca00e76519d19b8c75efa2888af987bae34",
+      "beforeBytes": 18510428,
+      "accessorsExact": true,
+      "errors": 0,
+      "warnings": [
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+          "severity": 1,
+          "pointer": "/images/17/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+          "severity": 1,
+          "pointer": "/images/18/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+          "severity": 1,
+          "pointer": "/images/19/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+          "severity": 1,
+          "pointer": "/images/20/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+          "severity": 1,
+          "pointer": "/images/21/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+          "severity": 1,
+          "pointer": "/images/22/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+          "severity": 1,
+          "pointer": "/images/23/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+          "severity": 1,
+          "pointer": "/images/24/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+          "severity": 1,
+          "pointer": "/images/25/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+          "severity": 1,
+          "pointer": "/images/26/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+          "severity": 1,
+          "pointer": "/images/27/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+          "severity": 1,
+          "pointer": "/images/28/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+          "severity": 1,
+          "pointer": "/images/29/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+          "severity": 1,
+          "pointer": "/images/30/mimeType"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/17"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/18"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/19"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/20"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/21"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/22"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/23"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/24"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/25"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/26"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/27"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/28"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/29"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/30"
+        }
+      ],
+      "sharedTextures": [
+        "/assets/map-render-v1/72e25b9a031d182eb5c0208634c97194949b15fe255a595e1f8000a203d9b1b9.png",
+        "/assets/map-render-v1/77adaa4670f88cf8d84a7202ab9f5fe9b033ce6978715b6b2e0c16c067c56224.png",
+        "/assets/map-render-v1/a856aae18e302bd563bc86c1e7cec12364ba49fe7730fe2eb50ac28cba891492.png",
+        "/assets/map-render-v1/564067350e51fcf7f6d07da3d572317eb6ef3d07b41e28169e915f07a69dcfe6.png",
+        "/assets/map-render-v1/026ea3b3ea934fa2774204e94099c8def23ef6c244a153099d41bcc1de6952cc.png",
+        "/assets/map-render-v1/fcc419fe2dfbbdbf4b871a2d5436d0defe6ca01e332c4007c6e77d4d8a763414.png",
+        "/assets/map-render-v1/c57b3d80ad62f8c70df9800966ec60a1bc8a766588066b8181b7fe7d75f445b5.png",
+        "/assets/map-render-v1/c86b6da61fd3a13cb28290dc0f8cd1098a06d840d3234146e8824ae11cc1d54d.png",
+        "/assets/map-render-v1/1979cc085978b9b13877b084abd5c25aa263e1a68af1ce24dd5caff466ebb6ab.png",
+        "/assets/map-render-v1/a6d06f02264201dc3f3029e4ea9f3c93bcd01275179f92d3d54aebec4bbc7618.png",
+        "/assets/map-render-v1/34f3e7f358aec5b6c097ed65d74bdea0deb557ad5c75fef64d8f62d36ba08ba2.png",
+        "/assets/map-render-v1/3057cdd882ffcf5fc05e4956d32b9716007645439beb1149a7963299d722de50.png",
+        "/assets/map-render-v1/9a3b40296a0220f0aa3eae2160920a399d7363e6faeeff17810585ee13ddf9ea.png",
+        "/assets/map-render-v1/3fd4f0b94bb341e53e77bd69307979fe070916fa56d43ff93891eb6d52aab9f1.png",
+        "/assets/map-render-v1/fd4098930d891f7b3d6cedf7aa34283eb3062bbf0e736738b254d3d75c7d5cd1.png",
+        "/assets/map-render-v1/756acdc8f86928709e5d4b46767f1ba918afbf25ed73d8ab84c4d409c9fb8a6b.png",
+        "/assets/map-render-v1/3b922c5240c32f2e7420a46a27980e7d54b389dfd3fd39058c5a3b43dcab82ef.ktx2",
+        "/assets/map-render-v1/21cc530922f29b33cb44722a89d0cd7dfd4e3f6ad32d428e66e11ab7fc008e5a.ktx2",
+        "/assets/map-render-v1/025c3e57d814b40abfc9deacd559a13ec0964574d7fa8801b6569857bca0d1fa.ktx2",
+        "/assets/map-render-v1/8cea410d1ea9b60c2d97bb722f393e237a2371205159666e9b71cd9aae4ecda8.ktx2",
+        "/assets/map-render-v1/56cea326a5dbd17900c6b66ef0c153572ba8f47a7d44b902daae7d935c16ffbb.ktx2",
+        "/assets/map-render-v1/8a6106dcca02af79f75aff961da57d6c7289a18e36d0d9fe363a2227c5e484ed.ktx2",
+        "/assets/map-render-v1/23bae65b1918d792c87cde178ca7f80a0a9ebdf4f40defa8a179059ebdd4f4b9.ktx2",
+        "/assets/map-render-v1/b7c229063491600168fcb038a5315ffbb8f04badfe0d7d8de6059f7427b6f590.ktx2",
+        "/assets/map-render-v1/0db24a2fea7d01bf880315a05d0413d1e52a39ff29b7bd2fdbb10e6dcafd6620.ktx2",
+        "/assets/map-render-v1/27150570538cb840c545a4057bcd2b3d5cd73eb36cf2511c85f29a942825f373.ktx2",
+        "/assets/map-render-v1/62483d5087cc67f00453cd78ed04a70ca1c87dd0d4a99dbecfd9c5c6d6c36797.ktx2",
+        "/assets/map-render-v1/1d62ee923f2adbfe34bb63613abe072140c434be28c9444c0cc48a983a584833.ktx2",
+        "/assets/map-render-v1/426959c7882aff08d4cf5675fd5215736e923e85ed1a008f70a40be04fbff549.ktx2"
+      ],
+      "ktx2": {
+        "version": 1,
+        "sourceSha256": "9a714af86f4517f6b52fb87a2fae4ca00e76519d19b8c75efa2888af987bae34",
+        "originalPackedPath": "public/assets/rwanda/models/kigali-9a714af86f45.glb"
+      }
+    },
+    "musanze": {
+      "id": "musanze",
+      "url": "/assets/map-render-v1/rwanda-musanze-ktx2-7646cf72b3fb.glb",
+      "bytes": 1713468,
+      "sha256": "7646cf72b3fbb4c465c6322f5d1431100be09bd39c61da0c4f7b86a249bf5d10",
+      "source": "public/assets/rwanda/models/musanze-623d105ca108.glb",
+      "sourceSha256": "623d105ca108549ab88e0d674b787914896780e601651ac78c8762b5351422f5",
+      "beforeBytes": 18690608,
+      "accessorsExact": true,
+      "errors": 0,
+      "warnings": [
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+          "severity": 1,
+          "pointer": "/images/17/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+          "severity": 1,
+          "pointer": "/images/18/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+          "severity": 1,
+          "pointer": "/images/19/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+          "severity": 1,
+          "pointer": "/images/20/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+          "severity": 1,
+          "pointer": "/images/21/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+          "severity": 1,
+          "pointer": "/images/22/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+          "severity": 1,
+          "pointer": "/images/23/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+          "severity": 1,
+          "pointer": "/images/24/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+          "severity": 1,
+          "pointer": "/images/25/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+          "severity": 1,
+          "pointer": "/images/26/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+          "severity": 1,
+          "pointer": "/images/27/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+          "severity": 1,
+          "pointer": "/images/28/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+          "severity": 1,
+          "pointer": "/images/29/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+          "severity": 1,
+          "pointer": "/images/30/mimeType"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/17"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/18"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/19"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/20"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/21"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/22"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/23"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/24"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/25"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/26"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/27"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/28"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/29"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/30"
+        }
+      ],
+      "sharedTextures": [
+        "/assets/map-render-v1/72e25b9a031d182eb5c0208634c97194949b15fe255a595e1f8000a203d9b1b9.png",
+        "/assets/map-render-v1/77adaa4670f88cf8d84a7202ab9f5fe9b033ce6978715b6b2e0c16c067c56224.png",
+        "/assets/map-render-v1/a856aae18e302bd563bc86c1e7cec12364ba49fe7730fe2eb50ac28cba891492.png",
+        "/assets/map-render-v1/564067350e51fcf7f6d07da3d572317eb6ef3d07b41e28169e915f07a69dcfe6.png",
+        "/assets/map-render-v1/026ea3b3ea934fa2774204e94099c8def23ef6c244a153099d41bcc1de6952cc.png",
+        "/assets/map-render-v1/fcc419fe2dfbbdbf4b871a2d5436d0defe6ca01e332c4007c6e77d4d8a763414.png",
+        "/assets/map-render-v1/c57b3d80ad62f8c70df9800966ec60a1bc8a766588066b8181b7fe7d75f445b5.png",
+        "/assets/map-render-v1/c86b6da61fd3a13cb28290dc0f8cd1098a06d840d3234146e8824ae11cc1d54d.png",
+        "/assets/map-render-v1/1979cc085978b9b13877b084abd5c25aa263e1a68af1ce24dd5caff466ebb6ab.png",
+        "/assets/map-render-v1/a6d06f02264201dc3f3029e4ea9f3c93bcd01275179f92d3d54aebec4bbc7618.png",
+        "/assets/map-render-v1/34f3e7f358aec5b6c097ed65d74bdea0deb557ad5c75fef64d8f62d36ba08ba2.png",
+        "/assets/map-render-v1/3057cdd882ffcf5fc05e4956d32b9716007645439beb1149a7963299d722de50.png",
+        "/assets/map-render-v1/9a3b40296a0220f0aa3eae2160920a399d7363e6faeeff17810585ee13ddf9ea.png",
+        "/assets/map-render-v1/3fd4f0b94bb341e53e77bd69307979fe070916fa56d43ff93891eb6d52aab9f1.png",
+        "/assets/map-render-v1/fd4098930d891f7b3d6cedf7aa34283eb3062bbf0e736738b254d3d75c7d5cd1.png",
+        "/assets/map-render-v1/756acdc8f86928709e5d4b46767f1ba918afbf25ed73d8ab84c4d409c9fb8a6b.png",
+        "/assets/map-render-v1/3b922c5240c32f2e7420a46a27980e7d54b389dfd3fd39058c5a3b43dcab82ef.ktx2",
+        "/assets/map-render-v1/21cc530922f29b33cb44722a89d0cd7dfd4e3f6ad32d428e66e11ab7fc008e5a.ktx2",
+        "/assets/map-render-v1/025c3e57d814b40abfc9deacd559a13ec0964574d7fa8801b6569857bca0d1fa.ktx2",
+        "/assets/map-render-v1/8cea410d1ea9b60c2d97bb722f393e237a2371205159666e9b71cd9aae4ecda8.ktx2",
+        "/assets/map-render-v1/56cea326a5dbd17900c6b66ef0c153572ba8f47a7d44b902daae7d935c16ffbb.ktx2",
+        "/assets/map-render-v1/8a6106dcca02af79f75aff961da57d6c7289a18e36d0d9fe363a2227c5e484ed.ktx2",
+        "/assets/map-render-v1/23bae65b1918d792c87cde178ca7f80a0a9ebdf4f40defa8a179059ebdd4f4b9.ktx2",
+        "/assets/map-render-v1/b7c229063491600168fcb038a5315ffbb8f04badfe0d7d8de6059f7427b6f590.ktx2",
+        "/assets/map-render-v1/0db24a2fea7d01bf880315a05d0413d1e52a39ff29b7bd2fdbb10e6dcafd6620.ktx2",
+        "/assets/map-render-v1/27150570538cb840c545a4057bcd2b3d5cd73eb36cf2511c85f29a942825f373.ktx2",
+        "/assets/map-render-v1/62483d5087cc67f00453cd78ed04a70ca1c87dd0d4a99dbecfd9c5c6d6c36797.ktx2",
+        "/assets/map-render-v1/1d62ee923f2adbfe34bb63613abe072140c434be28c9444c0cc48a983a584833.ktx2",
+        "/assets/map-render-v1/426959c7882aff08d4cf5675fd5215736e923e85ed1a008f70a40be04fbff549.ktx2"
+      ],
+      "ktx2": {
+        "version": 1,
+        "sourceSha256": "623d105ca108549ab88e0d674b787914896780e601651ac78c8762b5351422f5",
+        "originalPackedPath": "public/assets/rwanda/models/musanze-623d105ca108.glb"
+      }
+    },
+    "kinigi": {
+      "id": "kinigi",
+      "url": "/assets/map-render-v1/rwanda-kinigi-ktx2-a0e0884c6f82.glb",
+      "bytes": 1387348,
+      "sha256": "a0e0884c6f82ff68cf1cce5230b736723af89a4880b58329105f1298fbd39eed",
+      "source": "public/assets/rwanda/models/kinigi-04e347779050.glb",
+      "sourceSha256": "04e347779050a067b513ce210c183c488d2a67f7bb4760da6ce4bf30cd9b98b5",
+      "beforeBytes": 18364652,
+      "accessorsExact": true,
+      "errors": 0,
+      "warnings": [
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+          "severity": 1,
+          "pointer": "/images/17/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+          "severity": 1,
+          "pointer": "/images/18/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+          "severity": 1,
+          "pointer": "/images/19/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+          "severity": 1,
+          "pointer": "/images/20/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+          "severity": 1,
+          "pointer": "/images/21/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+          "severity": 1,
+          "pointer": "/images/22/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+          "severity": 1,
+          "pointer": "/images/23/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+          "severity": 1,
+          "pointer": "/images/24/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+          "severity": 1,
+          "pointer": "/images/25/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+          "severity": 1,
+          "pointer": "/images/26/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+          "severity": 1,
+          "pointer": "/images/27/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+          "severity": 1,
+          "pointer": "/images/28/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+          "severity": 1,
+          "pointer": "/images/29/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+          "severity": 1,
+          "pointer": "/images/30/mimeType"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/17"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/18"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/19"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/20"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/21"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/22"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/23"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/24"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/25"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/26"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/27"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/28"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/29"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/30"
+        }
+      ],
+      "sharedTextures": [
+        "/assets/map-render-v1/72e25b9a031d182eb5c0208634c97194949b15fe255a595e1f8000a203d9b1b9.png",
+        "/assets/map-render-v1/77adaa4670f88cf8d84a7202ab9f5fe9b033ce6978715b6b2e0c16c067c56224.png",
+        "/assets/map-render-v1/a856aae18e302bd563bc86c1e7cec12364ba49fe7730fe2eb50ac28cba891492.png",
+        "/assets/map-render-v1/564067350e51fcf7f6d07da3d572317eb6ef3d07b41e28169e915f07a69dcfe6.png",
+        "/assets/map-render-v1/026ea3b3ea934fa2774204e94099c8def23ef6c244a153099d41bcc1de6952cc.png",
+        "/assets/map-render-v1/fcc419fe2dfbbdbf4b871a2d5436d0defe6ca01e332c4007c6e77d4d8a763414.png",
+        "/assets/map-render-v1/c57b3d80ad62f8c70df9800966ec60a1bc8a766588066b8181b7fe7d75f445b5.png",
+        "/assets/map-render-v1/c86b6da61fd3a13cb28290dc0f8cd1098a06d840d3234146e8824ae11cc1d54d.png",
+        "/assets/map-render-v1/1979cc085978b9b13877b084abd5c25aa263e1a68af1ce24dd5caff466ebb6ab.png",
+        "/assets/map-render-v1/a6d06f02264201dc3f3029e4ea9f3c93bcd01275179f92d3d54aebec4bbc7618.png",
+        "/assets/map-render-v1/34f3e7f358aec5b6c097ed65d74bdea0deb557ad5c75fef64d8f62d36ba08ba2.png",
+        "/assets/map-render-v1/3057cdd882ffcf5fc05e4956d32b9716007645439beb1149a7963299d722de50.png",
+        "/assets/map-render-v1/9a3b40296a0220f0aa3eae2160920a399d7363e6faeeff17810585ee13ddf9ea.png",
+        "/assets/map-render-v1/3fd4f0b94bb341e53e77bd69307979fe070916fa56d43ff93891eb6d52aab9f1.png",
+        "/assets/map-render-v1/fd4098930d891f7b3d6cedf7aa34283eb3062bbf0e736738b254d3d75c7d5cd1.png",
+        "/assets/map-render-v1/756acdc8f86928709e5d4b46767f1ba918afbf25ed73d8ab84c4d409c9fb8a6b.png",
+        "/assets/map-render-v1/3b922c5240c32f2e7420a46a27980e7d54b389dfd3fd39058c5a3b43dcab82ef.ktx2",
+        "/assets/map-render-v1/21cc530922f29b33cb44722a89d0cd7dfd4e3f6ad32d428e66e11ab7fc008e5a.ktx2",
+        "/assets/map-render-v1/025c3e57d814b40abfc9deacd559a13ec0964574d7fa8801b6569857bca0d1fa.ktx2",
+        "/assets/map-render-v1/8cea410d1ea9b60c2d97bb722f393e237a2371205159666e9b71cd9aae4ecda8.ktx2",
+        "/assets/map-render-v1/56cea326a5dbd17900c6b66ef0c153572ba8f47a7d44b902daae7d935c16ffbb.ktx2",
+        "/assets/map-render-v1/8a6106dcca02af79f75aff961da57d6c7289a18e36d0d9fe363a2227c5e484ed.ktx2",
+        "/assets/map-render-v1/23bae65b1918d792c87cde178ca7f80a0a9ebdf4f40defa8a179059ebdd4f4b9.ktx2",
+        "/assets/map-render-v1/b7c229063491600168fcb038a5315ffbb8f04badfe0d7d8de6059f7427b6f590.ktx2",
+        "/assets/map-render-v1/0db24a2fea7d01bf880315a05d0413d1e52a39ff29b7bd2fdbb10e6dcafd6620.ktx2",
+        "/assets/map-render-v1/27150570538cb840c545a4057bcd2b3d5cd73eb36cf2511c85f29a942825f373.ktx2",
+        "/assets/map-render-v1/62483d5087cc67f00453cd78ed04a70ca1c87dd0d4a99dbecfd9c5c6d6c36797.ktx2",
+        "/assets/map-render-v1/1d62ee923f2adbfe34bb63613abe072140c434be28c9444c0cc48a983a584833.ktx2",
+        "/assets/map-render-v1/426959c7882aff08d4cf5675fd5215736e923e85ed1a008f70a40be04fbff549.ktx2"
+      ],
+      "ktx2": {
+        "version": 1,
+        "sourceSha256": "04e347779050a067b513ce210c183c488d2a67f7bb4760da6ce4bf30cd9b98b5",
+        "originalPackedPath": "public/assets/rwanda/models/kinigi-04e347779050.glb"
+      }
+    },
+    "rwanda-woman-coat": {
+      "id": "rwanda-woman-coat",
+      "url": "/assets/rwanda/models/rwanda-woman-coat-7f0ae3292ed8.glb",
+      "bytes": 3923376,
+      "sha256": "7f0ae3292ed85ef3184e8d8f414111d07ec5bd579b10ab6c524a5b409c10e985",
+      "source": "assets-src/runtime-new-maps/rwanda-woman-coat-913a97fc81d9.glb",
+      "sourceSha256": "913a97fc81d9ce94019bbd7164cbcc3a4065ceb61ebeea92fa2df0b467da4918",
+      "beforeBytes": 5963908,
+      "accessorsExact": true,
+      "errors": 0,
+      "warnings": [
+        {
+          "code": "NODE_SKINNED_MESH_NON_ROOT",
+          "message": "Node with a skinned mesh is not root. Parent transforms will not affect a skinned mesh.",
+          "severity": 1,
+          "pointer": "/nodes/23"
+        }
+      ]
+    }
+  }
+}

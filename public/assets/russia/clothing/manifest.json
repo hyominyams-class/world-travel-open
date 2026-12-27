@@ -1,0 +1,40 @@
+{
+  "coat": {
+    "id": "russia-woman-coat",
+    "url": "/assets/russia/models/russia-woman-coat-036756e01c3b.glb",
+    "bytes": 3991324,
+    "sha256": "036756e01c3bb5d22b1a78fea96606c297279eabe8e6978271236059c6cb3436",
+    "source": "assets-src/runtime-new-maps/russia-woman-coat-c36e9d45ee2f.glb",
+    "sourceSha256": "c36e9d45ee2f2fda33a2e897eb7016f956f8cf15373ddcd214a8fc385fe630d8",
+    "beforeBytes": 5991920,
+    "accessorsExact": true,
+    "errors": 0,
+    "warnings": [
+      {
+        "code": "NODE_SKINNED_MESH_NON_ROOT",
+        "message": "Node with a skinned mesh is not root. Parent transforms will not affect a skinned mesh.",
+        "severity": 1,
+        "pointer": "/nodes/23"
+      }
+    ]
+  },
+  "gloves": {
+    "id": "russia-woman-gloves",
+    "url": "/assets/russia/models/russia-woman-gloves-347885763553.glb",
+    "bytes": 315120,
+    "sha256": "3478857635533cc3d91286f82ce3345d2d97bce2987fe47e1f3c52335b535225",
+    "source": "assets-src/runtime-new-maps/russia-woman-gloves-c4e7c219b6df.glb",
+    "sourceSha256": "c4e7c219b6dfd93627ee0c8ab8553d6adb3d1d3f747891d9b7f6c6bbfde18058",
+    "beforeBytes": 517868,
+    "accessorsExact": true,
+    "errors": 0,
+    "warnings": [
+      {
+        "code": "NODE_SKINNED_MESH_NON_ROOT",
+        "message": "Node with a skinned mesh is not root. Parent transforms will not affect a skinned mesh.",
+        "severity": 1,
+        "pointer": "/nodes/23"
+      }
+    ]
+  }
+}

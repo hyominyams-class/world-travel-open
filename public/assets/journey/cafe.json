@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "id": "cafe",
+  "name": "산책 카페",
+  "glb": "/assets/journey/cafe.glb",
+  "colliders": [
+    {
+      "x": 3.4,
+      "z": -3.4,
+      "width": 4,
+      "depth": 1.4
+    },
+    {
+      "x": -3.5,
+      "z": 3,
+      "width": 1.4,
+      "depth": 2.8
+    },
+    {
+      "x": -3.5,
+      "z": -1.5,
+      "width": 1.4,
+      "depth": 2.8
+    },
+    {
+      "x": 2,
+      "z": 3.5,
+      "width": 1.4,
+      "depth": 2.8
+    },
+    {
+      "x": 1.1,
+      "z": -0.1,
+      "width": 1.4,
+      "depth": 2.8
+    },
+    {
+      "x": -13,
+      "z": 15,
+      "width": 0.52,
+      "depth": 0.52
+    },
+    {
+      "x": -13,
+      "z": -10,
+      "width": 0.52,
+      "depth": 0.52
+    }
+  ],
+  "collisionPolygons": [],
+  "interactions": [
+    {
+      "id": "cafe-weather",
+      "label": "창밖 날씨와 실내 비교하기",
+      "position": [
+        -4.8,
+        0.2,
+        -4.5
+      ],
+      "radius": 3,
+      "action": "cafe-weather"
+    },
+    {
+      "id": "cafe-rest",
+      "label": "쉬고 물 보충하기",
+      "position": [
+        2.2,
+        0.2,
+        -2.3
+      ],
+      "radius": 3,
+      "action": "cafe-rest"
+    },
+    {
+      "id": "cafe-exit",
+      "label": "명동 가로로 나가기",
+      "position": [
+        0,
+        0.15,
+        6.3
+      ],
+      "radius": 2,
+      "targetZone": "myeongdong",
+      "targetSpawn": "from-cafe"
+    }
+  ],
+  "shelters": [
+    {
+      "id": "cafe-interior",
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "width": 12,
+      "depth": 14,
+      "rainBlock": 1,
+      "windBlock": 1,
+      "shade": 1,
+      "indoors": true
+    }
+  ],
+  "walkBounds": {
+    "minX": -5.7,
+    "maxX": 5.7,
+    "minZ": -6.7,
+    "maxZ": 6.7
+  },
+  "floorY": 0.08,
+  "spawn": [
+    0,
+    1.73,
+    5.4
+  ],
+  "lookAt": [
+    -2,
+    1.5,
+    0
+  ],
+  "spawns": {
+    "entrance": {
+      "position": [
+        0,
+        1.73,
+        5.4
+      ],
+      "lookAt": [
+        -2,
+        1.5,
+        0
+      ]
+    }
+  },
+  "orbit": {
+    "target": [
+      0,
+      1,
+      0
+    ],
+    "alpha": 1.0,
+    "beta": 1.25,
+    "radius": 10
+  },
+  "viewpoints": [
+    {
+      "id": "window",
+      "label": "창가",
+      "position": [
+        -4.7,
+        1.73,
+        -4.2
+      ],
+      "target": [
+        -9,
+        1.5,
+        -3
+      ]
+    }
+  ],
+  "source": {
+    "shellOsmId": "osm-way-358304735",
+    "interior": "authored fictional 12x14m cafe; no verified real tenant or floor plan"
+  }
+}

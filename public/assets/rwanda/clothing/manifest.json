@@ -1,0 +1,21 @@
+{
+  "coat": {
+    "id": "rwanda-woman-coat",
+    "url": "/assets/rwanda/models/rwanda-woman-coat-7f0ae3292ed8.glb",
+    "bytes": 3923376,
+    "sha256": "7f0ae3292ed85ef3184e8d8f414111d07ec5bd579b10ab6c524a5b409c10e985",
+    "source": "assets-src/runtime-new-maps/rwanda-woman-coat-913a97fc81d9.glb",
+    "sourceSha256": "913a97fc81d9ce94019bbd7164cbcc3a4065ceb61ebeea92fa2df0b467da4918",
+    "beforeBytes": 5963908,
+    "accessorsExact": true,
+    "errors": 0,
+    "warnings": [
+      {
+        "code": "NODE_SKINNED_MESH_NON_ROOT",
+        "message": "Node with a skinned mesh is not root. Parent transforms will not affect a skinned mesh.",
+        "severity": 1,
+        "pointer": "/nodes/23"
+      }
+    ]
+  }
+}
