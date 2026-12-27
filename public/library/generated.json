@@ -1,0 +1,80 @@
+[
+  {
+    "id": "granite-paving-v1",
+    "path": "assets-src/textures/generated/granite-paving-v1.png",
+    "prompt": "Use case: photorealistic-natural. Asset type: a single PBR base-color texture candidate for a Blender educational 3D walking game set at Namsan Park, Seoul. Primary request: make one perfectly top-down, edge-to-edge square texture of muted cool grey Korean granite pedestrian paving, rectangular approximately 40 by 60 cm honed rough stone slabs in running bond with very narrow dull grey mortar joints. The image covers roughly 2.4 by 2.4 metres, showing several complete slabs. Realistic tiny salt-and-pepper mineral grain, restrained natural variation, subtle wear, calm mid-grey not beige. Orthographic surface only, uniformly diffuse flat illumination, no cast shadows, no ambient occlusion darkening, no directional sun, no perspective, no wet reflections, no plants, no debris, no scene, no text, no labels, no borders, no color palette. Seamless tileable across all four edges as well as possible. This is a newly generated material candidate inspired by common granite paving, not a photo or scan of a particular real pavement. Highest useful square resolution. Deliver exactly the texture, not a material sphere or a collage.",
+    "status": "candidate; repeat seams and physical scale not verified",
+    "displayUrl": "/library/generated/granite-paving-v1.png",
+    "sha256": "9a151442a9892d50ad4375e48e2c69262437d68bec6cb09e4b94743e91965aae"
+  },
+  {
+    "id": "pine-bark-v1",
+    "path": "assets-src/textures/generated/pine-bark-v1.png",
+    "prompt": "Use case: photorealistic-natural. Asset type: a single square surface texture candidate for a Korean red pine tree trunk in a Blender 3D nature exploration game. Primary request: create an edge-to-edge flattened close-up surface of mature Korean red pine bark (Pinus densiflora), with irregular thin warm reddish grey-brown plates, deep narrow natural fissures and a few cool grey aged patches. The image covers about 80 by 80 centimetres of bark. Photorealistic detailed surface, small-scale granular cracks and restrained low-contrast earthy colors. The bark runs vertically. Flat diffuse cross-polarized-style illumination; base-color texture only, without cast shadows, a lit side, baked ambient occlusion, lens perspective, a cylinder shape, ground, leaves, moss, insects, labels or text. Seamless tileable across all four edges as well as possible. It is an original generated generic material candidate, not a scan or factual image of a particular tree at Namsan. Highest useful square resolution; output only the single texture, not a collage, material sphere or scene.",
+    "status": "candidate; contains cavity shading, not calibrated albedo",
+    "displayUrl": "/library/generated/pine-bark-v1.png",
+    "sha256": "571579b956a5cb649d55c11020fc20f3ff5f37d8fde0b7795ace445d1f6157d2"
+  },
+  {
+    "id": "namsan-summer-keyart-v1",
+    "path": "assets-src/concepts/namsan-summer-keyart-v1.png",
+    "prompt": "Use case: stylized-concept. Asset type: production environment key art for a Blender and Babylon.js educational climate exploration game. Create one wide 16:10, high quality grounded 3D environment concept of the summit area of Namsan, Seoul, in summer daytime, designed to be modeled for a tablet. Reference image 1 (tower-day-flickr) supplies the real N Seoul Tower shape and Namsan Palgakjeong pavilion's architectural vocabulary: tall slender pale circular shaft, small lower technical service rings, wide ringed dark-glazed observation deck near the top and narrow broadcast antenna, octagonal pavilion with one curved grey tiled roof, deep exposed eaves, slender red columns and restrained green dancheong detailing, stone base. Reference image 2 (trail-event) supplies granite step/paver scale, weathered stone wall, and dense Korean forest foliage; it does not supply people. Reference image 3 (tower-park) supplies the hill and mix of sculptural pine trees with broadleaf trees, only use its landscape vocabulary, not the white square office building. Composition: a plausible but explicitly artist-designed open granite walking route arriving at a small summit plaza, the eight-column pavilion in middle distance at one side with open interior and accessible path, recognizable real tower rising behind, deciduous and pine canopies framing the edges, slender dark railing overlooking distant Seoul. Human eye-height, approximately 24mm lens with natural perspective; keep the tower thin and tall instead of making it a short fantasy lighthouse, but the very top may approach the upper edge. Calm observational atmosphere, soft summer side light with readable shadows under the pavilion, realistic architecture proportions and tactile PBR materials, lush detailed silhouettes, restrained stylization suitable for an ambitious indie 3D game, natural greens and cool granite. No people, crowds, characters, shopping, cars, gigantic statue, extra pagodas, sci-fi UI, captions, labels, watermark, promotional logo, painterly brushwork or crude faceted low-poly look. No invented readable signs. This concept is an original production design reference, not a photograph, survey or claim of the exact real site layout.",
+    "tool": "built-in image_gen",
+    "referenceIds": [
+      "tower-day-flickr",
+      "trail-event",
+      "tower-park"
+    ],
+    "referenceLedger": "data/sources/namsan-reference-ledger.json",
+    "status": "visual-direction reference; invented composition and steps; not measured site geometry",
+    "critique": [
+      "Recognizable thin shaft, observation ring, broadcast antenna and pavilion eaves.",
+      "Pavilion placement, steps and tower distance are artistic and cannot set game coordinates.",
+      "Steps need an accessible gameplay path when made in 3D.",
+      "No people are to be added to the first build."
+    ],
+    "displayUrl": "/library/generated/namsan-summer-keyart-v1.png",
+    "sha256": "1c82090ac026015b83b2a9384b29b27c3a1b303327c96ad38e27c3541dac2652"
+  },
+  {
+    "id": "namsan-weather-directions-v1",
+    "path": "assets-src/concepts/namsan-weather-directions-v1.png",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: lighting-weather. Asset type: one four-panel seasonal lighting and weather direction sheet for a Blender educational climate exploration environment. Edit target/reference: the supplied generated Namsan key-art image. Create a precise clean 2x2 grid of four views of the SAME scene from exactly the SAME camera; thin plain neutral gutters only, no labels or text. Preserve the tower silhouette, octagonal pavilion structure, stone path, steps, railings, camera, object placement and perspective in all four panels. Top left: same calm clear summer daylight, lush broadleaf and pine foliage, readable shadows. Top right: summer overcast light rain, slate soft cloud sky, naturally darker damp granite and modest broken surface reflections, small rain streaks in open air, pavilion interior and under its eaves remains visibly sheltered and drier; do not use a flood or thunderstorm. Bottom left: a clear very cold winter day with bare broadleaf branches but evergreen pine needles remaining, dry pale stone, pale sun and crisp air; NO snow accumulation or falling snow, because the chosen actual cold weather data contains no snowfall. Bottom right: mild autumn daylight and gentle wind, some broadleaf trees ochre/rust but pine stays green, a few windblown fallen leaves along the ground, naturally moderate colors. High quality grounded 3D game concept rendering, real-world proportions, rich yet restrained materials, calm educational exploration rather than cinematic disaster. No people, UI, unreadable lettering, watermark, fantasy objects, sandstorm or altered buildings. This is a generated comparative production reference, not photographic weather evidence.",
+    "parent": "namsan-summer-keyart-v1",
+    "panelOrder": [
+      "summer clear",
+      "summer rain",
+      "dry winter cold",
+      "autumn wind"
+    ],
+    "status": "mood reference, not physical simulation or observed weather",
+    "critique": [
+      "Winter preserves evergreen pines and has no false snowfall.",
+      "Rain panel shows wetter paving; actual prototype rain is much lighter (0.1–0.2mm/h interval).",
+      "Some stone joint and tree geometry drift exists between panels; never extract separate environment meshes from these pictures."
+    ],
+    "displayUrl": "/library/generated/namsan-weather-directions-v1.png",
+    "sha256": "917a6e0f353e4ed825cfa77cff557c8d75afb03b2aad02924b940889ea257738"
+  },
+  {
+    "id": "seoul-cityhall-keyart-v1",
+    "path": "assets-src/concepts/seoul-cityhall-keyart-v1.png",
+    "prompt": "Use case: stylized-concept. Asset type: urban environment key art and scale reference for a Blender/Babylon educational 3D Seoul exploration game. Primary request: create one wide 16:10 ground-level production concept of a spacious Seoul Plaza and City Hall downtown area, making unmistakably clear this is a large modern Korean city, not a tiny park, toy town, diorama or a tower postcard. Reference image 1 supplies real Seoul City Hall's signature architecture: the long pale stone older civic building with central clock mass in front of the much larger sweeping curving green-grey glass new City Hall, and surrounding tall offices. Reference image 2 supplies the real Hoehyeon downtown vocabulary of very tall mixed glass/stone buildings, large street width, signal poles, broad pedestrian crossings and blue/green street signage. Use image 2 for urban scale, not to transpose its buildings exactly into the plaza. View from a broad granite pedestrian promenade alongside Seoul Plaza, with an open green oval lawn in midground, recognizable old/new City Hall beyond, urban streets branching around the square and rows of 15-to-30-story buildings receding across several city blocks. Full human-scale architecture, 1.55m camera height, realistic 24-28mm view. Allow depth well beyond 300 metres; show physically spacious sidewalks and a route continuing out of the picture. The old and new City Hall proportions and identity matter. Include at most a single small distant blue city bus as a scale cue, no traffic simulation scene. Soft early-summer daylight, tactile but restrained stone paving, glass reflections, trees with naturally varied canopies. Rich high-quality grounded 3D game visual direction with realistic proportions and fine surface detail, no crude faceted low-poly look. Empty of people for the initial game scope; not abandoned or decayed. No commercial logos, readable invented signs, text captions, UI overlays, robots or fantasy. Do not insert N Seoul Tower behind City Hall: that would imply an unverified geographic sightline; the tower belongs to the later mountain stage. This is original generated concept art informed by real features, not a photograph, exact street map or measured model.",
+    "tool": "built-in image_gen",
+    "referenceIds": [
+      "cityhall-plaza",
+      "hoehyeon-intersection"
+    ],
+    "referenceLedger": "data/sources/seoul-reference-ledger.json",
+    "status": "urban scale and visual identity study; not a surveyed site",
+    "critique": [
+      "Broad visible city blocks and old/new City Hall give a distinct Seoul identity.",
+      "No artificial direct tower sightline behind the city hall.",
+      "Facade details and surrounding streets are generated interpretations, not exact models.",
+      "Small blue bus is a contextual concept object; traffic simulation is not in the first implementation."
+    ],
+    "displayUrl": "/library/generated/seoul-cityhall-keyart-v1.png",
+    "sha256": "2c83979294355b46bcccc3ef4b27a884dc8627ad4f5233ef97c19a7c72e87a36"
+  }
+]

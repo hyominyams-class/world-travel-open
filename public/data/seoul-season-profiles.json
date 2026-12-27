@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "profiles": [
+    {"id":"spring","label":"봄","sunIntensity":0.82,"ambientIntensity":0.53,"sunColor":[1,0.949,0.839],"skyColor":[0.62,0.796,0.929],"fogColor":[0.847,0.91,0.933],"sunDirection":[0.35,-0.79,0.50],"fogDensity":0.0007,"deciduousColor":[0.51,0.686,0.384],"deciduousCoverage":0.72,"evergreenColor":[0.243,0.459,0.29],"groundColor":[0.502,0.596,0.404],"description":"맑거나 옅은 구름 아래의 부드러운 낮빛과 새잎을 위한 저작 제안입니다."},
+    {"id":"summer","label":"여름","sunIntensity":1.05,"ambientIntensity":0.58,"sunColor":[1,0.941,0.812],"skyColor":[0.569,0.776,0.91],"fogColor":[0.788,0.878,0.91],"sunDirection":[0.18,-0.91,0.37],"fogDensity":0.0011,"deciduousColor":[0.302,0.545,0.306],"deciduousCoverage":1,"evergreenColor":[0.184,0.427,0.263],"groundColor":[0.431,0.584,0.341],"description":"높은 여름빛과 짙은 잎을 위한 저작 제안입니다. 고정 ERA5 표본의 구름·가벼운 비는 날씨 시스템이 별도로 반영합니다."},
+    {"id":"autumn","label":"가을","sunIntensity":0.72,"ambientIntensity":0.49,"sunColor":[1,0.886,0.718],"skyColor":[0.655,0.78,0.859],"fogColor":[0.851,0.875,0.847],"sunDirection":[0.42,-0.76,0.49],"fogDensity":0.0009,"deciduousColor":[0.741,0.478,0.243],"deciduousCoverage":0.58,"evergreenColor":[0.239,0.439,0.282],"groundColor":[0.545,0.463,0.314],"description":"낮은 따뜻한 빛과 부분 낙엽을 위한 저작 제안입니다."},
+    {"id":"winter","label":"겨울","sunIntensity":0.52,"ambientIntensity":0.4,"sunColor":[1,0.902,0.757],"skyColor":[0.718,0.788,0.843],"fogColor":[0.851,0.875,0.882],"sunDirection":[0.55,-0.62,0.56],"fogDensity":0.0006,"deciduousColor":[0.463,0.408,0.322],"deciduousCoverage":0.06,"evergreenColor":[0.212,0.369,0.259],"groundColor":[0.557,0.518,0.427],"description":"낮은 겨울빛과 잎 없는 낙엽수를 위한 저작 제안입니다. 고정 한파 표본에는 적설·강설이 없으므로 눈 바닥을 기본으로 두지 않습니다."}
+  ],
+  "provenance": {
+    "kind":"authored-rendering-interpretation",
+    "weatherData":"Separate frozen Open-Meteo ERA5 reanalysis scenarios in /data/seoul-{season}.json; these art-direction coefficients and units are not measured radiation, observed vegetation, or replacements for weather data.",
+    "colorConvention":"All color fields are normalized RGB triples in the inclusive 0..1 range.",
+    "coordinateConvention":"sunDirection is a normalized world-space direction from light toward scene ground in right-handed Y-up rendering coordinates.",
+    "solarContext":"At latitude 37.55°N, approximate local solar-noon elevations for representative seasonal dates are about 52° near equinox, 76° near June solstice, and 29° near December solstice. They use the standard latitude/declination solar-angle relation; NOAA documents solar elevation as degrees above the horizon.",
+    "fogConvention":"fogDensity is an authored Babylon EXP2 coefficient per metre. Values were reduced tenfold for the metre-scale journey world; it is not a measured atmospheric extinction value.",
+    "solarSource":"https://gml.noaa.gov/grad/solcalc/azel.html"
+  }
+}

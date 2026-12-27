@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": "seoul-autumn-era5-2023-v1",
+  "regionId": "seoul",
+  "season": "autumn",
+  "title": "서울의 가을",
+  "description": "선선한 가을의 ERA5 재분석 표본일 시간대입니다. 기후 평년값이 아닙니다.",
+  "timeZone": "Asia/Seoul",
+  "playbackDurationSeconds": 600,
+  "sourceStartEpochSeconds": 1697335200,
+  "sourceEndEpochSeconds": 1697356800,
+  "source": {
+    "provider": "Open-Meteo",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5547&longitude=126.987&start_date=2023-10-12&end_date=2023-10-18&models=era5&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation%2Crain%2Csnowfall%2Ccloud_cover%2Cwind_speed_10m%2Cwind_direction_10m%2Cshortwave_radiation%2Cweather_code&temperature_unit=celsius&wind_speed_unit=ms&precipitation_unit=mm&timezone=GMT&timeformat=unixtime",
+    "dataset": "ERA5",
+    "retrievedAt": "2026-09-09T01:45:59.541264Z",
+    "attribution": "Weather data: Open-Meteo Historical Weather API, ERA5 reanalysis (ECMWF/Copernicus).",
+    "rawFile": "data/raw/weather/seoul/autumn-2023-10-12_2023-10-18.json",
+    "rawSha256": "5c2aa50eb47df478dc8d580b338bd519c58518198450234fb0e5c6e8d7452bf2",
+    "requestFile": "data/raw/weather/seoul/autumn-2023-10-12_2023-10-18.request.json",
+    "candidateScore": 38.87,
+    "sourceLatitude": 37.5,
+    "sourceLongitude": 127.0,
+    "sourceElevationM": 136.0
+  },
+  "samples": [
+    {
+      "sourceEpochSeconds": 1697335200,
+      "temperatureC": 16.5,
+      "relativeHumidityPct": 78,
+      "precipitationMm": 0.0,
+      "snowfallCm": 0.0,
+      "windSpeedMps": 2.3,
+      "windDirectionDeg": 272,
+      "cloudCoverPct": 13,
+      "shortwaveWm2": 531.0
+    },
+    {
+      "sourceEpochSeconds": 1697338800,
+      "temperatureC": 18.0,
+      "relativeHumidityPct": 74,
+      "precipitationMm": 0.0,
+      "snowfallCm": 0.0,
+      "windSpeedMps": 4.05,
+      "windDirectionDeg": 290,
+      "cloudCoverPct": 44,
+      "shortwaveWm2": 500.0
+    },
+    {
+      "sourceEpochSeconds": 1697342400,
+      "temperatureC": 18.5,
+      "relativeHumidityPct": 70,
+      "precipitationMm": 0.0,
+      "snowfallCm": 0.0,
+      "windSpeedMps": 4.3,
+      "windDirectionDeg": 295,
+      "cloudCoverPct": 99,
+      "shortwaveWm2": 446.0
+    },
+    {
+      "sourceEpochSeconds": 1697346000,
+      "temperatureC": 20.1,
+      "relativeHumidityPct": 62,
+      "precipitationMm": 0.0,
+      "snowfallCm": 0.0,
+      "windSpeedMps": 3.86,
+      "windDirectionDeg": 287,
+      "cloudCoverPct": 69,
+      "shortwaveWm2": 432.0
+    },
+    {
+      "sourceEpochSeconds": 1697349600,
+      "temperatureC": 20.3,
+      "relativeHumidityPct": 59,
+      "precipitationMm": 0.0,
+      "snowfallCm": 0.0,
+      "windSpeedMps": 4.33,
+      "windDirectionDeg": 289,
+      "cloudCoverPct": 52,
+      "shortwaveWm2": 380.0
+    },
+    {
+      "sourceEpochSeconds": 1697353200,
+      "temperatureC": 20.5,
+      "relativeHumidityPct": 58,
+      "precipitationMm": 0.0,
+      "snowfallCm": 0.0,
+      "windSpeedMps": 3.67,
+      "windDirectionDeg": 281,
+      "cloudCoverPct": 26,
+      "shortwaveWm2": 243.0
+    },
+    {
+      "sourceEpochSeconds": 1697356800,
+      "temperatureC": 19.2,
+      "relativeHumidityPct": 68,
+      "precipitationMm": 0.0,
+      "snowfallCm": 0.0,
+      "windSpeedMps": 3.01,
+      "windDirectionDeg": 264,
+      "cloudCoverPct": 23,
+      "shortwaveWm2": 140.0
+    }
+  ]
+}

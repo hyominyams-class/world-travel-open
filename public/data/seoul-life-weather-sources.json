@@ -1,0 +1,28 @@
+{
+  "id": "seoul-life-weather-2026-09-v1",
+  "contentVersion": 1,
+  "created": "2026-09-12",
+  "sourceKind": "curated",
+  "author": "Seoul Climate Explorer project",
+  "timezone": "Asia/Seoul",
+  "description": "An authored educational day for each outing. These values are not station observations, a forecast, ERA5 samples, or climate normals. Existing ERA5 files are unchanged.",
+  "implementation": "src/life/weather.ts",
+  "profiles": {
+    "summer_shower": {
+      "heat": { "temperatureC": 32.4, "humidityPct": 63, "windSpeedMps": 1.2 },
+      "shower": { "temperatureC": 27.6, "humidityPct": 88, "windSpeedMps": 3.4 },
+      "afterShower": { "temperatureC": 29.28, "humidityPct": 79.25 },
+      "activeSeconds": { "clouding": [0, 8], "shower": [8, 98], "easing": [98, 138] },
+      "timeMapping": "Start once when the library doorway camera is settled and play is active; continue across places until 138 active seconds. Rain ramps up over 5 seconds and eases over 40 seconds. It never waits for an umbrella purchase."
+    },
+    "autumn_cool": { "temperatureC": [18.2, 15.8], "humidityPct": 57, "windSpeedMps": 2.1 },
+    "winter_cold": { "temperatureC": [-13.4, -15.1], "humidityPct": 38, "windSpeedMps": 3.8, "snow": "No snowfall or snow cover added.", "timeMapping": "Start at 17:15; reaching the observatory advances the outing clock to at least 18:30. Lighting uses an authored winter twilight curve, not a calculated astronomical sunset." },
+    "monsoon_day": { "temperatureC": 24.6, "humidityPct": 92, "windSpeedMps": 2.6, "rainIntensity": [0.5, 0.8], "timeMapping": "Continuous rain throughout the chosen outing, including home and cafe windows."
+    }
+  },
+  "units": { "temperatureC": "degrees Celsius", "humidityPct": "relative humidity percent", "windSpeedMps": "metres per second", "rainIntensity": "dimensionless authored visual intensity; never interpret as hourly precipitation in mm" },
+  "climateReferences": [
+    { "provider": "Korea Meteorological Administration", "url": "https://www.weather.go.kr/w/climate/statistics/korea.do", "checked": "2026-09-11", "scope": "Qualitative Korean seasonal climate characteristics. No long-term monthly statistic is presented as an outing reading." },
+    { "provider": "Korea Meteorological Administration", "url": "https://data.kma.go.kr/climate/rainySeason/selectRainySeasonList.do", "checked": "2026-09-11", "scope": "Seasonal frontal rainfall; continuous rain on the authored day does not describe every monsoon day." }
+  ]
+}
