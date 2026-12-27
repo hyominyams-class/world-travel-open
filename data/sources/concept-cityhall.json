@@ -1,0 +1,18 @@
+{
+  "id": "seoul-cityhall-keyart-v1",
+  "path": "assets-src/concepts/seoul-cityhall-keyart-v1.png",
+  "prompt": "Use case: stylized-concept. Asset type: urban environment key art and scale reference for a Blender/Babylon educational 3D Seoul exploration game. Primary request: create one wide 16:10 ground-level production concept of a spacious Seoul Plaza and City Hall downtown area, making unmistakably clear this is a large modern Korean city, not a tiny park, toy town, diorama or a tower postcard. Reference image 1 supplies real Seoul City Hall's signature architecture: the long pale stone older civic building with central clock mass in front of the much larger sweeping curving green-grey glass new City Hall, and surrounding tall offices. Reference image 2 supplies the real Hoehyeon downtown vocabulary of very tall mixed glass/stone buildings, large street width, signal poles, broad pedestrian crossings and blue/green street signage. Use image 2 for urban scale, not to transpose its buildings exactly into the plaza. View from a broad granite pedestrian promenade alongside Seoul Plaza, with an open green oval lawn in midground, recognizable old/new City Hall beyond, urban streets branching around the square and rows of 15-to-30-story buildings receding across several city blocks. Full human-scale architecture, 1.55m camera height, realistic 24-28mm view. Allow depth well beyond 300 metres; show physically spacious sidewalks and a route continuing out of the picture. The old and new City Hall proportions and identity matter. Include at most a single small distant blue city bus as a scale cue, no traffic simulation scene. Soft early-summer daylight, tactile but restrained stone paving, glass reflections, trees with naturally varied canopies. Rich high-quality grounded 3D game visual direction with realistic proportions and fine surface detail, no crude faceted low-poly look. Empty of people for the initial game scope; not abandoned or decayed. No commercial logos, readable invented signs, text captions, UI overlays, robots or fantasy. Do not insert N Seoul Tower behind City Hall: that would imply an unverified geographic sightline; the tower belongs to the later mountain stage. This is original generated concept art informed by real features, not a photograph, exact street map or measured model.",
+  "tool": "built-in image_gen",
+  "referenceIds": [
+    "cityhall-plaza",
+    "hoehyeon-intersection"
+  ],
+  "referenceLedger": "data/sources/seoul-reference-ledger.json",
+  "status": "urban scale and visual identity study; not a surveyed site",
+  "critique": [
+    "Broad visible city blocks and old/new City Hall give a distinct Seoul identity.",
+    "No artificial direct tower sightline behind the city hall.",
+    "Facade details and surrounding streets are generated interpretations, not exact models.",
+    "Small blue bus is a contextual concept object; traffic simulation is not in the first implementation."
+  ]
+}

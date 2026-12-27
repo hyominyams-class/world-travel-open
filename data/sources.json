@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "id": "open-meteo-era5-seoul-2023",
+      "provider": "Open-Meteo Historical Weather API",
+      "dataset": "ERA5",
+      "licence": "Open-Meteo attribution; ERA5/Copernicus attribution retained in public scenario files",
+      "rawDirectory": "data/raw/weather/seoul",
+      "publishedFiles": ["public/data/seoul-summer.json", "public/data/seoul-winter.json", "public/data/seoul-spring.json", "public/data/seoul-autumn.json"]
+    },
+    {
+      "id": "osm-overpass-seoul-reference",
+      "provider": "OpenStreetMap via Overpass API",
+      "licence": "Open Database License (ODbL) 1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "rawDirectory": "data/raw/geo/seoul",
+      "processedFile": "data/processed/geo/seoul-buildings.json"
+    }
+  ]
+}

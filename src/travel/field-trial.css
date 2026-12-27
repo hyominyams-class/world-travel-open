@@ -1,0 +1,7 @@
+.travel-dialog .field-trial{display:grid;gap:12px;margin:12px 0;line-height:1.55;overflow-wrap:anywhere}
+.travel-dialog .field-trial :is(p,h3){margin:0}
+.travel-dialog .field-trial-summary{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:4px 12px}
+.travel-dialog .field-trial b{color:#a8f0db}
+.travel-dialog .field-trial button{width:100%;min-height:44px;white-space:normal;text-align:start;justify-content:flex-start;padding:10px 14px}
+.travel-dialog .field-trial button[aria-pressed=true]{border-color:#a8f0db;background:#163d39;color:#fff}
+@media(max-height:450px){.travel-dialog .field-trial{gap:7px;margin:5px 0;font-size:14px}}

@@ -1,0 +1,114 @@
+{
+  "version": 3,
+  "generator": "built-in imagegen",
+  "useCase": "stylized-concept",
+  "aiGenerated": true,
+  "notPhotograph": true,
+  "cameraLedger": "data/sources/egypt-scenery-cameras-v3.json",
+  "sourcePhotos": "data/sources/egypt-scenery-photos-v3.json",
+  "items": [
+    {
+      "id": "giza-arrival",
+      "prompt": "Use case: stylized-concept\nAsset type: fixed-camera visual target for an existing educational 3D game, AI concept rather than a photograph or delivered game capture.\nInput images: Image 1 is the existing Giza game screenshot and must lock camera perspective, horizon, pyramid positions, footprint sizes, broad walking corridor, and the small female protagonist at lower left. Image 2 is a real Giza photograph, for limestone courses, erosion, rubble and ground texture only; do not copy its composition or people.\nPrimary request: improve this exact game view into a polished believable real-time Babylon/Blender environment. Replace uniform wave-like masonry with irregular weathered limestone courses of real scale, slightly broken silhouette, stone color variation and rubble at the bases. Add exposed limestone ground patches, compacted sandy walking track, modest gravel and low peripheral ridges while retaining the wide desert openness. Near the walking corridor add two small groups of adult tourists, male and female, deliberately simple lightweight Blender low-poly people, varied modern summer clothing, one taking a phone photo and others looking at the pyramid. No photoreal detailed NPC faces. Keep the existing female protagonist and her ivory tunic, beige trousers, cocoa headscarf and white trainers, no hat. Keep nearby ruins low and subordinate. Directional intense midday sunlight, readable blue-sky ambient fill, grounded contact shadows, warm pale stone but no orange sunset. Realistic PBR materials, modest game-level detail, not offline cinematic photorealism. No new pyramid, no invented temple at the foreground, no palm trees, no grass, no sky replacement fantasy. Remove cyan navigation line, yellow markers and HUD. Single landscape scene, no labels, no watermark.",
+      "original": "exec-b0fb4bbc-6d67-4a9e-a268-67dc83bc3867.png",
+      "file": "assets-src/references/egypt/scenery-v3/targets/giza-arrival-v3.png",
+      "inputScreenshot": "output/playwright/egypt-upgrade-v3/baseline/giza-arrival.png",
+      "referencePhoto": "assets-src/references/egypt/places/egypt-giza-pyramids.jpg",
+      "kind": "AI visual target, not photograph or delivered game",
+      "version": 3,
+      "sha256": "d4360b20f5675dcf4658d204150a1e47c1a871e487fb24dae66590cb7144691d"
+    },
+    {
+      "id": "giza-riding",
+      "prompt": "Use case: stylized-concept\nAsset type: AI visual target for a current educational 3D game, not an actual photograph or delivered game capture.\nInput images: Image 1 is the current game screenshot and locks exact camera perspective, primary landmark and interaction anchor positions, protagonist identity and relative scale. Image 2 is an actual place photograph for environmental materials, building vocabulary and vegetation only, not a replacement composition.\nPrimary request: Giza camel viewpoint. Retain pyramid positions and size from screenshot. Irregular weathered limestone courses, foothill ruins and sparse exposed rock, a compacted walking/riding path with gravel to the sides, a group of 3 simple tourists photographing the pyramid. The existing camel remains at its actual mount point if out of this view, do not invent a camel beside the woman. Broad open desert, no vegetation or dune sea encroaching on pyramids.\nStyle/medium: polished real-time Blender/Babylon game environment, realistic believable material roles, modest affordable geometry. Background adult people must be deliberately simple Blender low-poly articulated figures with small faces and shared flat fabric materials, varied male/female clothing; NOT photoreal faces or a crowd of cloned people. Existing female protagonist ivory tunic, beige trousers, cocoa headscarf and white trainers remains unchanged. Do not move the primary landmarks or action anchors or camera. Preserve original route clearances. No cinematic depth of field or exaggerated god rays. Remove cyan navigation line, yellow markers and HUD. No text, labels, typography, logo, watermark, split panel or collage. One full landscape scene.",
+      "original": "exec-55afff45-b33d-4b9d-998f-f856e3244c89.png",
+      "file": "assets-src/references/egypt/scenery-v3/targets/giza-riding-v3.png",
+      "inputScreenshot": "output/playwright/egypt-upgrade-v3/baseline/giza-riding.png",
+      "referencePhoto": "assets-src/references/egypt/places/egypt-giza-pyramids.jpg",
+      "kind": "AI visual target, not photograph or delivered game",
+      "version": 3,
+      "sha256": "a488afb63b5a0ffd24f71c20304e396c577279917e26dc1a26ea16fb08ef8331"
+    },
+    {
+      "id": "giza-rest",
+      "prompt": "Use case: stylized-concept\nAsset type: AI visual target for a current educational 3D game, not an actual photograph or delivered game capture.\nInput images: Image 1 is the current game screenshot and locks exact camera perspective, primary landmark and interaction anchor positions, protagonist identity and relative scale. Image 2 is an actual place photograph for environmental materials, building vocabulary and vegetation only, not a replacement composition.\nPrimary request: Giza shaded rest shelter. Keep this exact striped canopy, four posts, bench, seated female player and pyramids in their exact locations. Refine sagging woven canvas, weathered wooden joinery, rope fastenings, a few practical water containers, saddle rack and textured compacted pale sand. Place 2 lightweight tourist NPCs at the edges of the canopy, clear circulation and grounded shade. Keep the seated avatar posture and bench anchor. Strong midday light beyond the cool canopy, no restaurant or palace.\nStyle/medium: polished real-time Blender/Babylon game environment, realistic believable material roles, modest affordable geometry. Background adult people must be deliberately simple Blender low-poly articulated figures with small faces and shared flat fabric materials, varied male/female clothing; NOT photoreal faces or a crowd of cloned people. Existing female protagonist ivory tunic, beige trousers, cocoa headscarf and white trainers remains unchanged. Do not move the primary landmarks or action anchors or camera. Preserve original route clearances. No cinematic depth of field or exaggerated god rays. Remove cyan navigation line, yellow markers and HUD. No text, labels, typography, logo, watermark, split panel or collage. One full landscape scene.",
+      "original": "exec-b9c841d2-3c8f-4e40-850a-9d1302e5867d.png",
+      "file": "assets-src/references/egypt/scenery-v3/targets/giza-rest-v3.png",
+      "inputScreenshot": "output/playwright/egypt-upgrade-v3/baseline/giza-rest.png",
+      "referencePhoto": "assets-src/references/egypt/places/egypt-giza-pyramids.jpg",
+      "kind": "AI visual target, not photograph or delivered game",
+      "version": 3,
+      "sha256": "1084854154be58e5a3ba36e413cdfee9189cb2fead226a864879ac3c94d47975"
+    },
+    {
+      "id": "siwa-entry",
+      "prompt": "Use case: stylized-concept\nAsset type: AI visual target for a current educational 3D game, not an actual photograph or delivered game capture.\nInput images: Image 1 is the current game screenshot and locks exact camera perspective, primary landmark and interaction anchor positions, protagonist identity and relative scale. Image 2 is an actual place photograph for environmental materials, building vocabulary and vegetation only, not a replacement composition.\nPrimary request: Siwa oasis farm entrance. Keep the palm-lined walking corridor and woman. Replace the exposed blank field margins with clustered date-palm groves, small mudbrick village houses with timber doors and palm-trunk roof beams, a low irregular earth wall, worn sandy paths and farm-edge baskets. Dense deeper palm canopy beyond the playable field, pale stratified distant ridge, no rainforest. A pair of simple local residents and 2 tourist NPCs at the margins, preserve clear route. Afternoon sunlight, no sunset.\nStyle/medium: polished real-time Blender/Babylon game environment, realistic believable material roles, modest affordable geometry. Background adult people must be deliberately simple Blender low-poly articulated figures with small faces and shared flat fabric materials, varied male/female clothing; NOT photoreal faces or a crowd of cloned people. Existing female protagonist ivory tunic, beige trousers, cocoa headscarf and white trainers remains unchanged. Do not move the primary landmarks or action anchors or camera. Preserve original route clearances. No cinematic depth of field or exaggerated god rays. Remove cyan navigation line, yellow markers and HUD. No text, labels, typography, logo, watermark, split panel or collage. One full landscape scene.",
+      "original": "exec-3d295da1-dc7e-46de-b967-eeeeca0a1cb3.png",
+      "file": "assets-src/references/egypt/scenery-v3/targets/siwa-entry-v3.png",
+      "inputScreenshot": "output/playwright/egypt-upgrade-v3/baseline/siwa-entry.png",
+      "referencePhoto": "assets-src/references/egypt/places/egypt-siwa-palms.jpg",
+      "kind": "AI visual target, not photograph or delivered game",
+      "version": 3,
+      "sha256": "ec00777a4779b68f569619ec50718da517ef90066db1f6db02d98227152796c6"
+    },
+    {
+      "id": "siwa-water",
+      "prompt": "Use case: stylized-concept\nAsset type: AI visual target for a current educational 3D game, not an actual photograph or delivered game capture.\nInput images: Image 1 is the current game screenshot and locks exact camera perspective, primary landmark and interaction anchor positions, protagonist identity and relative scale. Image 2 is an actual place photograph for environmental materials, building vocabulary and vegetation only, not a replacement composition.\nPrimary request: Siwa groundwater and irrigation. Keep existing circular well, pump outlet, channel and female protagonist positions. Add believable weathered limestone rim, rope and a bucket, wet darker channel edges, algae only along fresh water, gently flowing shallow clear irrigation water, irrigated dark soil and palm litter. Behind the well build low earth walls and small timber-door farm structures with layered palm groves. One simple farm worker checking water, one observing visitor. No huge turquoise salt pool, no temple or artificial instantaneous crop growth. Afternoon light.\nStyle/medium: polished real-time Blender/Babylon game environment, realistic believable material roles, modest affordable geometry. Background adult people must be deliberately simple Blender low-poly articulated figures with small faces and shared flat fabric materials, varied male/female clothing; NOT photoreal faces or a crowd of cloned people. Existing female protagonist ivory tunic, beige trousers, cocoa headscarf and white trainers remains unchanged. Do not move the primary landmarks or action anchors or camera. Preserve original route clearances. No cinematic depth of field or exaggerated god rays. Remove cyan navigation line, yellow markers and HUD. No text, labels, typography, logo, watermark, split panel or collage. One full landscape scene.",
+      "original": "exec-56f81dca-b1db-4ca8-9bf0-ff0143c65935.png",
+      "file": "assets-src/references/egypt/scenery-v3/targets/siwa-water-v3.png",
+      "inputScreenshot": "output/playwright/egypt-upgrade-v3/baseline/siwa-water.png",
+      "referencePhoto": "assets-src/references/egypt/places/egypt-siwa-palms.jpg",
+      "kind": "AI visual target, not photograph or delivered game",
+      "version": 3,
+      "sha256": "b55c08a0ac5bcc46925f440b292f35bd7c9ac5701f48be1072830547714f6472"
+    },
+    {
+      "id": "siwa-farm",
+      "prompt": "Use case: stylized-concept\nAsset type: AI visual target for a current educational 3D game, not an actual photograph or delivered game capture.\nInput images: Image 1 is the current game screenshot and locks exact camera perspective, primary interaction anchor positions, protagonist identity and relative scale. Image 2 is an actual place photograph for environmental materials, building vocabulary and vegetation only, not a replacement composition.\nPrimary request: Siwa date-palm and irrigated farm photo view. Preserve the named central palm and crop bed position, clear photo composition. Irregular planting variation, dense middle-distance palm grove, mudbrick boundary and nearby village rooftops, distant weathered limestone butte, narrow working canals with wet soil. Leafy crops remain cultivated rows beneath date palms and olive trees, not tropical forest. Add a simple farm worker handling a basket at the periphery. Warm afternoon, no sunset.\nStyle/medium: polished real-time Blender/Babylon game environment, realistic believable material roles, modest affordable geometry. Background adult people must be deliberately simple Blender low-poly articulated figures with small faces and shared flat fabric materials, varied male/female clothing; NOT photoreal faces or a crowd of cloned people. Existing female protagonist ivory tunic, beige trousers, cocoa headscarf and white trainers remains unchanged. Do not move the primary landmarks or action anchors or camera. Preserve original route clearances. No cinematic depth of field or exaggerated god rays. Remove cyan navigation line, yellow markers and HUD. No text, labels, typography, logo, watermark, split panel or collage. One full landscape scene.",
+      "original": "exec-4c828bc3-6d19-4d7e-8e4d-be2439596876.png",
+      "file": "assets-src/references/egypt/scenery-v3/targets/siwa-farm-v3.png",
+      "inputScreenshot": "output/playwright/egypt-upgrade-v3/baseline/siwa-farm.png",
+      "referencePhoto": "assets-src/references/egypt/places/egypt-siwa-palms.jpg",
+      "kind": "AI visual target, not photograph or delivered game",
+      "version": 3,
+      "sha256": "248fc8a12582bc1c965b9ba12b185f6a238583793ded079fa5ad9d3faf873846"
+    },
+    {
+      "id": "cairo-entry",
+      "prompt": "Use case: stylized-concept\nAsset type: AI visual target for a current educational 3D game, not an actual photograph or delivered game capture.\nInput images: Image 1 is the current game screenshot and locks exact camera perspective, primary interaction anchor positions, protagonist identity and relative scale. Image 2 is an actual place photograph for environmental materials, building vocabulary and vegetation only, not a replacement composition.\nPrimary request: Contemporary Cairo neighborhood inspired by historic Cairo, not an exact reconstruction. Keep this perspective, female player and continuous main walking route. Vary the repetitive facades into individually proportioned 2-to-5 storey stone/plaster buildings with recessed windows, wooden shutters, balconies and mashrabiyya details only on selected buildings. Bring selected shopfronts closer into the broad street while maintaining the full clear central walking route and existing action pockets; little side alleys and a modest courtyard. Workday shops, fabric awnings, crates, practical stools, some leafy shade planting, grounded warm morning sunlight with blue ambient fill. 6-8 simple low-poly residents/visitors, some walking and some browsing. No giant bazaar gate, no fictional landmark sign, no towers pasted across the road.\nStyle/medium: polished real-time Blender/Babylon game environment, realistic believable material roles, modest affordable geometry. Background adult people must be deliberately simple Blender low-poly articulated figures with small faces and shared flat fabric materials, varied male/female clothing; NOT photoreal faces or a crowd of cloned people. Existing female protagonist ivory tunic, beige trousers, cocoa headscarf and white trainers remains unchanged. Do not move the primary landmarks or action anchors or camera. Preserve original route clearances. No cinematic depth of field or exaggerated god rays. Remove cyan navigation line, yellow markers and HUD. No text, labels, typography, logo, watermark, split panel or collage. One full landscape scene.",
+      "original": "exec-319f1560-cf8d-4ec5-bc08-e41760e44498.png",
+      "file": "assets-src/references/egypt/scenery-v3/targets/cairo-entry-v3.png",
+      "inputScreenshot": "output/playwright/egypt-upgrade-v3/baseline/cairo-entry.png",
+      "referencePhoto": "assets-src/references/egypt/places/egypt-cairo-street.jpg",
+      "kind": "AI visual target, not photograph or delivered game",
+      "version": 3,
+      "sha256": "7e41c61543ec05e2516d13a6fb369188d95ace5b34c9fe8a69d9914f988d462e"
+    },
+    {
+      "id": "cairo-shops",
+      "prompt": "Use case: stylized-concept\nAsset type: AI visual target for a current educational 3D game, not an actual photograph or delivered game capture.\nInput images: Image 1 is the current game screenshot and locks exact camera perspective, primary interaction anchor positions, protagonist identity and relative scale. Image 2 is an actual place photograph for environmental materials, building vocabulary and vegetation only, not a replacement composition.\nPrimary request: Cairo everyday shops at the existing camera and action location. Keep the female protagonist, clear main route and original frontage line. Replace identical repeated shop boxes with 3 distinct occupied shop fronts: woven textiles, produce in wooden crates, household cookware. Deep shaded shop interiors, varied wooden shelves, shutters and stone surrounds, restrained cloth awnings with visible supports, worn paving and plaster variation. Simple Blender-style shopkeeper serving a customer, two residents browsing. Replace the duplicate highly detailed brown-jacket men with varied lightweight male/female NPCs in contemporary warm-weather clothes. Morning light; no wholesale souvenir fantasy, no text or lettering.\nStyle/medium: polished real-time Blender/Babylon game environment, realistic believable material roles, modest affordable geometry. Background adult people must be deliberately simple Blender low-poly articulated figures with small faces and shared flat fabric materials, varied male/female clothing; NOT photoreal faces or a crowd of cloned people. Existing female protagonist ivory tunic, beige trousers, cocoa headscarf and white trainers remains unchanged. Do not move the primary landmarks or action anchors or camera. Preserve original route clearances. No cinematic depth of field or exaggerated god rays. Remove cyan navigation line, yellow markers and HUD. No text, labels, typography, logo, watermark, split panel or collage. One full landscape scene.",
+      "original": "exec-ea29b7a1-1b4e-4661-a4bb-ad87cac5e2ba.png",
+      "file": "assets-src/references/egypt/scenery-v3/targets/cairo-shops-v3.png",
+      "inputScreenshot": "output/playwright/egypt-upgrade-v3/baseline/cairo-shops.png",
+      "referencePhoto": "assets-src/references/egypt/places/egypt-cairo-street.jpg",
+      "kind": "AI visual target, not photograph or delivered game",
+      "version": 3,
+      "sha256": "3e9763de67c979115d411df42747868f754403140d8b95e8cb4ec4c0396f60e3"
+    },
+    {
+      "id": "cairo-meal",
+      "prompt": "Use case: stylized-concept\nAsset type: AI visual target for a current educational 3D game, not an actual photograph or delivered game capture.\nInput images: Image 1 is the current game screenshot and locks exact camera perspective, primary interaction anchor positions, protagonist identity and relative scale. Image 2 is an actual place photograph for environmental materials, building vocabulary and vegetation only, not a replacement composition.\nPrimary request: Cairo small everyday breakfast shop. Lock camera, player identity, table, seat and counter positions from screenshot. Refine the shaded shop interior and side seating pocket: open frontage, practical serving counter with Egyptian ful cooking pot, baladi flatbread baskets, simple ceramic bowls, spoon, water bottle, trays and clean worn tables. A simple low-poly server behind the counter and 2 seated regular customers at other tables, keep the player's table clear for the existing meal. Subtle bread/food texture and grounded contact shading, plaster/wood/metal separation, warm morning beyond awning. No ornate restaurant, no new dish or dark night lighting.\nStyle/medium: polished real-time Blender/Babylon game environment, realistic believable material roles, modest affordable geometry. Background adult people must be deliberately simple Blender low-poly articulated figures with small faces and shared flat fabric materials, varied male/female clothing; NOT photoreal faces or a crowd of cloned people. Existing female protagonist ivory tunic, beige trousers, cocoa headscarf and white trainers remains unchanged. Do not move the primary landmarks or action anchors or camera. Preserve original route clearances. No cinematic depth of field or exaggerated god rays. Remove cyan navigation line, yellow markers and HUD. No text, labels, typography, logo, watermark, split panel or collage. One full landscape scene.",
+      "original": "exec-13d28a00-ebcd-46eb-9088-1d31032ec4e4.png",
+      "file": "assets-src/references/egypt/scenery-v3/targets/cairo-meal-v3.png",
+      "inputScreenshot": "output/playwright/egypt-upgrade-v3/baseline/cairo-meal.png",
+      "referencePhoto": "assets-src/references/egypt/places/egypt-cairo-street.jpg",
+      "kind": "AI visual target, not photograph or delivered game",
+      "version": 3,
+      "sha256": "9e5ec000dfcc1b28817bd9f2590d232ae5b9b7ca1b3a1b4f2db353818c774504"
+    }
+  ],
+  "review": {
+    "adopted": "Stone erosion, local material vocabulary, layered vegetation, inhabited small-group spaces; preserve source camera and existing action anchors.",
+    "excluded": "Generated rearrangements are not surveyed geography. No orange ripe date clusters copied as June crop evidence; no photoreal faces, oversized tourism facilities or altered protagonist."
+  }
+}

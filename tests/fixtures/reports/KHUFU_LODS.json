@@ -1,0 +1,14 @@
+[
+  {
+    "url": "/assets/egypt/landmarks/khufu-meshy-lod1.glb",
+    "triangles": 23951,
+    "originalTriangles": 62155,
+    "texturesShared": true
+  },
+  {
+    "url": "/assets/egypt/landmarks/khufu-meshy-lod2.glb",
+    "triangles": 7998,
+    "originalTriangles": 62155,
+    "texturesShared": true
+  }
+]

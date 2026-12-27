@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "families": {
+    "coupe": {
+      "sourceUrl": "/assets/life/traffic-meshy-v1/coupe.glb",
+      "sha256": "09962731ec317da0952d529ff401766208a035db31f733c47aeb5bb94541da85",
+      "parts": [
+        {
+          "id": "/meshes/0/primitives/0",
+          "sourceVertices": 42511,
+          "sourceIndices": 113847,
+          "material": "Traffic coupe surface"
+        }
+      ],
+      "levels": [
+        {
+          "url": "/assets/life/traffic-meshy-v1/lods/coupe-lod1-670639f68912.glb",
+          "sha256": "670639f68912c74ab3fc13d9a8008b1aa877a1f2a16f3bb0235c7052b785fc6b",
+          "bytes": 383780,
+          "decodedBufferBytes": 774292,
+          "parts": [
+            {
+              "id": "/meshes/0/primitives/0",
+              "sourceVertices": 42511,
+              "sourceIndices": 113847,
+              "vertices": 26438,
+              "indices": 61383,
+              "localError": 0.003941402770578861,
+              "material": "Traffic coupe surface"
+            }
+          ]
+        },
+        {
+          "url": "/assets/life/traffic-meshy-v1/lods/coupe-lod2-ee47b032cfa8.glb",
+          "sha256": "ee47b032cfa8a2d4e76a66abc3f9026b2dddb1a0ec99a2a69f7243e0776daf63",
+          "bytes": 322228,
+          "decodedBufferBytes": 626656,
+          "parts": [
+            {
+              "id": "/meshes/0/primitives/0",
+              "sourceVertices": 42511,
+              "sourceIndices": 113847,
+              "vertices": 21899,
+              "indices": 47169,
+              "localError": 0.007825890555977821,
+              "material": "Traffic coupe surface"
+            }
+          ]
+        }
+      ]
+    },
+    "jeep": {
+      "sourceUrl": "/assets/life/traffic-meshy-v1/jeep.glb",
+      "sha256": "7d51a031554c49cba8f8c7715f3a33fa00aba4c2b6407bb26cb035d10f4970b7",
+      "parts": [
+        {
+          "id": "/meshes/0/primitives/0",
+          "sourceVertices": 437222,
+          "sourceIndices": 952158,
+          "material": "Traffic jeep surface"
+        }
+      ],
+      "levels": [
+        {
+          "url": "/assets/life/traffic-meshy-v1/lods/jeep-lod1-b81e43b0cfc5.glb",
+          "sha256": "b81e43b0cfc5c06fe632c9224aa0080882c65752630fb5f1b8c286b2f221084c",
+          "bytes": 968996,
+          "decodedBufferBytes": 1916708,
+          "parts": [
+            {
+              "id": "/meshes/0/primitives/0",
+              "sourceVertices": 437222,
+              "sourceIndices": 952158,
+              "vertices": 57859,
+              "indices": 189882,
+              "localError": 0.0034760585986077785,
+              "material": "Traffic jeep surface"
+            }
+          ]
+        },
+        {
+          "url": "/assets/life/traffic-meshy-v1/lods/jeep-lod2-48667e9c92eb.glb",
+          "sha256": "48667e9c92eb7bba11e2c00ed8f5bd5b401912a908446a0b02c3912f5398ed9c",
+          "bytes": 297368,
+          "decodedBufferBytes": 561248,
+          "parts": [
+            {
+              "id": "/meshes/0/primitives/0",
+              "sourceVertices": 437222,
+              "sourceIndices": 952158,
+              "vertices": 15781,
+              "indices": 61407,
+              "localError": 0.010302677750587463,
+              "material": "Traffic jeep surface"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

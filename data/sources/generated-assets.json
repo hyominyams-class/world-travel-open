@@ -1,0 +1,18 @@
+{
+  "tool": "built-in image_gen",
+  "createdAt": "2026-09-09",
+  "assets": [
+    {
+      "id": "granite-paving-v1",
+      "path": "assets-src/textures/generated/granite-paving-v1.png",
+      "prompt": "Use case: photorealistic-natural. Asset type: a single PBR base-color texture candidate for a Blender educational 3D walking game set at Namsan Park, Seoul. Primary request: make one perfectly top-down, edge-to-edge square texture of muted cool grey Korean granite pedestrian paving, rectangular approximately 40 by 60 cm honed rough stone slabs in running bond with very narrow dull grey mortar joints. The image covers roughly 2.4 by 2.4 metres, showing several complete slabs. Realistic tiny salt-and-pepper mineral grain, restrained natural variation, subtle wear, calm mid-grey not beige. Orthographic surface only, uniformly diffuse flat illumination, no cast shadows, no ambient occlusion darkening, no directional sun, no perspective, no wet reflections, no plants, no debris, no scene, no text, no labels, no borders, no color palette. Seamless tileable across all four edges as well as possible. This is a newly generated material candidate inspired by common granite paving, not a photo or scan of a particular real pavement. Highest useful square resolution. Deliver exactly the texture, not a material sphere or a collage.",
+      "status": "candidate; repeat seams and physical scale not verified"
+    },
+    {
+      "id": "pine-bark-v1",
+      "path": "assets-src/textures/generated/pine-bark-v1.png",
+      "prompt": "Use case: photorealistic-natural. Asset type: a single square surface texture candidate for a Korean red pine tree trunk in a Blender 3D nature exploration game. Primary request: create an edge-to-edge flattened close-up surface of mature Korean red pine bark (Pinus densiflora), with irregular thin warm reddish grey-brown plates, deep narrow natural fissures and a few cool grey aged patches. The image covers about 80 by 80 centimetres of bark. Photorealistic detailed surface, small-scale granular cracks and restrained low-contrast earthy colors. The bark runs vertically. Flat diffuse cross-polarized-style illumination; base-color texture only, without cast shadows, a lit side, baked ambient occlusion, lens perspective, a cylinder shape, ground, leaves, moss, insects, labels or text. Seamless tileable across all four edges as well as possible. It is an original generated generic material candidate, not a scan or factual image of a particular tree at Namsan. Highest useful square resolution; output only the single texture, not a collage, material sphere or scene.",
+      "status": "candidate; contains cavity shading, not calibrated albedo"
+    }
+  ]
+}

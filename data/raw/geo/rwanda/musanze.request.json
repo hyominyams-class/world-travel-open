@@ -1,0 +1,16 @@
+{
+  "retrievedAt": "2026-10-25T05:41:46.622021+00:00",
+  "endpoint": "https://api.openstreetmap.org/api/0.6/map?bbox=29.629,-1.505,29.642,-1.494",
+  "bbox": [
+    -1.505,
+    29.629,
+    -1.494,
+    29.642
+  ],
+  "sha256": "acce8cab81f8ad44cf3ffc76d4630fc93235fcf9acbadfd458fdba1934af8fb6",
+  "attribution": "\u00a9 OpenStreetMap contributors, ODbL 1.0",
+  "failures": [
+    "The read operation timed out",
+    "HTTP Error 502: Bad Gateway"
+  ]
+}

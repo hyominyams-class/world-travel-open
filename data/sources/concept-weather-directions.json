@@ -1,0 +1,19 @@
+{
+  "id": "namsan-weather-directions-v1",
+  "path": "assets-src/concepts/namsan-weather-directions-v1.png",
+  "tool": "built-in image_gen",
+  "prompt": "Use case: lighting-weather. Asset type: one four-panel seasonal lighting and weather direction sheet for a Blender educational climate exploration environment. Edit target/reference: the supplied generated Namsan key-art image. Create a precise clean 2x2 grid of four views of the SAME scene from exactly the SAME camera; thin plain neutral gutters only, no labels or text. Preserve the tower silhouette, octagonal pavilion structure, stone path, steps, railings, camera, object placement and perspective in all four panels. Top left: same calm clear summer daylight, lush broadleaf and pine foliage, readable shadows. Top right: summer overcast light rain, slate soft cloud sky, naturally darker damp granite and modest broken surface reflections, small rain streaks in open air, pavilion interior and under its eaves remains visibly sheltered and drier; do not use a flood or thunderstorm. Bottom left: a clear very cold winter day with bare broadleaf branches but evergreen pine needles remaining, dry pale stone, pale sun and crisp air; NO snow accumulation or falling snow, because the chosen actual cold weather data contains no snowfall. Bottom right: mild autumn daylight and gentle wind, some broadleaf trees ochre/rust but pine stays green, a few windblown fallen leaves along the ground, naturally moderate colors. High quality grounded 3D game concept rendering, real-world proportions, rich yet restrained materials, calm educational exploration rather than cinematic disaster. No people, UI, unreadable lettering, watermark, fantasy objects, sandstorm or altered buildings. This is a generated comparative production reference, not photographic weather evidence.",
+  "parent": "namsan-summer-keyart-v1",
+  "panelOrder": [
+    "summer clear",
+    "summer rain",
+    "dry winter cold",
+    "autumn wind"
+  ],
+  "status": "mood reference, not physical simulation or observed weather",
+  "critique": [
+    "Winter preserves evergreen pines and has no false snowfall.",
+    "Rain panel shows wetter paving; actual prototype rain is much lighter (0.1–0.2mm/h interval).",
+    "Some stone joint and tree geometry drift exists between panels; never extract separate environment meshes from these pictures."
+  ]
+}

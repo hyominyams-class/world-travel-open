@@ -1,0 +1,75 @@
+/* In-game navigation and the field guide only. Keep the title and Yuna's tickets independent. */
+.travel-game {
+ --travel-copy-weight: 550;
+ --travel-label-weight: 650;
+ --travel-heading-weight: 760;
+}
+.travel-game .travel-hud .travel-location,
+.travel-game .travel-objective h1,
+.travel-game .mobile-hud-lead .mobile-hud-objective h1,
+.travel-game .travel-stamina-head strong,
+.travel-game .travel-action-dock .travel-interact kbd {
+ font-weight:var(--travel-heading-weight);
+}
+.travel-game .travel-hud :is(.travel-weather,.travel-eg-date),
+.travel-game .travel-hud-tools,
+.travel-game .travel-objective-heading>div>span,
+.travel-game .travel-waypoint small,
+.travel-game .travel-action-dock :is(button,select,small,.travel-action-status),
+.travel-game .travel-stamina :is(.travel-stamina-head,small),
+.travel-game .travel-look-hint :is(span,small,kbd),
+.travel-game .travel-feedback :is(p,small),
+.travel-game .mobile-hud-lead :is(.mobile-hud-distance,.mobile-hud-stamina.has-status>small),
+.travel-game .travel-action-dock .travel-quick-choice kbd,
+.travel-game .travel-field-question {
+ font-weight:var(--travel-label-weight);
+}
+.travel-game .travel-objective-heading>div>span,
+.travel-game .travel-look-hint>small,
+.travel-game .travel-stamina small {
+ color:#d1dcdc;
+}
+.travel-game .mobile-hud-lead .mobile-hud-distance {font-size:13px}
+.travel-game .travel-objective-heading>div>span {font-size:13px}
+@media(min-width:1101px) and (min-height:551px) {
+ .travel-game .travel-action-dock .travel-quick-choice {font-size:14px}
+ .travel-game .travel-hud .travel-weather {font-size:15px}
+ .travel-game .travel-look-hint {font-size:13px}
+}
+
+.travel-game .travel-field-dialog :is(.travel-field-guide,.atlas),
+.travel-game .travel-field-dialog :is(.travel-field-guide,.atlas) :is(p,figcaption),
+.travel-game .mobile-hud-dialog .travel-dialog-body {
+ font-weight:var(--travel-copy-weight);
+}
+.travel-game .travel-field-dialog .travel-field-guide :is(figcaption small,.travel-photo-credit),
+.travel-game .travel-field-dialog .atlas :is(small,a),
+.travel-game .travel-field-dialog .food-count {
+ font-weight:600;
+}
+.travel-game .travel-field-dialog .travel-field-guide figcaption small {
+ color:#d2dfdc;
+ font-size:13px;
+ line-height:1.5;
+}
+.travel-game .travel-field-dialog :is(.atlas-category,.atlas-place,.atlas h4,.atlas-diagram output),
+.travel-game .travel-field-dialog .travel-dialog-body button:not(.travel-icon),
+.travel-game .mobile-hud-dialog .travel-dialog-body button:not(.travel-icon) {
+ font-weight:var(--travel-label-weight);
+}
+.travel-game .travel-field-dialog .atlas :is(h3,figcaption strong),
+.travel-game .travel-field-dialog .travel-field-tabs button[aria-selected=true],
+.travel-game .travel-field-dialog .travel-field-guide .food-badge {
+ font-weight:var(--travel-heading-weight);
+}
+.travel-game .travel-field-dialog .travel-field-guide .travel-field-grid figcaption>p {
+ font-size:16px;
+ line-height:1.58;
+}
+.travel-game .travel-field-dialog .atlas-note p {font-size:16px;line-height:1.62}
+.travel-game .travel-field-dialog .atlas-note figcaption strong {font-size:16px}
+@media(max-height:500px),(max-width:540px) {
+ .travel-game .travel-field-dialog .travel-field-guide .travel-field-grid figcaption>p,
+ .travel-game .travel-field-dialog .atlas-note p {font-size:15px;line-height:1.55}
+ .travel-game .travel-field-dialog .travel-field-guide figcaption small {font-size:12px}
+}

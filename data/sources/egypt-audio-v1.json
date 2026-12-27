@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "camel-hoof",
+      "path": "public/audio/egypt/camel-hoof-v1.wav",
+      "source": "Deterministic authored filtered-noise/low-frequency contact sound; not a location recording",
+      "sampleRate": 24000,
+      "durationSeconds": 0.19,
+      "seed": 20261001,
+      "sha256": "0427ec1fd17ac151a6f97c766dc4ec9a7bdb7840d4547cb675bf197a72632eba"
+    },
+    {
+      "id": "foot-sand",
+      "path": "public/audio/egypt/foot-sand-v1.wav",
+      "source": "Deterministic authored filtered-noise/low-frequency contact sound; not a location recording",
+      "sampleRate": 24000,
+      "durationSeconds": 0.12,
+      "seed": 20261001,
+      "sha256": "085dd75ae498f52cabd0b304ab5d4450933665b7f839a32f0b1e2c9173208a42"
+    }
+  ],
+  "ambient": "Existing authored wind fallback with saved dust-event strength; existing general city recording muted at Giza and Siwa."
+}

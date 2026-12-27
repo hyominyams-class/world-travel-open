@@ -1,0 +1,281 @@
+{
+ "version": 1,
+ "sources": [
+  {
+   "id": "snow",
+   "title": "42 Snow and Gravel Footsteps",
+   "author": "Corsica_S; editing and CC0 release by Iwan Gabovitch (qubodup)",
+   "license": "CC0-1.0",
+   "url": "https://opengameart.org/content/42-snow-and-gravel-footsteps",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "archive": "snow.7z",
+   "archiveSha256": "206306b51f8eeedf82043d6628174ec8ff9b16230dffb5192a5c74688e62abd4",
+   "checkedAt": "2026-12-06"
+  },
+  {
+   "id": "steps",
+   "title": "Different steps on wood, stone, leaves, gravel and mud",
+   "author": "TinyWorlds",
+   "license": "CC0-1.0",
+   "url": "https://opengameart.org/content/different-steps-on-wood-stone-leaves-gravel-and-mud",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "archive": "steps.zip",
+   "archiveSha256": "987d072b7deaa65177e005ddd8185f2351be7c9a76cd7575dea560549c39b33b",
+   "checkedAt": "2026-12-06"
+  },
+  {
+   "id": "rain",
+   "title": "Rain (loopable)",
+   "author": "Ylmir",
+   "license": "CC0-1.0",
+   "url": "https://opengameart.org/content/rain-loopable",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "archive": "rain.zip",
+   "archiveSha256": "e68f3e1c77493cf43bec84cebff5043bff6be9ce16d59b24caa988cd460aa75b",
+   "checkedAt": "2026-12-06"
+  },
+  {
+   "id": "wind-natural",
+   "title": "Mild Wind Background Noise",
+   "author": "Bashar3A",
+   "license": "CC0-1.0",
+   "url": "https://opengameart.org/content/mild-wind-background-noise",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "archive": "wind-natural.wav",
+   "archiveSha256": "9f1fd5c8b37949e6889a7f6acbd822f66e0ab4e918d72bda58d8d8c2c7e85a80",
+   "checkedAt": "2026-12-06"
+  },
+  {
+   "id": "wind",
+   "title": "Wind Loop / Wind, Synthesized, A.wav",
+   "author": "Jonathan Shaw (InspectorJ); loop edit by AntumDeluge",
+   "license": "CC-BY-3.0",
+   "url": "https://opengameart.org/content/wind-loop",
+   "originalUrl": "https://freesound.org/people/InspectorJ/sounds/376415/",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "archive": "wind.ogg",
+   "note": "Synthesized wind, not a field recording; filtered, normalized and looped for this game.",
+   "archiveSha256": "46fb46bd4b4a89ae523a2f4de781e9a1552fc8febaa2b2b6f039990648240121",
+   "checkedAt": "2026-12-06",
+   "originalLicense": "CC-BY-4.0",
+   "originalLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "licenseNote": "The OGA loop page labels the derivative CC BY 3.0; the original Freesound page currently labels the source CC BY 4.0. Both authors, pages, notices and license links are credited."
+  }
+ ],
+ "assets": [
+  {
+   "id": "snow-1",
+   "sourceId": "snow",
+   "original": "assets-src/audio/cc-weather-v1/snow/Corsica_S-Walking_in_Snow/Corsica_S-Walking_on_snow_covered_gravel_and_ice_01.flac",
+   "originalSha256": "5cafa1340f3c981c6c624c15f925373d0bb9c44a2e1c806ac1d7dc31cdb8cdfe",
+   "runtime": "public/audio/cc-weather-v1/snow-1.mp3",
+   "runtimeSha256": "646bad203c0a1ca53b2d66ace11a5ad16f688537cba05af8a805ddfc7f2f8ee7",
+   "loop": false,
+   "durationSeconds": 0.442381,
+   "bytes": 6504,
+   "processing": "highpass=f=45,loudnorm=I=-22:TP=-3:LRA=6; 3ms/12ms edge fades"
+  },
+  {
+   "id": "snow-2",
+   "sourceId": "snow",
+   "original": "assets-src/audio/cc-weather-v1/snow/Corsica_S-Walking_in_Snow/Corsica_S-Walking_on_snow_covered_gravel_and_ice_02.flac",
+   "originalSha256": "a801a7bd981281625d92c41ac1b88f4760bf7d287f21348208a91fb8c2726f47",
+   "runtime": "public/audio/cc-weather-v1/snow-2.mp3",
+   "runtimeSha256": "b6881c1e5880a9c69b90e88c4b4e951b7ed10da4aaac1b34e8f4c66e47b9de04",
+   "loop": false,
+   "durationSeconds": 0.63,
+   "bytes": 9012,
+   "processing": "highpass=f=45,loudnorm=I=-22:TP=-3:LRA=6; 3ms/12ms edge fades"
+  },
+  {
+   "id": "snow-3",
+   "sourceId": "snow",
+   "original": "assets-src/audio/cc-weather-v1/snow/Corsica_S-Walking_in_Snow/Corsica_S-Walking_on_snow_covered_gravel_and_ice_03.flac",
+   "originalSha256": "17b53cd24dc83ef457206e6dfa03d51be6197cd7b5fd33f6dbdf49fdf76ded48",
+   "runtime": "public/audio/cc-weather-v1/snow-3.mp3",
+   "runtimeSha256": "9c4fdbbc580ba04e86c5d0337d82da0b3f4d338951d9ba739d0d5580cd7cc50c",
+   "loop": false,
+   "durationSeconds": 0.637234,
+   "bytes": 9009,
+   "processing": "highpass=f=45,loudnorm=I=-22:TP=-3:LRA=6; 3ms/12ms edge fades"
+  },
+  {
+   "id": "snow-4",
+   "sourceId": "snow",
+   "original": "assets-src/audio/cc-weather-v1/snow/Corsica_S-Walking_in_Snow/Corsica_S-Walking_on_snow_covered_gravel_and_ice_04.flac",
+   "originalSha256": "b10c0da38f85a76bf04246fac369b651dee07be4dac0ea97ffc49b040da954ff",
+   "runtime": "public/audio/cc-weather-v1/snow-4.mp3",
+   "runtimeSha256": "dfe3df55e369115ff14cd41b95937fd99f951d00fbf21fcf9e712c9b61ca42d2",
+   "loop": false,
+   "durationSeconds": 0.609093,
+   "bytes": 8696,
+   "processing": "highpass=f=45,loudnorm=I=-22:TP=-3:LRA=6; 3ms/12ms edge fades"
+  },
+  {
+   "id": "snow-5",
+   "sourceId": "snow",
+   "original": "assets-src/audio/cc-weather-v1/snow/Corsica_S-Walking_in_Snow/Corsica_S-Walking_on_snow_covered_gravel_and_ice_05.flac",
+   "originalSha256": "93632520360c42e125cab0994de4c5b0e4a9ec6bbe6f8ce3a528f00ca0d6329e",
+   "runtime": "public/audio/cc-weather-v1/snow-5.mp3",
+   "runtimeSha256": "f1cbe65dd9d93fe60256a2914a5dac883d45473d80b8cd5aef6b7c44efb987b7",
+   "loop": false,
+   "durationSeconds": 0.620635,
+   "bytes": 8696,
+   "processing": "highpass=f=45,loudnorm=I=-22:TP=-3:LRA=6; 3ms/12ms edge fades"
+  },
+  {
+   "id": "snow-6",
+   "sourceId": "snow",
+   "original": "assets-src/audio/cc-weather-v1/snow/Corsica_S-Walking_in_Snow/Corsica_S-Walking_on_snow_covered_gravel_and_ice_06.flac",
+   "originalSha256": "77d64aada72f0965547ea8744ad4dd82c66abfe27f263ac32275b93a1e95619e",
+   "runtime": "public/audio/cc-weather-v1/snow-6.mp3",
+   "runtimeSha256": "3211c158d1d13689dae7b27f5682a9d3a04ba53fb2ad6705a9ab8dbce5a5060a",
+   "loop": false,
+   "durationSeconds": 0.674762,
+   "bytes": 9323,
+   "processing": "highpass=f=45,loudnorm=I=-22:TP=-3:LRA=6; 3ms/12ms edge fades"
+  },
+  {
+   "id": "stone-1",
+   "sourceId": "steps",
+   "original": "assets-src/audio/cc-weather-v1/steps/stone01.ogg",
+   "originalSha256": "99b04d784eb6b531777a64fb0e319f104eb7cdd6b625c1fac68f511605930a2c",
+   "runtime": "public/audio/cc-weather-v1/stone-1.mp3",
+   "runtimeSha256": "970cd52eb0e64b4fd4a6f44dc0a7185ec3f43db017cdc548fecc624c4f7f3a95",
+   "loop": false,
+   "durationSeconds": 0.293469,
+   "bytes": 4433,
+   "processing": "highpass=f=45,loudnorm=I=-22:TP=-3:LRA=6; 3ms/12ms edge fades"
+  },
+  {
+   "id": "wood-1",
+   "sourceId": "steps",
+   "original": "assets-src/audio/cc-weather-v1/steps/wood01.ogg",
+   "originalSha256": "482d97c5e1e6eb7b239be46f25d093ebebb94cefb56eedb04807b6a5dc68e972",
+   "runtime": "public/audio/cc-weather-v1/wood-1.mp3",
+   "runtimeSha256": "bc2fcf50e9a007e90bd5400aa748d338a55a38995af3afddf0c55ea40e82b651",
+   "loop": false,
+   "durationSeconds": 0.241655,
+   "bytes": 3806,
+   "processing": "highpass=f=45,loudnorm=I=-22:TP=-3:LRA=6; 3ms/12ms edge fades"
+  },
+  {
+   "id": "wood-2",
+   "sourceId": "steps",
+   "original": "assets-src/audio/cc-weather-v1/steps/wood02.ogg",
+   "originalSha256": "588bb121bd3db005b4c2a5b55c1cf39b8ec620f820c2123ac1f62748d132dac2",
+   "runtime": "public/audio/cc-weather-v1/wood-2.mp3",
+   "runtimeSha256": "f829f0865c2b50bbda5b0b9baa9b143227b59cc69cce7cbae1ad390dcbc77575",
+   "loop": false,
+   "durationSeconds": 0.241655,
+   "bytes": 3806,
+   "processing": "highpass=f=45,loudnorm=I=-22:TP=-3:LRA=6; 3ms/12ms edge fades"
+  },
+  {
+   "id": "wood-3",
+   "sourceId": "steps",
+   "original": "assets-src/audio/cc-weather-v1/steps/wood03.ogg",
+   "originalSha256": "9b677c284389163f132b94e1323ea713a4c7ac9d5fba849cf7cbf8b53a1627e2",
+   "runtime": "public/audio/cc-weather-v1/wood-3.mp3",
+   "runtimeSha256": "5f68a0a68f6d25c621263c3492b62a621e1ab03475cb2c5639393a9423477ef5",
+   "loop": false,
+   "durationSeconds": 0.317914,
+   "bytes": 4747,
+   "processing": "highpass=f=45,loudnorm=I=-22:TP=-3:LRA=6; 3ms/12ms edge fades"
+  },
+  {
+   "id": "mud-1",
+   "sourceId": "steps",
+   "original": "assets-src/audio/cc-weather-v1/steps/mud02.ogg",
+   "originalSha256": "354682c2cb340cd787d892d31beb87c45dda94ca6e8363b16828ab2f1d129b82",
+   "runtime": "public/audio/cc-weather-v1/mud-1.mp3",
+   "runtimeSha256": "3987cb0bf6f792afc36320cd59741146a3ca29a4279f6e89ad087af26e5869e6",
+   "loop": false,
+   "durationSeconds": 0.259932,
+   "bytes": 3806,
+   "processing": "highpass=f=45,loudnorm=I=-22:TP=-3:LRA=6; 3ms/12ms edge fades"
+  },
+  {
+   "id": "gravel-1",
+   "sourceId": "steps",
+   "original": "assets-src/audio/cc-weather-v1/steps/gravel.ogg",
+   "originalSha256": "34e6057ec1581b5cb8802e4942952b00b1dac235bfcb0ed8cff0ceb15a3ebbbf",
+   "runtime": "public/audio/cc-weather-v1/gravel-1.mp3",
+   "runtimeSha256": "c04518932034f8eae58be75dd16b1087d227bb2c8ce92f65d2fc0e17ff54017f",
+   "loop": false,
+   "durationSeconds": 0.7039,
+   "bytes": 9135,
+   "processing": "highpass=f=45,loudnorm=I=-22:TP=-3:LRA=6; 3ms/12ms edge fades"
+  },
+  {
+   "id": "leaves-1",
+   "sourceId": "steps",
+   "original": "assets-src/audio/cc-weather-v1/steps/leaves01.ogg",
+   "originalSha256": "93b3bbcd06380eec54335d1869924db6ff2cc6c1cb103502133d78484c5ca836",
+   "runtime": "public/audio/cc-weather-v1/leaves-1.mp3",
+   "runtimeSha256": "39316de7affc70d76bdd1485501e1afc997be244f8d09e640d1443958182e575",
+   "loop": false,
+   "durationSeconds": 0.39127,
+   "bytes": 5374,
+   "processing": "highpass=f=45,loudnorm=I=-22:TP=-3:LRA=6; 3ms/12ms edge fades"
+  },
+  {
+   "id": "leaves-2",
+   "sourceId": "steps",
+   "original": "assets-src/audio/cc-weather-v1/steps/leaves02.ogg",
+   "originalSha256": "477c35bfd3f740915b24f93cb66364523217692d2749057f9b8be162eb8209f4",
+   "runtime": "public/audio/cc-weather-v1/leaves-2.mp3",
+   "runtimeSha256": "fc734ec5bbea5836f5c29318d41a8c7dab7f5cd8d73e7c4b55a9d249600f65fd",
+   "loop": false,
+   "durationSeconds": 0.474286,
+   "bytes": 6627,
+   "processing": "highpass=f=45,loudnorm=I=-22:TP=-3:LRA=6; 3ms/12ms edge fades"
+  },
+  {
+   "id": "rain",
+   "sourceId": "rain",
+   "original": "assets-src/audio/cc-weather-v1/rain/1.ogg",
+   "originalSha256": "4f659f68cf5219007d0bb0969a1862491ceee4057fda4c491c6001e8608fa2cb",
+   "runtime": "public/audio/cc-weather-v1/rain.mp3",
+   "runtimeSha256": "f4e597b7f9d71247b5c8c307f3ea14198aca32e729e1332644afb90c254569e8",
+   "loop": true,
+   "durationSeconds": 11.0,
+   "bytes": 177258,
+   "processing": "highpass=f=45,loudnorm=I=-25:TP=-3:LRA=8; 1-second cyclic overlap"
+  },
+  {
+   "id": "wind",
+   "sourceId": "wind-natural",
+   "original": "assets-src/audio/cc-weather-v1/wind-natural.wav",
+   "originalSha256": "9f1fd5c8b37949e6889a7f6acbd822f66e0ab4e918d72bda58d8d8c2c7e85a80",
+   "runtime": "public/audio/cc-weather-v1/wind.mp3",
+   "runtimeSha256": "05c758caaf9fce356f815004ef13d61bbc351b120618e44445246fbcffadbe01",
+   "loop": true,
+   "durationSeconds": 11.0,
+   "bytes": 177295,
+   "processing": "highpass=f=45,loudnorm=I=-25:TP=-3:LRA=8; 1-second cyclic overlap"
+  },
+  {
+   "id": "storm-wind",
+   "sourceId": "wind",
+   "original": "assets-src/audio/cc-weather-v1/wind.ogg",
+   "originalSha256": "46fb46bd4b4a89ae523a2f4de781e9a1552fc8febaa2b2b6f039990648240121",
+   "runtime": "public/audio/cc-weather-v1/storm-wind.mp3",
+   "runtimeSha256": "ca8d274b342225e4f350e77bfaf3706f280c80899daa864f9a2c7a72a550532a",
+   "loop": true,
+   "durationSeconds": 11.0,
+   "bytes": 177258,
+   "processing": "highpass=f=45,lowpass=f=5000,loudnorm=I=-25:TP=-3:LRA=8; 1-second cyclic overlap"
+  }
+ ],
+ "rejected": [
+  {
+   "url": "https://opengameart.org/content/thunder-rain-and-wind",
+   "reason": "GPL-only, outside requested licenses"
+  },
+  {
+   "url": "https://opengameart.org/content/foot-walking-step-sounds-on-stone-water-snow-wood-and-dirt",
+   "reason": "GPL-only, outside requested licenses"
+  }
+ ]
+}

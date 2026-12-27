@@ -1,0 +1,182 @@
+{
+  "version": 1,
+  "kind": "ImageGen illustration",
+  "assets": [
+    {
+      "id": "kr_hotteok",
+      "prompt": "Photorealistic food illustration for a children's world geography field guide, landscape 3:2 composition, single image. Korean winter street snack hotteok, a small stack of round, pan-griddled and browned flat pancakes on plain paper, one torn to show a little molten brown sugar and cinnamon, no syrup poured on top. Beautiful documentary food styling, gently elevated three-quarter close up, food centered and fully in frame, soft directional window light, natural colors and believable textures, modest regional setting. No people, no writing, no watermarks, no branding, no flags.",
+      "original": "exec-28e5fe55-c6be-4305-a688-eae17d3d399e.png",
+      "archive": "assets-src/culture/food-v1/kr_hotteok.png",
+      "sourceSha256": "cd2b426d6e1dc4974a8488c20971fdd03082952471660a96ef93afbe334705d0",
+      "file": "public/assets/travel/field-guide/food/kr_hotteok-v1.webp",
+      "sha256": "f061c830c630aa6391aeabcc15617a034cee3e04f59021498076ee92808241d3",
+      "bytes": 56918,
+      "encoding": "cwebp -q 78 -resize 720 0"
+    },
+    {
+      "id": "kr_gimbap",
+      "prompt": "Photorealistic food illustration for a children's world geography field guide, landscape 3:2 composition, single image. Korean gimbap, neat slices of one roll with glossy black seaweed outside a thin layer of white rice surrounding yellow pickled radish, spinach, carrot and egg, on a simple steel snack tray. Beautiful documentary food styling, gently elevated three-quarter close up, food centered and fully in frame, soft directional window light, natural colors and believable textures, modest regional setting. No people, no writing, no watermarks, no branding, no flags.",
+      "original": "exec-742f3f6b-e51b-47af-ad0d-7a947081aaa8.png",
+      "archive": "assets-src/culture/food-v1/kr_gimbap.png",
+      "sourceSha256": "4daa6ce2ff12750c755e45262c6b029b7aa5beb2c1f3abaf2ec0b73e36fdb63d",
+      "file": "public/assets/travel/field-guide/food/kr_gimbap-v1.webp",
+      "sha256": "6d72d0c862fab2ed349ff59d10c4ee482fdb7d7c22ef50596bf5db46d5df338c",
+      "bytes": 67618,
+      "encoding": "cwebp -q 78 -resize 720 0"
+    },
+    {
+      "id": "kr_omija",
+      "prompt": "Photorealistic food illustration for a children's world geography field guide, landscape 3:2 composition, single image. Korean omija-cha, translucent ruby red five-flavor berry tea in a small clear glass cup on a light wooden tray, with a few red schisandra berries on a tiny plate. Beautiful documentary food styling, gently elevated three-quarter close up, food centered and fully in frame, soft directional window light, natural colors and believable textures, modest regional setting. No people, no writing, no watermarks, no branding, no flags.",
+      "original": "exec-6a1169d3-ea8f-4bc3-a29a-dd01d66f6ac9.png",
+      "archive": "assets-src/culture/food-v1/kr_omija.png",
+      "sourceSha256": "db1f6f29510498f69ccdc968138fbaac66fcc5c0458da0ce43b8fe8ced86c900",
+      "file": "public/assets/travel/field-guide/food/kr_omija-v1.webp",
+      "sha256": "97d2c32386de8a745e6286e1aeb30bcb62fc1419dbca51e5e012d61281af92e1",
+      "bytes": 64394,
+      "encoding": "cwebp -q 78 -resize 720 0"
+    },
+    {
+      "id": "sg_kaya",
+      "prompt": "Photorealistic food illustration for a children's world geography field guide, landscape 3:2 composition, single image. Singapore kopitiam kaya toast. A tidy stack of thin rectangular toasted white bread sandwiches, greenish golden coconut kaya jam and a slab of pale butter between each pair, on a small cream plate. Beautiful documentary food styling, gently elevated three-quarter close up, food centered and fully in frame, soft directional window light, natural colors and believable textures, modest regional setting. No people, no writing, no watermarks, no branding, no flags.",
+      "original": "exec-531951ba-cdce-4273-84a2-44703667972b.png",
+      "archive": "assets-src/culture/food-v1/sg_kaya.png",
+      "sourceSha256": "dd331b45df3d637265526f1c6a3562181213dce218ef53b3615bd7983bdac975",
+      "file": "public/assets/travel/field-guide/food/sg_kaya-v1.webp",
+      "sha256": "9fa41ddbca33174766d6100229a90ea6ecccf3d90b2f5e482380fe745b82160e",
+      "bytes": 52462,
+      "encoding": "cwebp -q 78 -resize 720 0"
+    },
+    {
+      "id": "sg_chicken",
+      "prompt": "Photorealistic food illustration for a children's world geography field guide, landscape 3:2 composition, single image. Singapore hawker Hainanese chicken rice: pale poached chicken sliced on cucumber, aromatic rice, separate little red chili and ginger dipping sauces on a melamine plate. Beautiful documentary food styling, gently elevated three-quarter close up, food centered and fully in frame, soft directional window light, natural colors and believable textures, modest regional setting. No people, no writing, no watermarks, no branding, no flags.",
+      "original": "exec-a97e5f16-38b2-485a-a083-bc56b6da69c9.png",
+      "archive": "assets-src/culture/food-v1/sg_chicken.png",
+      "sourceSha256": "f8f0fc2d8c185d04b6dd283807f9e44e4bf04c5d9be76ee43d2e208cf7aeb8bb",
+      "file": "public/assets/travel/field-guide/food/sg_chicken-v1.webp",
+      "sha256": "2d5438051ab14b22e8b575fee689aca4da9af3198af04dbc23e5ad79dcfb9e90",
+      "bytes": 39644,
+      "encoding": "cwebp -q 78 -resize 720 0"
+    },
+    {
+      "id": "sg_laksa",
+      "prompt": "Photorealistic food illustration for a children's world geography field guide, landscape 3:2 composition, single image. Singapore laksa, white thick rice noodles in warm orange coconut broth, cooked prawns, golden tofu puffs, fine chopped laksa leaf, in a hawker centre ceramic bowl. Beautiful documentary food styling, gently elevated three-quarter close up, food centered and fully in frame, soft directional window light, natural colors and believable textures, modest regional setting. No people, no writing, no watermarks, no branding, no flags.",
+      "original": "exec-d8f2c3bd-7f05-4bb1-b03b-3af669880b17.png",
+      "archive": "assets-src/culture/food-v1/sg_laksa.png",
+      "sourceSha256": "145297399b7fc6abe6836bc291869d2ebe04b4ee0a94a67d7715c8af66e9d5f1",
+      "file": "public/assets/travel/field-guide/food/sg_laksa-v1.webp",
+      "sha256": "46f2b6b575ad9737d8700dea458d90690e07e0945baeede0d98d21c553a9c2c8",
+      "bytes": 51216,
+      "encoding": "cwebp -q 78 -resize 720 0"
+    },
+    {
+      "id": "eg_taameya",
+      "prompt": "Photorealistic food illustration for a children's world geography field guide, landscape 3:2 composition, single image. Egyptian taameya, several flattened round crisp dark golden green Egyptian fava bean fritters with a few sesame seeds. One broken in two showing vivid green herb interior. Beautiful documentary food styling, gently elevated three-quarter close up, food centered and fully in frame, soft directional window light, natural colors and believable textures, modest regional setting. No people, no writing, no watermarks, no branding, no flags.",
+      "original": "exec-9abda38c-05cb-433c-a152-064cc8078207.png",
+      "archive": "assets-src/culture/food-v1/eg_taameya.png",
+      "sourceSha256": "7684c245a1d958c7dc61deda2827fc462e53d74956e5d2116766760108f88ceb",
+      "file": "public/assets/travel/field-guide/food/eg_taameya-v1.webp",
+      "sha256": "876bc45cfc65be58352613231ecc96798d868a6852aed642582dee1f0d89561d",
+      "bytes": 81212,
+      "encoding": "cwebp -q 78 -resize 720 0"
+    },
+    {
+      "id": "eg_koshary",
+      "prompt": "Photorealistic food illustration for a children's world geography field guide, landscape 3:2 composition, single image. Cairo koshary in a shallow metal bowl. White rice, elbow macaroni, broken spaghetti, dark lentils, chickpeas, vivid tomato sauce, heap of crisp thin caramelised fried onions. Each layer visible. Beautiful documentary food styling, gently elevated three-quarter close up, food centered and fully in frame, soft directional window light, natural colors and believable textures, modest regional setting. No people, no writing, no watermarks, no branding, no flags.",
+      "original": "exec-369b4cca-b4fb-4d45-8336-0e6da0be4733.png",
+      "archive": "assets-src/culture/food-v1/eg_koshary.png",
+      "sourceSha256": "7d606603b2f8f14371883de453fb48d9f37e08e4a0376a049582a42c02b88111",
+      "file": "public/assets/travel/field-guide/food/eg_koshary-v1.webp",
+      "sha256": "9a46150c4124cdca3670f8232817cfee56fc4fa59ea6f70e57a358a9a617b046",
+      "bytes": 81960,
+      "encoding": "cwebp -q 78 -resize 720 0"
+    },
+    {
+      "id": "rw_isombe",
+      "prompt": "Photorealistic food illustration for a children's world geography field guide, landscape 3:2 composition, single image. Rwandan isombe, a serving of finely pounded cooked cassava leaves, thick and moist, deep olive green, in a ceramic bowl with a small wooden spoon. No whole raw leaves. Beautiful documentary food styling, gently elevated three-quarter close up, food centered and fully in frame, soft directional window light, natural colors and believable textures, modest regional setting. No people, no writing, no watermarks, no branding, no flags.",
+      "original": "exec-f192a3d9-8f58-42f2-b5cf-77739f01a696.png",
+      "archive": "assets-src/culture/food-v1/rw_isombe.png",
+      "sourceSha256": "0d20e02cc2e626161b13413950620b11dbe4810a6339ca0f26e00e0d4f494231",
+      "file": "public/assets/travel/field-guide/food/rw_isombe-v1.webp",
+      "sha256": "127f1fb7ba77de1a88cbeb0372b8ca641270e38844e11f08b968552d037c4b9d",
+      "bytes": 78282,
+      "encoding": "cwebp -q 78 -resize 720 0"
+    },
+    {
+      "id": "rw_ugali",
+      "prompt": "Photorealistic food illustration for a children's world geography field guide, landscape 3:2 composition, single image. Rwandan ugali, smooth firm white maize porridge shaped into one simple round dome with a small piece broken off showing dense texture, a few stewed red beans beside it on a plain plate. Beautiful documentary food styling, gently elevated three-quarter close up, food centered and fully in frame, soft directional window light, natural colors and believable textures, modest regional setting. No people, no writing, no watermarks, no branding, no flags.",
+      "original": "exec-a59e83cc-1b6f-44e8-95bc-f64dc30a8c45.png",
+      "archive": "assets-src/culture/food-v1/rw_ugali.png",
+      "sourceSha256": "fee9d7ae1c762df3ff9dd6c6760680e443cf71667afbfa0d0bc492a4d3c72010",
+      "file": "public/assets/travel/field-guide/food/rw_ugali-v1.webp",
+      "sha256": "398d0a6109374e218ba6cf36a08fb2ea1c4d868f492792da7887b2b9604b3ebf",
+      "bytes": 45082,
+      "encoding": "cwebp -q 78 -resize 720 0"
+    },
+    {
+      "id": "rw_coffee",
+      "prompt": "Photorealistic food illustration for a children's world geography field guide, landscape 3:2 composition, single image. Rwandan highland coffee freshly brewed black in a simple handmade stoneware cup with a small scatter of roasted coffee beans in a dish, blurred green hills far behind. Beautiful documentary food styling, gently elevated three-quarter close up, food centered and fully in frame, soft directional window light, natural colors and believable textures, modest regional setting. No people, no writing, no watermarks, no branding, no flags.",
+      "original": "exec-ed8a3215-7d81-47ba-b15a-25c680017254.png",
+      "archive": "assets-src/culture/food-v1/rw_coffee.png",
+      "sourceSha256": "27c3b8fa8cf4e8f1fd7026f67e0e2e1445a43d4249c6035c33cc82c521e371eb",
+      "file": "public/assets/travel/field-guide/food/rw_coffee-v1.webp",
+      "sha256": "24040a6b96114fda9d802ec2ef52ce3882662cb054d618efd2fd0ac3d50ef6be",
+      "bytes": 66156,
+      "encoding": "cwebp -q 78 -resize 720 0"
+    },
+    {
+      "id": "rw_tea",
+      "prompt": "Photorealistic food illustration for a children's world geography field guide, landscape 3:2 composition, single image. Rwandan black tea without milk in a clear glass teacup, amber color, on a small saucer with a few fresh tea leaves, soft green terraced hills in distance. Beautiful documentary food styling, gently elevated three-quarter close up, food centered and fully in frame, soft directional window light, natural colors and believable textures, modest regional setting. No people, no writing, no watermarks, no branding, no flags.",
+      "original": "exec-dab726c1-0c80-4f5f-ae66-532996adbbe6.png",
+      "archive": "assets-src/culture/food-v1/rw_tea.png",
+      "sourceSha256": "7e23d3b1cfc7ccffccbbd9d1b1d3c26596d1047590ef0949849e32ffd814dd2a",
+      "file": "public/assets/travel/field-guide/food/rw_tea-v1.webp",
+      "sha256": "8a43a513e4f9fdc9d1b6bf3cc24c82a191ab1aba988af06b4bedee34149ab985",
+      "bytes": 61394,
+      "encoding": "cwebp -q 78 -resize 720 0"
+    },
+    {
+      "id": "ru_cream",
+      "prompt": "Photorealistic food illustration for a children's world geography field guide, landscape 3:2 composition, single image. Sakha-style kyorchekh, airy spoon-whipped white dairy cream lightly marbled with crushed red wild berries, small handcrafted birch bowl on wood table; rustic, not piped, no ice cream scoop. Beautiful documentary food styling, gently elevated three-quarter close up, food centered and fully in frame, soft directional window light, natural colors and believable textures, modest regional setting. No people, no writing, no watermarks, no branding, no flags.",
+      "original": "exec-27946eae-9efc-453e-965d-f581b7907308.png",
+      "archive": "assets-src/culture/food-v1/ru_cream.png",
+      "sourceSha256": "d62f708a470aff4b91fef098541f88922b2c574b3c3758f84ce3a2ca82a094fc",
+      "file": "public/assets/travel/field-guide/food/ru_cream-v1.webp",
+      "sha256": "7cc62d64a89ae397ead5421b9cf7aef940675d886822fd77c9274028c2d0deff",
+      "bytes": 55842,
+      "encoding": "cwebp -q 78 -resize 720 0"
+    },
+    {
+      "id": "ru_oladi",
+      "prompt": "Photorealistic food illustration for a children's world geography field guide, landscape 3:2 composition, single image. Russian oladyi as served in Sakha: several small plump round golden pan-fried pancakes, rustic irregular edges, a small side dish of thick sour cream; no syrup. Beautiful documentary food styling, gently elevated three-quarter close up, food centered and fully in frame, soft directional window light, natural colors and believable textures, modest regional setting. No people, no writing, no watermarks, no branding, no flags.",
+      "original": "exec-fd385c85-6cfe-4c14-9af6-dba6b3f22b44.png",
+      "archive": "assets-src/culture/food-v1/ru_oladi.png",
+      "sourceSha256": "4edc2b79bd4b24504c93bd49143eb21f9300a4a5b4738d39e6cb1c0ceecebbb4",
+      "file": "public/assets/travel/field-guide/food/ru_oladi-v1.webp",
+      "sha256": "a410860fd7f43dcc30cd2927ff53eeca99646e96091327f68f89fa968c993a92",
+      "bytes": 67298,
+      "encoding": "cwebp -q 78 -resize 720 0"
+    },
+    {
+      "id": "ru_salamaat",
+      "prompt": "Photorealistic food illustration for a children's world geography field guide, landscape 3:2 composition, single image. Sakha salamaat, a smooth glossy thick warm pale golden flour and sour cream porridge, a small pool of separated golden butter at edges in a traditional plain small carved wooden bowl, wooden spoon, no toppings. Beautiful documentary food styling, gently elevated three-quarter close up, food centered and fully in frame, soft directional window light, natural colors and believable textures, modest regional setting. No people, no writing, no watermarks, no branding, no flags.",
+      "original": "exec-dc07f96b-c673-4996-8eb3-df8abf8b9bdc.png",
+      "archive": "assets-src/culture/food-v1/ru_salamaat.png",
+      "sourceSha256": "6e87339b132dd14afdc66669c835388ee23bd902705d34c3d5e9ed1a00a32186",
+      "file": "public/assets/travel/field-guide/food/ru_salamaat-v1.webp",
+      "sha256": "39fa86314ddc52422aa14bf7d3a4b5b5dc8b7c372a4ee8f9df4c8c117a60e98d",
+      "bytes": 55750,
+      "encoding": "cwebp -q 78 -resize 720 0"
+    },
+    {
+      "id": "ru_berries",
+      "prompt": "Photorealistic food illustration for a children's world geography field guide, landscape 3:2 composition, single image. Summer forest berry harvest in Sakha, a few small clusters of ripe wild red lingonberries and dark bilberries in a shallow birch bark basket. No snow. Beautiful documentary food styling, gently elevated three-quarter close up, food centered and fully in frame, soft directional window light, natural colors and believable textures, modest regional setting. No people, no writing, no watermarks, no branding, no flags.",
+      "original": "exec-d3697ba2-f6d9-4459-a10a-fa41bb13529e.png",
+      "archive": "assets-src/culture/food-v1/ru_berries.png",
+      "sourceSha256": "024b85a136eea184800c54f5ca580b3f95c4f7b9f572f7799e66a356c9ce47a9",
+      "file": "public/assets/travel/field-guide/food/ru_berries-v1.webp",
+      "sha256": "73123f03135cc96ccf92fc68a5b88b64cd13ea777d797d9c878bb757880f42c0",
+      "bytes": 81578,
+      "encoding": "cwebp -q 78 -resize 720 0"
+    }
+  ]
+}

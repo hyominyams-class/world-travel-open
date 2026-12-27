@@ -1,0 +1,38 @@
+{
+  "/assets/life/gangnam-night-v3/irradiance-clean.png": {
+    "width": 2048,
+    "height": 2048,
+    "pngSha256": "873d216b454b8c0099125b5877d8b923dc2630b8d06f0749f0dcbf2f7ab3f46a",
+    "webpSha256": "e871e0982e78c8e2482c2dd8bacaa0736793f44ab5f4bf3c4e2c37d4e643acae",
+    "ktx2Sha256": "4d8013815e464934be53214b5c283ab551a0aaf2024b01cabd4d77396df706bf",
+    "webp": "/assets/map-render-v1/e871e0982e78c8e2482c2dd8bacaa0736793f44ab5f4bf3c4e2c37d4e643acae.webp",
+    "ktx2": "/assets/map-render-v1/4d8013815e464934be53214b5c283ab551a0aaf2024b01cabd4d77396df706bf.ktx2"
+  },
+  "/assets/life/gangnam-facade-v5/irradiance-clean.png": {
+    "width": 1536,
+    "height": 1536,
+    "pngSha256": "8ba4c18778974ac9b879292f1c07e16098aa457f987f6a1c78d1da84ec64cd0b",
+    "webpSha256": "ae1f22c526c39193632d940e67f4c71e4dbcb374bbdd5da442feb821130bf1b8",
+    "ktx2Sha256": "5e76f57bdb1f1f64f7d7433155391722120245c19ce4ea19bbe9dee6ae247387",
+    "webp": "/assets/map-render-v1/ae1f22c526c39193632d940e67f4c71e4dbcb374bbdd5da442feb821130bf1b8.webp",
+    "ktx2": "/assets/map-render-v1/5e76f57bdb1f1f64f7d7433155391722120245c19ce4ea19bbe9dee6ae247387.ktx2"
+  },
+  "/assets/life/gangnam-architecture-v7/irradiance-clean.png": {
+    "width": 2048,
+    "height": 2048,
+    "pngSha256": "7ff3abbe4d8f7f2ffa8f9e2389c90c84c4a47a4136087eff3415fc6cc52ebdac",
+    "webpSha256": "5930ec3449a2ab9f2ee4cccda3fd005b3d384c3fa3150d1e3fcb4758562116eb",
+    "ktx2Sha256": "fee549346d8fa86e82e1bdf0e38ae6ff70ed93891b35ffead330ba30ee3abcd7",
+    "webp": "/assets/map-render-v1/5930ec3449a2ab9f2ee4cccda3fd005b3d384c3fa3150d1e3fcb4758562116eb.webp",
+    "ktx2": "/assets/map-render-v1/fee549346d8fa86e82e1bdf0e38ae6ff70ed93891b35ffead330ba30ee3abcd7.ktx2"
+  },
+  "/assets/life/gangnam-signatures-v8/irradiance-clean.png": {
+    "width": 2048,
+    "height": 2048,
+    "pngSha256": "d56564b6d5257aa46dc43f18e5b455bf11373b54aee0f9e055ca2d66551c8ea1",
+    "webpSha256": "637e20a8a98689a320265abf77bcf79fd40f6d06f4113fdc0e8dd36fc7fcaf05",
+    "ktx2Sha256": "4308073a69a59c74437d98c81045cf39076139e3422eb3fd20b4294270f1d799",
+    "webp": "/assets/map-render-v1/637e20a8a98689a320265abf77bcf79fd40f6d06f4113fdc0e8dd36fc7fcaf05.webp",
+    "ktx2": "/assets/map-render-v1/4308073a69a59c74437d98c81045cf39076139e3422eb3fd20b4294270f1d799.ktx2"
+  }
+}

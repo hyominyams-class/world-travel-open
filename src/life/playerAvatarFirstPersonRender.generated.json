@@ -1,0 +1,14 @@
+{
+  "id": "player_woman_first_person",
+  "glb": "/assets/map-render-v1/custom-player-cardigan-hair-v2-first-person-ktx2-a857010e0ec3.glb",
+  "contentSha256": "a857010e0ec3c955e27c1145122c998c0c8ade69124b111a25127f0bca0b3e22",
+  "sharedTextures": [
+    "/assets/map-render-v1/6eeb384e3afcf5f810296f27c0dbc77ef60bcce24fcbe2511154afd198dc31f4.webp",
+    "/assets/map-render-v1/f57b0fa23c623957ff727f80a122ed26e728a2872b0fad0a6e8090f8b0216758.ktx2"
+  ],
+  "ktx2": {
+    "version": 1,
+    "sourceSha256": "5b285e55f78f4753784bc1b2a20ea00101257dd915e40b8986c5106c7b165713",
+    "originalPackedPath": "public/assets/characters/player-cardigan-hair-v2.glb"
+  }
+}

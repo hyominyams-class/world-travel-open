@@ -1,0 +1,332 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-09-26",
+  "purpose": "Local visual reference inputs for Singapore ImageGen research. These photographs are not runtime textures or bundled game assets.",
+  "usageRule": "Use the local copies only as cited visual reference. Any future shipping, redistribution, or texture use must follow the individual source licence and be recorded separately.",
+  "photos": [
+    {
+      "id": "marina-merlion-axadem-waterfront",
+      "zone": "marina-merlion",
+      "path": "assets-src/references/singapore/photos/marina-merlion/Merlion_statue_at_the_Merlion_Park.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Merlion_statue_at_the_Merlion_Park.jpg",
+      "creator": "Crannofonix",
+      "licence": "CC BY-SA 4.0",
+      "shotDirection": "Waterfront-to-CBD view with the Merlion, fountain arc, steps, Fullerton Hotel and skyline.",
+      "observedFeatures": [
+        "Merlion sculpture proportions",
+        "basin edge",
+        "promenade steps",
+        "historic-to-modern skyline layering"
+      ],
+      "status": "downloaded-reference",
+      "creditVerifiedAt": "2026-09-26",
+      "creditNote": "Corrected against the live Commons author field; former ledger said Axadem."
+    },
+    {
+      "id": "marina-merlion-konsek-01",
+      "zone": "marina-merlion",
+      "path": "assets-src/references/singapore/photos/marina-merlion/2016_Singapur_Downtown_Core_Merlion_(01).jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:2016_Singapur,_Downtown_Core,_Merlion_(01).jpg",
+      "creator": "Marcin Konsek",
+      "licence": "CC BY-SA 4.0",
+      "shotDirection": "Wide monument and CBD relationship.",
+      "observedFeatures": [
+        "waterfront scale",
+        "skyline depth",
+        "tourist promenade"
+      ],
+      "status": "downloaded-reference"
+    },
+    {
+      "id": "marina-merlion-konsek-03",
+      "zone": "marina-merlion",
+      "path": "assets-src/references/singapore/photos/marina-merlion/2016_Singapur_Downtown_Core_Merlion_(03).jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:2016_Singapur,_Downtown_Core,_Merlion_(03).jpg",
+      "creator": "Marcin Konsek",
+      "licence": "CC BY-SA 4.0",
+      "shotDirection": "Bay-side oblique monument view.",
+      "observedFeatures": [
+        "white sculpture material",
+        "fountain plume",
+        "paving and rail geometry"
+      ],
+      "status": "downloaded-reference"
+    },
+    {
+      "id": "marina-merlion-konsek-05",
+      "zone": "marina-merlion",
+      "path": "assets-src/references/singapore/photos/marina-merlion/2016_Singapur_Downtown_Core_Merlion_(05).jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:2016_Singapur,_Downtown_Core,_Merlion_(05).jpg",
+      "creator": "Marcin Konsek",
+      "licence": "CC BY-SA 4.0",
+      "shotDirection": "Medium architectural reference of fountain and waterfront.",
+      "observedFeatures": [
+        "fish-scale base",
+        "water edge",
+        "dense tower backdrop"
+      ],
+      "status": "downloaded-reference"
+    },
+    {
+      "id": "marina-merlion-konsek-10",
+      "zone": "marina-merlion",
+      "path": "assets-src/references/singapore/photos/marina-merlion/2016_Singapur_Downtown_Core_Merlion_(10).jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:2016_Singapur,_Downtown_Core,_Merlion_(10).jpg",
+      "creator": "Marcin Konsek",
+      "licence": "CC BY-SA 4.0",
+      "shotDirection": "Vertical detail and height reference.",
+      "observedFeatures": [
+        "head profile",
+        "fountain origin",
+        "sculptural scale"
+      ],
+      "status": "downloaded-reference"
+    },
+    {
+      "id": "marina-cbd-merlion-skyline",
+      "zone": "marina-merlion",
+      "path": "assets-src/references/singapore/photos/marina-merlion/CBD_Merlion_Skyline.JPG",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:CBD_Merlion_Skyline.JPG",
+      "creator": "Jpatokal",
+      "licence": "CC BY-SA 4.0",
+      "shotDirection": "Waterfront skyline composition.",
+      "observedFeatures": [
+        "CBD massing",
+        "bay edge",
+        "monument as foreground landmark"
+      ],
+      "status": "downloaded-reference",
+      "dateTimeOriginal": "2005-08-14 10:27",
+      "dateSource": "Commons file-page EXIF Date and time of data generation (summary gives 2005).",
+      "creditVerifiedAt": "2026-10-02",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": "kampong-glam-gareth-street",
+      "zone": "kampong-glam",
+      "path": "assets-src/references/singapore/photos/kampong-glam/2013-08-03_Kampong_Glam_02.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:2013-08-03_Kampong_Glam_02.jpg",
+      "creator": "Gareth Wyn Jones",
+      "licence": "CC BY-SA 4.0",
+      "shotDirection": "Street-level neighbourhood view.",
+      "observedFeatures": [
+        "low-rise street rhythm",
+        "tropical streetscape",
+        "shophouse frontage"
+      ],
+      "status": "downloaded-reference",
+      "dateTimeOriginal": "2013-08-03 13:48:54",
+      "dateSource": "Commons file-page Summary Date.",
+      "creditVerifiedAt": "2026-10-02",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": "kampong-glam-kandahar-facade",
+      "zone": "kampong-glam",
+      "path": "assets-src/references/singapore/photos/kampong-glam/2016_Singapur_Kampong_Glam_Ulica_Kandahar_Zdobiona_fasada_domu-sklepu_(05).jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:2016_Singapur,_Kampong_Glam,_Ulica_Kandahar,_Zdobiona_fasada_domu-sklepu_(05).jpg",
+      "creator": "Marcin Konsek",
+      "licence": "CC BY-SA 4.0",
+      "shotDirection": "Orthogonal upper-façade detail on Kandahar Street.",
+      "observedFeatures": [
+        "ornamental plaster",
+        "louvred shutters",
+        "pastel façade banding"
+      ],
+      "status": "downloaded-reference"
+    },
+    {
+      "id": "kampong-glam-arab-street",
+      "zone": "kampong-glam",
+      "path": "assets-src/references/singapore/photos/kampong-glam/Around_Arab_Street_(2914998186).jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Around_Arab_Street_(2914998186).jpg",
+      "creator": "Caitriana Nicholson",
+      "licence": "CC BY-SA 2.0",
+      "shotDirection": "Arab Street life and façade reference.",
+      "observedFeatures": [
+        "shopfront density",
+        "awnings",
+        "pedestrian street detail"
+      ],
+      "status": "downloaded-reference"
+    },
+    {
+      "id": "kampong-glam-bussorah-axis",
+      "zone": "kampong-glam",
+      "path": "assets-src/references/singapore/photos/kampong-glam/At_Singapore_2023_135.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:At_Singapore_2023_135.jpg",
+      "creator": "Mike Peel",
+      "licence": "CC BY-SA 4.0",
+      "shotDirection": "Bussorah Street axial view toward Sultan Mosque.",
+      "observedFeatures": [
+        "pedestrian-paving pattern",
+        "continuous shophouse frontage",
+        "palms",
+        "mosque dome terminus"
+      ],
+      "status": "downloaded-reference"
+    },
+    {
+      "id": "botanic-rainforest-boardwalk",
+      "zone": "botanic-gardens-rain-forest",
+      "path": "assets-src/references/singapore/photos/botanic-gardens-rain-forest/nparks-rainforest-self-guided-walk.jpg",
+      "sourcePage": "https://sbg.nparks.gov.sg/visit/self-guided-walks/",
+      "creator": "Singapore Botanic Gardens / NParks (credit not stated on page)",
+      "licence": "No image reuse licence stated; reference-only",
+      "shotDirection": "Eye-level Rain Forest boardwalk under a dense canopy.",
+      "observedFeatures": [
+        "timber boardwalk",
+        "dark handrail posts",
+        "deep layered understory",
+        "filtered strong tropical sun"
+      ],
+      "status": "downloaded-reference-only"
+    },
+    {
+      "id": "kampong-glam-stb-sultan-mosque",
+      "zone": "kampong-glam",
+      "path": "assets-src/references/singapore/photos/kampong-glam/stb-sultan-mosque-reference-only.jpg",
+      "sourcePage": "https://www.visitsingapore.com/neighbourhood/featured-neighbourhood/kampong-gelam/",
+      "creator": "Singapore Tourism Board (individual credit not stated)",
+      "licence": "No image reuse licence stated; reference-only",
+      "shotDirection": "Sultan Mosque landmark and neighbourhood relationship.",
+      "observedFeatures": [
+        "gold dome",
+        "street-scale landmark",
+        "Kampong Gelam palette"
+      ],
+      "status": "downloaded-reference-only"
+    },
+    {
+      "id": "kampong-glam-stb-haji-lane",
+      "zone": "kampong-glam",
+      "path": "assets-src/references/singapore/photos/kampong-glam/stb-haji-lane-reference-only.jpg",
+      "sourcePage": "https://www.visitsingapore.com/neighbourhood/featured-neighbourhood/kampong-gelam/",
+      "creator": "Singapore Tourism Board (individual credit not stated)",
+      "licence": "No image reuse licence stated; reference-only",
+      "shotDirection": "Haji Lane shopfront/street reference.",
+      "observedFeatures": [
+        "narrow street",
+        "shopfront colour",
+        "awning and pedestrian scale"
+      ],
+      "status": "downloaded-reference-only"
+    },
+    {
+      "id": "botanic-rainforest-boardwalk-benjamin-aw",
+      "zone": "botanic-gardens-rain-forest",
+      "path": "assets-src/references/singapore/photos/botanic-gardens-rain-forest/nparks-rainforest-boardwalk-benjamin-aw.jpg",
+      "sourcePage": "https://www.nparks.gov.sg/publications-resources/articles/singapore-botanic-gardens--heritage-secrets",
+      "creator": "Benjamin Aw",
+      "licence": "No image reuse licence stated; reference-only",
+      "shotDirection": "Wet boardwalk entering a layered lowland-rainforest understory.",
+      "observedFeatures": [
+        "narrow boardwalk",
+        "rope rail",
+        "palm/fern layers",
+        "sunlit humid foliage"
+      ],
+      "status": "downloaded-reference-only"
+    },
+    {
+      "id": "botanic-rainforest-aerial",
+      "zone": "botanic-gardens-rain-forest",
+      "path": "assets-src/references/singapore/photos/botanic-gardens-rain-forest/nparks-rainforest-aerial-reference-only.jpg",
+      "sourcePage": "https://www.nparks.gov.sg/sbg/research/publications/-/media/sbg/gardenwise/gw_pdf_2020-2029/gw_2021_vol_56_%28feb%29.ashx",
+      "creator": "NParks",
+      "licence": "No image reuse licence stated; reference-only",
+      "shotDirection": "Aerial edge view of the six-hectare Rain Forest patch.",
+      "observedFeatures": [
+        "dense canopy",
+        "forest-to-garden boundary",
+        "path geometry"
+      ],
+      "status": "downloaded-reference-only"
+    },
+    {
+      "id": "botanic-rainforest-fallen-log",
+      "zone": "botanic-gardens-rain-forest",
+      "path": "assets-src/references/singapore/photos/botanic-gardens-rain-forest/nparks-rainforest-fallen-log-reference-only.jpg",
+      "sourcePage": "https://www.nparks.gov.sg/sbg/research/publications/-/media/sbg/gardenwise/gw_pdf_2020-2029/gw_2021_vol_56_%28feb%29.ashx",
+      "creator": "Lai Simin",
+      "licence": "No image reuse licence stated; reference-only",
+      "shotDirection": "Forest-floor log at close range.",
+      "observedFeatures": [
+        "moss",
+        "leaf litter",
+        "rotting timber",
+        "dense understory"
+      ],
+      "status": "downloaded-reference-only"
+    },
+    {
+      "id": "botanic-rainforest-2008-canopy-and-boardwalk",
+      "zone": "botanic-gardens-rain-forest",
+      "path": "assets-src/references/singapore/photos/botanic-gardens-rain-forest/nparks-rainforest-boardwalk-2008-publication-reference-only.jpg",
+      "sourcePage": "https://www.nparks.gov.sg/sbg/research/publications/-/media/sbg/gardenwise/2008-jul-gardenwise-vol-31.pdf",
+      "creator": "Benjamin Aw (article); individual photo credit not stated on extracted page",
+      "licence": "No image reuse licence stated; reference-only",
+      "shotDirection": "Upward trunk/canopy view with inset boardwalk route.",
+      "observedFeatures": [
+        "large tropical trunk",
+        "canopy height",
+        "boardwalk through deep shade"
+      ],
+      "status": "downloaded-reference-only"
+    },
+    {
+      "id": "botanic-rainforest-amydrium-medium",
+      "zone": "botanic-gardens-rain-forest",
+      "path": "assets-src/references/singapore/photos/botanic-gardens-rain-forest/nparks-amydrium-medium-species-reference-only.jpg",
+      "sourcePage": "https://www.nparks.gov.sg/florafaunaweb/flora/5/4/5463",
+      "creator": "NParks Flora & Fauna Web (individual credit not stated)",
+      "licence": "No image reuse licence stated; reference-only",
+      "shotDirection": "Amydrium medium leaf/climber detail.",
+      "observedFeatures": [
+        "climbing habit",
+        "deeply divided mature foliage",
+        "humid-shade plant detail"
+      ],
+      "siteEvidence": "The NParks source says this species occurs locally in Singapore Botanic Gardens Rain Forest; the image itself is a species reference and is not asserted to have been photographed in that exact patch.",
+      "status": "downloaded-reference-only"
+    }
+  ],
+  "nonPhotoSources": {
+    "climate": [
+      {
+        "title": "MSS Annual Climate Assessment Report 2022",
+        "url": "https://www.weather.gov.sg/wp-content/uploads/2023/03/acar_2022.pdf",
+        "use": "Afternoon sea-breeze convection; Sumatra squall definition and typical one-to-two-hour shower duration."
+      },
+      {
+        "title": "MSS Annual Climate Assessment Report 2021",
+        "url": "https://www.weather.gov.sg/wp-content/uploads/2023/03/ACAR_2021.pdf",
+        "use": "Example showing a Sumatra squall can bring widespread afternoon showers; do not make morning timing mandatory."
+      }
+    ],
+    "geography": [
+      {
+        "title": "OneMap API documentation",
+        "url": "https://www.onemap.gov.sg/apidocs/",
+        "use": "Authoritative location, planning-area and thematic-map research."
+      },
+      {
+        "title": "OpenStreetMap attribution guidance",
+        "url": "https://osmfoundation.org/wiki/Licence/Attribution_Guidelines",
+        "use": "Footprints and paths require ODbL-aware extraction and attribution."
+      }
+    ],
+    "cultureAndFood": [
+      {
+        "title": "Singapore Tourism Board — Kampong Gelam",
+        "url": "https://www.visitsingapore.com/neighbourhood/featured-neighbourhood/kampong-gelam/",
+        "use": "Official context for Kampong Gelam street life, shops and food/cultural references."
+      },
+      {
+        "title": "Roots — Kampong Glam heritage trail",
+        "url": "https://www.roots.gov.sg/-/media/Roots/Files/kampong-glam-heritage-trail/kampongglamtrail3-brochure.pdf?la=en",
+        "use": "Official heritage context for shophouse forms."
+      }
+    ]
+  }
+}

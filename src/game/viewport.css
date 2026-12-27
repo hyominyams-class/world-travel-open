@@ -1,0 +1,13 @@
+html.game-viewport,html.game-viewport body,html.game-viewport #root{width:100%;height:100%;margin:0;overscroll-behavior:none}
+.game-viewport-content{width:100%;min-height:100dvh}
+html.game-portrait{overflow:hidden}
+html.game-portrait dialog:not(.game-rotate-dialog){visibility:hidden;pointer-events:none}
+html.game-portrait dialog:not(.game-rotate-dialog)::backdrop{background:transparent}
+dialog.game-rotate-dialog{position:fixed;inset:0;box-sizing:border-box;width:100%;height:100%;max-width:none;max-height:none;margin:0;border:0;padding:max(24px,env(safe-area-inset-top)) max(24px,env(safe-area-inset-right)) max(24px,env(safe-area-inset-bottom)) max(24px,env(safe-area-inset-left));background:#17211d;color:#f3f2ed;text-align:center;overflow:auto}
+dialog.game-rotate-dialog[open]{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px}
+.game-rotate-dialog::backdrop{background:#17211d}
+.game-rotate-dialog>svg{transform:rotate(90deg);flex:none}
+.game-rotate-dialog h1{font:600 clamp(22px,6vw,30px)/1.35 SUIT,system-ui,sans-serif;margin:0;max-width:30rem;text-wrap:balance}
+.game-rotate-dialog p{font:400 16px/1.6 SUIT,system-ui,sans-serif;margin:0;max-width:28rem;text-wrap:balance}
+.game-rotate-dialog button{min-height:48px;padding:12px 20px;border:1px solid #9db5ab;border-radius:8px;background:#293a33;color:#f3f2ed;font:600 16px/1.4 SUIT,system-ui,sans-serif;cursor:pointer}
+.game-rotate-dialog button:focus-visible{outline:3px solid #e2bf73;outline-offset:4px}

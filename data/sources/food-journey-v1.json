@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "kind": "ImageGen modeling reference — built-in image_gen",
+  "assets": [
+    {
+      "file": "reports/food-journey/references/pilot-v1.png",
+      "foods": [
+        "kr_hotteok",
+        "sg_laksa",
+        "rw_water"
+      ],
+      "prompt": "Produce ONE landscape studio reference plate for a 3D travel game artist, a precise aligned 3 by 3 grid on continuous matte neutral pearl-gray ground. No text, no hands, no people, no lettering, no borders. Soft neutral light, photorealistic surface details. Each row is a turntable study of one consistent game prop. Row one a single Korean hotteok flattened palm-size golden pancake irregular pressed brown mottled spots, first top view whole, second three-quarter low side view, third partially bitten with a thin amber cinnamon brown sugar chopped nut filling visible. Row two Singapore laksa: white ceramic bowl with a small rooster motif, orange coconut broth, ivory rice noodles, two curved prawns, rectangular golden fried tofu puffs, shredded green herb. Same bowl from directly overhead, 45 degrees, low side view. Row three clear drinking water in a transparent handleless straight sided tumbler slightly narrower thick base, seen from top, 45 degrees and side, last with half the water drunk. Each prop fully contained, shadows delicate and tight, generous margins. No other decorations.",
+      "review": "Top view, profile and consumed portion approved as modelling reference. Match handleless glass and preserve laksa garnishes from guide. Never distributed as runtime texture.",
+      "archive": "assets-src/food-journey/pilot-v1.png",
+      "source": "exec-46513f36-784d-43b8-a1a0-6029932478c1.png",
+      "sha256": "883e54dee36609361dd155a30bf9b6a6c38f99d5b6aeaf432afa7a34fb687b1b"
+    },
+    {
+      "file": "reports/food-journey/references/cuts-v1.png",
+      "foods": [
+        "kr_gimbap",
+        "sg_kaya",
+        "eg_taameya",
+        "ru_oladi"
+      ],
+      "prompt": "Photorealistic game prop modeler's reference plate of FOUR snack forms, on one seamless pale gray matte studio floor, no text or lines, no people or hands, no extra utensils. Strict regular 4 rows, three equal square cells per row, wider than tall props. Each row is one consistent object, top view then three-quarter then cut view. Row 1: Korean gimbap slice, black nori, thin white rice, yellow omelette, green vegetable and carrot strips at centre. Row 2: three thick Singapore kaya toast sandwiches stacked with pale gold butter and thin darker kaya jam filling on a small white plate; last view one toast lifted. Row 3: Egyptian taameya round thick falafel dark toasted sesame-studded rough exterior, bright green herb and fava bean crumb inside cut view. Row 4: oladyi, three thick fluffy small round griddle pancakes on birch color wooden plate, browned border and lighter center mottles, tiny side pot of white cream. Keep every cell centered, all items uncropped, scale consistent between views. Natural food texture.",
+      "review": "Reference for filling, thickness and browning. Keep actual dish count, arrangement and sizes consistent with guide illustrations.",
+      "archive": "assets-src/food-journey/cuts-v1.png",
+      "source": "exec-924f1b7a-8968-4e9a-b95b-3f11775fda26.png",
+      "sha256": "8ebdb1a4724b5035c4fb80af49c805d38336b4234f7fdbf5bd79b075ef48c811"
+    },
+    {
+      "file": "reports/food-journey/references/surfaces-v1.png",
+      "archive": "assets-src/food-journey/surfaces-v1.png",
+      "source": "exec-86a1159e-7351-414e-a888-19031b9d65cb.png",
+      "foods": [
+        "kr_hotteok",
+        "sg_kaya",
+        "eg_taameya",
+        "sg_chicken"
+      ],
+      "prompt": "A square 2x2 texture atlas for UV mapping a realistic travel game's edible 3D props. Precisely four equal SQUARE edge-to-edge quadrants, boundaries at exactly 50% horizontal and 50% vertical. No padding, no borders, no seams between quadrants except the sharp change of material. Each quadrant is a flat ORTHOGRAPHIC MACRO SCAN of a single edible surface filling 100 percent of its square; albedo, evenly diffuse flat light, natural color, no cast shadows, no highlights, zero perspective. The camera is extremely close: absolutely no edges, sides or circular outlines of any individual dish. Top left: Korean hotteok griddled golden pancake crust, honey brown patches on caramel tan blistered dough, irregular small dark brown griddle freckles and fine fried bubbles. Top right: golden toasted sandwich bread cross-section face after griddling, fine open crumb pores and lightly toasted golden brown irregular patches on warm cream, no outer crust. Bottom left: texture of Egyptian taameya rough crunchy fried golden dark ochre chickpea-like exterior, green herb flecks, a few scattered small pale sesame seeds. Bottom right: densely packed cooked individual ivory white rice grains, natural scattered orientations and realistic subtle depth. All four material fields extend uninterrupted to every edge of their tile. No plates, no objects shown in full, no utensil, no props, no labeling or lettering.",
+      "review": "Whole 2x2 atlas for crust, toast, taameya and rice UVs. Synthetic albedo only. Not a historical source.",
+      "sha256": "a898a70a9c6ca72447f62946a1ea13c6b19f34cf40e14fed0330ca398ffd1c7e",
+      "encoding": "tools/assets/food_surface_tiles.sh · four 256px JPEG tiles embedded in the respective models",
+      "tiles": [
+        {
+          "id": "kr_hotteok",
+          "file": "reports/food-journey/references/kr_hotteok.jpg",
+          "sha256": "fd4f7a65179e9259500c300c9ad1d0fa96f8862dcfabf9f02cc56fa2ef9b9292"
+        },
+        {
+          "id": "sg_kaya",
+          "file": "reports/food-journey/references/sg_kaya.jpg",
+          "sha256": "31812385839877fb3e71c5d56be7b85ee379ed30f0749d2b0caba2891d135ddd"
+        },
+        {
+          "id": "eg_taameya",
+          "file": "reports/food-journey/references/eg_taameya.jpg",
+          "sha256": "2a6bbe1ba23493589b91393e36e3716abd30796452dc4c7549ed9db22df5d6de"
+        },
+        {
+          "id": "sg_chicken",
+          "file": "reports/food-journey/references/sg_chicken.jpg",
+          "sha256": "5a9594083647e3ab72634962c7a133fae87a33a006376cf1b7cadcd9660384f4"
+        }
+      ]
+    }
+  ]
+}

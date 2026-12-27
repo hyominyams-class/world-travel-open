@@ -1,0 +1,325 @@
+{
+ "version": 1,
+ "license": "CC0-1.0",
+ "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "builder": "tools/audio/build_open_sfx.py",
+ "note": "Synthesised, or cut from the CC0 recordings named in madeFrom (credits: data/sources/field-air-v1.json and cc-weather-audio-v1.json).",
+ "items": [
+  {
+   "path": "public/audio/travel/sfx/book_pickup.mp3",
+   "sha256": "5747f142e088eb0887b7775779bacaa49d94ad8ec35eaca2a0f9c02ace378ba2",
+   "durationSeconds": 0.89,
+   "madeFrom": "synthesised",
+   "loudnessLUFS": -25.0,
+   "peakDb": -6.8
+  },
+  {
+   "path": "public/audio/travel/sfx/book_place.mp3",
+   "sha256": "279a222f5edecebdbf1e4837188744955e8961ecace38b94e269c5e486c5cf6e",
+   "durationSeconds": 1.2,
+   "madeFrom": "synthesised",
+   "loudnessLUFS": -26.5,
+   "peakDb": -6.8
+  },
+  {
+   "path": "public/audio/travel/sfx/book_open.mp3",
+   "sha256": "1dfbdbaabbb876bbd9d2f842c5a97f41f6f79e9a10c856c2b34581a7d66a6222",
+   "durationSeconds": 1.71,
+   "madeFrom": "synthesised",
+   "loudnessLUFS": -32.4,
+   "peakDb": -9.1
+  },
+  {
+   "path": "public/audio/travel/sfx/book_page_turn.mp3",
+   "sha256": "42c713c3d40d8c5780b98b64acf2587ad983a57ec49b9d3441aab262d25dbb99",
+   "durationSeconds": 1.4,
+   "madeFrom": "synthesised",
+   "loudnessLUFS": -34.0,
+   "peakDb": -10.7
+  },
+  {
+   "path": "public/audio/travel/sfx/book_close.mp3",
+   "sha256": "db406afb3ce5185e3b6816722a128ffce73f7cd5120fa0f33e39ba57f0386755",
+   "durationSeconds": 1.3,
+   "madeFrom": "synthesised",
+   "loudnessLUFS": -33.0,
+   "peakDb": -11.8
+  },
+  {
+   "path": "public/audio/travel/sfx/product_pickup.mp3",
+   "sha256": "538a20923761e4b6958ec7e30d5ea23304b99e076a4c64d54842e4f9813ffadd",
+   "durationSeconds": 1.2,
+   "madeFrom": "synthesised",
+   "loudnessLUFS": -23.4,
+   "peakDb": -4.9
+  },
+  {
+   "path": "public/audio/travel/sfx/paper_bag.mp3",
+   "sha256": "3bf5af793a4bb021e6ff1c62ffd17be4cc1c81eaaf75944a8b313f60fe20e825",
+   "durationSeconds": 1.5,
+   "madeFrom": "synthesised",
+   "loudnessLUFS": -21.6,
+   "peakDb": -4.8
+  },
+  {
+   "path": "public/audio/travel/sfx/cup_pickup.mp3",
+   "sha256": "f2d8e7dc421bf9ccaa409a25e029825daa3894247b9a06e819ca24dd6b3d9743",
+   "durationSeconds": 1.1,
+   "madeFrom": "synthesised",
+   "loudnessLUFS": -23.4,
+   "peakDb": -4.9
+  },
+  {
+   "path": "public/audio/travel/sfx/cup_place.mp3",
+   "sha256": "c75b85fd13da2343b3cde5631063f607f7652af9840d796680dace601851f406",
+   "durationSeconds": 1.06,
+   "madeFrom": "synthesised",
+   "loudnessLUFS": -24.1,
+   "peakDb": -4.7
+  },
+  {
+   "path": "public/audio/travel/sfx/ice_rattle.mp3",
+   "sha256": "c1f7a087ff41d76c21449ea859983a6d30294a2c2affc72cec9098c25ce084cc",
+   "durationSeconds": 1.5,
+   "madeFrom": "synthesised",
+   "loudnessLUFS": -19.9,
+   "peakDb": -6.8
+  },
+  {
+   "path": "public/audio/travel/sfx/straw_sip.mp3",
+   "sha256": "6898c51b679934c7e9f61ee913e3b63b3d86f58135f786926d65a45d46d6e494",
+   "durationSeconds": 1.97,
+   "madeFrom": "synthesised",
+   "loudnessLUFS": -20.2,
+   "peakDb": -6.3
+  },
+  {
+   "path": "public/audio/travel/sfx/water_pour.mp3",
+   "sha256": "f199eff2e35a57c9a92060e693ef1f160ddcb3e65ba2eb50538f9165f0daede0",
+   "durationSeconds": 2.47,
+   "madeFrom": "synthesised",
+   "loudnessLUFS": -20.7,
+   "peakDb": -10.7
+  },
+  {
+   "path": "public/audio/travel/sfx/dispenser_start.mp3",
+   "sha256": "27464bc7bf8e208f6f032035994e46823896efe69eca5cc1043d5d7061d0c864",
+   "durationSeconds": 1.78,
+   "madeFrom": "synthesised",
+   "loudnessLUFS": -22.0,
+   "peakDb": -2.9
+  },
+  {
+   "path": "public/audio/travel/sfx/dispenser_stop.mp3",
+   "sha256": "4807efe7cc68d70c0e082474e8876556cce90af71c64904456cd6772aadee6f6",
+   "durationSeconds": 1.4,
+   "madeFrom": "synthesised",
+   "loudnessLUFS": -20.0,
+   "peakDb": -3.4
+  },
+  {
+   "path": "public/audio/travel/sfx/barcode_scan.mp3",
+   "sha256": "4c62517278ddba47caac65579168495da0f4f563e6a2906a0f7460dfcebba575",
+   "durationSeconds": 1.0,
+   "madeFrom": "synthesised",
+   "loudnessLUFS": -21.0,
+   "peakDb": -14.5
+  },
+  {
+   "path": "public/audio/travel/sfx/card_tap.mp3",
+   "sha256": "dc572b9aef52eee8b507e18a396602f7ad97df6ce21abdc4251cbf42d22daa75",
+   "durationSeconds": 1.0,
+   "madeFrom": "synthesised",
+   "loudnessLUFS": -29.3,
+   "peakDb": -8.9
+  },
+  {
+   "path": "public/audio/travel/sfx/payment_approved.mp3",
+   "sha256": "00cf8b146b0cedcb01ff9242ee6f458cf78d2df85bfc91e3365bddb7a519d2cd",
+   "durationSeconds": 0.56,
+   "madeFrom": "synthesised",
+   "loudnessLUFS": -21.6,
+   "peakDb": -12.6
+  },
+  {
+   "path": "public/audio/travel/sfx/cafe_bell.mp3",
+   "sha256": "7aa30a3f763fa089b042306f63f5c064439d6815d5df6eeb13659e89cdbb2a10",
+   "durationSeconds": 1.98,
+   "madeFrom": "synthesised",
+   "loudnessLUFS": -16.0,
+   "peakDb": -8.3
+  },
+  {
+   "path": "public/audio/travel/sfx/camera_shutter.mp3",
+   "sha256": "01fbfdc8e1f40b32b485c8e184cb588ad6429db93589a70cec7d938c8def2e45",
+   "durationSeconds": 1.0,
+   "madeFrom": "synthesised",
+   "loudnessLUFS": -21.0,
+   "peakDb": -3.7
+  },
+  {
+   "path": "public/audio/travel/sfx/door_open.mp3",
+   "sha256": "875a74abd850cd91013b0e1c370f27e1c7b3d4f292e29f2888d85a39db8f4bb8",
+   "durationSeconds": 0.92,
+   "madeFrom": "synthesised",
+   "loudnessLUFS": -22.2,
+   "peakDb": -3.9
+  },
+  {
+   "path": "public/audio/travel/sfx/door_close.mp3",
+   "sha256": "455c095f65bea85c211cf8010622b0db16fe4eed60bb21b738e01c6a2e4ac2a6",
+   "durationSeconds": 1.16,
+   "madeFrom": "synthesised",
+   "loudnessLUFS": -23.4,
+   "peakDb": -5.9
+  },
+  {
+   "path": "public/audio/travel/sfx/bungeoppang_bite.mp3",
+   "sha256": "a5d8e49c3ab9e674ac86f6d6679800b9b273e4e2a190558688758f4672618e88",
+   "durationSeconds": 1.5,
+   "madeFrom": "synthesised",
+   "loudnessLUFS": -21.8,
+   "peakDb": -4.3
+  },
+  {
+   "path": "public/audio/travel/sfx/cloth_pull_v2.mp3",
+   "sha256": "a02590c65722d9c635df65ad42428c0d9b6d414b7372b02fe06748cf4f09e010",
+   "durationSeconds": 0.56,
+   "madeFrom": [
+    "public/audio/field-air/flag-v1.mp3"
+   ],
+   "loudnessLUFS": -23.3,
+   "peakDb": -4.0
+  },
+  {
+   "path": "public/audio/travel/sfx/umbrella_unfold.mp3",
+   "sha256": "ca27437f1a60be4a16786411883b629af95c3072423312bd4db43864ddd964bd",
+   "durationSeconds": 0.44,
+   "madeFrom": [
+    "public/audio/field-air/awning-v1.mp3"
+   ],
+   "loudnessLUFS": -23.2,
+   "peakDb": -4.3
+  },
+  {
+   "path": "public/audio/travel/sfx/umbrella_fold.mp3",
+   "sha256": "dcf5e969ec777f681c143d59f594e03d8edacefc959a9b6e787e0509866f6247",
+   "durationSeconds": 1.5,
+   "madeFrom": [
+    "public/audio/field-air/awning-v1.mp3"
+   ],
+   "loudnessLUFS": -26.2,
+   "peakDb": -8.9
+  },
+  {
+   "path": "public/audio/travel/sfx/umbrella_slide.mp3",
+   "sha256": "ee47d05aedf812ae253419a11cf96eba54883bea68f5fb401d79e2d38298b6cb",
+   "durationSeconds": 1.45,
+   "madeFrom": "synthesised",
+   "loudnessLUFS": -23.4,
+   "peakDb": -8.4
+  },
+  {
+   "path": "public/audio/travel/sfx/umbrella_lock.mp3",
+   "sha256": "78cff4ed1e8ba6344cc9c132cccfb7f77706f4eef6c9da64774969dc08eab5f8",
+   "durationSeconds": 0.9,
+   "madeFrom": "synthesised",
+   "loudnessLUFS": -32.0,
+   "peakDb": -5.2
+  },
+  {
+   "path": "public/audio/travel/sfx/umbrella_unlock.mp3",
+   "sha256": "38eff453af05dd70c4c9bd5dc0ba7759aca2559a559cb1064d665d451bdd0a81",
+   "durationSeconds": 1.0,
+   "madeFrom": "synthesised",
+   "loudnessLUFS": -26.2,
+   "peakDb": -3.4
+  },
+  {
+   "path": "public/audio/travel/sfx/rain_umbrella.mp3",
+   "sha256": "d3b738c36ae317dd281abbd903a82fa919a0fa579992f7f9bea25223f88751f1",
+   "durationSeconds": 8.49,
+   "madeFrom": [
+    "public/audio/cc-weather-v1/rain.mp3"
+   ],
+   "loudnessLUFS": -27.0,
+   "peakDb": -12.7
+  },
+  {
+   "path": "public/audio/travel/sfx/contacts-v2/foot_run.mp3",
+   "sha256": "5a1299a01f504aa755ecc3041ed317e7d6a5e88aa2b69802c6da50b47560e028",
+   "durationSeconds": 0.15,
+   "madeFrom": [
+    "public/audio/cc-weather-v1/stone-1.mp3"
+   ],
+   "loudnessLUFS": -26.4,
+   "peakDb": -3.8
+  },
+  {
+   "path": "public/audio/travel/sfx/contacts-v2/foot_wet.mp3",
+   "sha256": "53cd0c4d5ebc3ccf19c435836fbd833aa7d86d59061059c3adbf8fc0231aa054",
+   "durationSeconds": 0.18,
+   "madeFrom": [
+    "public/audio/cc-weather-v1/stone-1.mp3"
+   ],
+   "loudnessLUFS": -23.8,
+   "peakDb": -4.7
+  },
+  {
+   "path": "public/audio/travel/body_gasp_woman_02.mp3",
+   "sha256": "a344ceb8cac501bacf7804cfd0cdc926fecd5df3cc6be39a66110e8bf4c2534a",
+   "durationSeconds": 3.55,
+   "madeFrom": [
+    "public/audio/field-air/breath-v1.mp3"
+   ],
+   "loudnessLUFS": -13.3,
+   "peakDb": -3.8
+  },
+  {
+   "path": "public/audio/travel/body_shiver_woman_01.mp3",
+   "sha256": "5bd92782c7a1162480747afa086e00eff24f4e66fdf5ee1af1d245c78b5fcb55",
+   "durationSeconds": 4.0,
+   "madeFrom": [
+    "public/audio/field-air/breath-v1.mp3"
+   ],
+   "loudnessLUFS": -13.2,
+   "peakDb": -4.1
+  },
+  {
+   "path": "public/audio/travel/sfx/body_gasp_man.mp3",
+   "sha256": "1af58dd407278aa5f2c5c0bc70c78573ccbb0a9549125d030edaad2d5e4188f9",
+   "durationSeconds": 2.32,
+   "madeFrom": [
+    "public/audio/field-air/breath-v1.mp3"
+   ],
+   "loudnessLUFS": -20.6,
+   "peakDb": -9.5
+  },
+  {
+   "path": "public/audio/travel/sfx/body_shiver_man.mp3",
+   "sha256": "7f6f285649b2d0bef4d8117947eaf71bdd527da185c3d6e92c383a0c4c51291f",
+   "durationSeconds": 2.95,
+   "madeFrom": [
+    "public/audio/field-air/breath-v1.mp3"
+   ],
+   "loudnessLUFS": -18.3,
+   "peakDb": -4.6
+  },
+  {
+   "path": "public/audio/travel/amb_city_01.mp3",
+   "sha256": "dab6bd9a98809bfa0ef5b8fb98f4efdbfed00278dd25e208bfc83890ff205c66",
+   "durationSeconds": 8.95,
+   "madeFrom": "synthesised",
+   "loudnessLUFS": -24.0,
+   "peakDb": -10.4
+  },
+  {
+   "path": "public/audio/travel/amb_city_02.mp3",
+   "sha256": "cd6d3194516b00dc607f761e787510f2b3de23479f572d0cb859fdef2edba846",
+   "durationSeconds": 9.57,
+   "madeFrom": "synthesised",
+   "loudnessLUFS": -24.0,
+   "peakDb": -10.6
+  }
+ ]
+}

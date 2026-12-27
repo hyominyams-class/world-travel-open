@@ -1,0 +1,8 @@
+{
+  "type": "FeatureCollection",
+  "name": "seoul-reference-aois",
+  "features": [
+    {"type":"Feature","properties":{"id":"city","label":"Southern Myeong-dong","source":"OpenStreetMap via Overpass","purpose":"background footprint reference"},"geometry":{"type":"Polygon","coordinates":[[[126.9826,37.5568],[126.9894,37.5568],[126.9894,37.5622],[126.9826,37.5622],[126.9826,37.5568]]]}},
+    {"type":"Feature","properties":{"id":"namsan","label":"Namsan / N Seoul Tower","source":"OpenStreetMap via Overpass","purpose":"background footprint reference"},"geometry":{"type":"Polygon","coordinates":[[[126.9847,37.5485],[126.9915,37.5485],[126.9915,37.5539],[126.9847,37.5539],[126.9847,37.5485]]]}}
+  ]
+}

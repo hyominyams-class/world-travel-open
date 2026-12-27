@@ -1,0 +1,16 @@
+{
+  "provider": "Higgsfield",
+  "requestedModel": "nano_banana_pro",
+  "resultModel": "nano_banana_2",
+  "estimatedCredits": 2,
+  "actualCharge": "not returned by tool; do not infer from quote",
+  "resolution": [
+    2048,
+    2048
+  ],
+  "localPath": "assets-src/textures/higgsfield/seoul-turf-basecolor-v1.png",
+  "sourceUrl": "",
+  "prompt": "A production texture for the ground of a realistic 3D Seoul Plaza lawn: one seamless square top-down orthographic photograph-like texture of dense, closely mown Korean warm-season turf grass. Covers about 1.5 by 1.5 metres of ground. Fine thin green blades, natural muted olive green and fresh green variation, tiny amounts of dry straw near the roots, subtle uneven clumping. Healthy maintained civic lawn, not artificial turf, not a flat green carpet, not wild tall grass. Flat diffuse evenly lit base-color reference, no sunlit side, no cast shadows, no obvious dark patches, no strong mowing stripes, no flowers, no rocks, no bare mud, no horizon, no border, no labels or text. The entire image must be only grass viewed straight down with consistent sharp surface detail and scale across the image; tileable on every edge as closely as possible. Original generic grass texture, not an actual survey/photo of Seoul Plaza.",
+  "status": "candidate; inspect and apply as authored turf, not a measured Seoul Plaza scan",
+  "buildingScope": "preserve all existing non-grass meshes and materials"
+}

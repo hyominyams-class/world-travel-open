@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Source-area overview for an authored portal-connected Seoul journey. These are geographic reference areas, not a continuous drivable or walkable game network.",
+  "areas": [
+    {"id":"cityhall","label":"Seoul Plaza / City Hall","centerWgs84":[126.9779,37.5663],"aoiBboxWgs84":[37.5627,126.9734,37.5699,126.9824]},
+    {"id":"city","label":"Southern Myeong-dong / Hoehyeon","centerWgs84":[126.986,37.5595],"aoiBboxWgs84":[37.5568,126.9826,37.5622,126.9894]},
+    {"id":"namsan","label":"Namsan / N Seoul Tower","centerWgs84":[126.9881,37.5512],"aoiBboxWgs84":[37.5485,126.9847,37.5539,126.9915]}
+  ],
+  "straightLineSeparationsM": [
+    {"from":"cityhall","to":"city","metres":1039.9},
+    {"from":"city","to":"namsan","metres":941.3},
+    {"from":"cityhall","to":"namsan","metres":1904.6}
+  ],
+  "method":"Great-circle (haversine), WGS84 geographic area centers, Earth radius 6371008.8 m. These are not walking, road, slope, or portal distances."
+}

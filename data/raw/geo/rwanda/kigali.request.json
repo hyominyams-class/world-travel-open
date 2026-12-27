@@ -1,0 +1,15 @@
+{
+  "retrievedAt": "2026-10-25T05:39:54.947760+00:00",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "bbox": [
+    -1.949,
+    30.056,
+    -1.939,
+    30.068
+  ],
+  "sha256": "b4aafc1a0b21e359cd53be81ebd22464cb4986ec974369c29e3cc8663305e595",
+  "attribution": "\u00a9 OpenStreetMap contributors, ODbL 1.0",
+  "failures": [
+    "The read operation timed out"
+  ]
+}

@@ -1,0 +1,89 @@
+/* Compact HUD lanes for the older game and its studio preview. */
+.third-person .life-stage { --hud-edge: max(12px,env(safe-area-inset-left)); --hud-right: max(12px,env(safe-area-inset-right)); --hud-top: max(10px,env(safe-area-inset-top)); --hud-bottom: max(12px,env(safe-area-inset-bottom)); }
+.third-person .life-hud-more,.third-person .life-hud-tools { display: none; }
+
+@media (max-width: 1100px), (max-height: 550px) {
+  .third-person .life-stage .life-pad { display: none; }
+  .third-person .life-touch-movement,.third-person .life-touch-run { display: block; }
+  .third-person .third-camera-controls,.third-person .life-stage .life-camera { display: none; }
+  .third-person .life-hud-more { display: inline-flex; }
+  .third-person .life-hud-tools { position: absolute; z-index: 8; top: calc(var(--hud-top) + 106px); right: var(--hud-right); display: flex; flex-direction: column; gap: 4px; width: min(250px,calc(100% - 24px)); max-height: calc(100% - 125px); overflow: auto; padding: 9px; background: var(--hud-control,#172c27f5); color: var(--tp-ink); border: 1px solid var(--tp-line); border-radius: 8px; box-shadow: 0 12px 28px #07191080; }
+  .third-person .life-hud-tools button { display: flex; align-items: center; gap: 8px; min-height: 44px; width: 100%; padding: 8px 10px; background: transparent; color: inherit; border: 1px solid var(--tp-line); border-radius: 5px; text-align: left; }
+  .third-person.is-hud-tools-open #life-guide,.third-person.is-hud-tools-open .life-map-wrap { visibility: hidden; pointer-events: none; }
+}
+
+@media (max-width: 700px) and (min-height: 551px) {
+  .third-person .life-stage .life-location { top: var(--hud-top); left: var(--hud-edge); right: 163px; min-height: 44px; max-width: none; }
+  .third-person .life-stage .life-top-tools { top: var(--hud-top); right: var(--hud-right); gap: 4px; }
+  .third-person .life-top-tools .life-sound-top,.third-person .third-camera-controls,.third-person .life-stage .life-camera,.third-person .life-stage .life-map-wrap,.third-person .third-touch-hint { display: none; }
+  .third-person .life-stage .hud-languages { top: calc(var(--hud-top) + 50px); right: var(--hud-right); bottom: auto; }
+  .third-person .life-stage .hud-languages .language-switcher { margin: 0; }
+  .third-person #life-guide.quest-hud,.third-person #life-guide.life-panel { top: calc(var(--hud-top) + 108px); left: var(--hud-edge); right: var(--hud-right); width: auto; max-width: none; max-height: min(40dvh,300px); }
+  .third-person #life-guide.quest-hud-compact { top: calc(var(--hud-top) + 108px); padding: 5px 9px 5px 13px; }
+  .third-person .life-stage .life-touch-movement { left: var(--hud-edge); bottom: calc(var(--hud-bottom) + 34px); }
+  .third-person .life-stage .life-touch-run { left: calc(var(--hud-edge) + 7px); bottom: calc(var(--hud-bottom) + 183px); }
+  .third-person .life-stage .life-interact { left: auto; right: var(--hud-right); bottom: calc(var(--hud-bottom) + 47px); width: calc(100% - 166px); max-width: 240px; min-height: 50px; }
+  .third-person .life-stage .life-notice,.third-person.hud-system.life-game-mode .life-notice { left: 50%; bottom: calc(var(--hud-bottom) + 205px); transform: translateX(-50%); max-width: calc(100% - 24px); }
+  .third-person .life-stage .life-object-hint { bottom: calc(var(--hud-bottom) + 140px); max-width: calc(100% - 165px); left: auto; right: var(--hud-right); transform: none; }
+  .third-person .life-hud-tools { top: calc(var(--hud-top) + 102px); }
+}
+
+@media (max-height: 550px) {
+  .third-person .life-touch-movement,.third-person .life-touch-run { display: block; }
+  .third-person .life-stage .life-location { top: var(--hud-top); left: var(--hud-edge); right: auto; width: min(156px,25vw); max-width: none; min-height: 44px; }
+  .third-person .life-stage .life-location strong { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .third-person .life-stage .life-location time { display: none; }
+  .third-person .life-stage .life-top-tools { top: var(--hud-top); right: calc(var(--hud-right) + 212px); gap: 4px; }
+  .third-person .life-top-tools .life-sound-top,.third-person .third-camera-controls,.third-person .life-stage .life-camera,.third-person .life-stage .life-map-wrap,.third-person .third-touch-hint { display: none; }
+  .third-person .life-stage .hud-languages { top: var(--hud-top); right: var(--hud-right); bottom: auto; }
+  .third-person #life-guide.quest-hud,.third-person #life-guide.life-panel { top: calc(var(--hud-top) + 58px); left: var(--hud-edge); right: auto; width: min(310px,48vw); max-width: none; max-height: calc(100dvh - var(--hud-top) - var(--hud-bottom) - 65px); }
+  .third-person #life-guide.quest-hud-compact { width: min(260px,40vw); padding: 5px 9px 5px 13px; }
+  .third-person .life-stage .life-touch-movement { left: var(--hud-edge); bottom: calc(var(--hud-bottom) + 2px); }
+  .third-person .life-stage .life-joystick { width: min(104px,27dvh); height: min(104px,27dvh); }
+  .third-person .life-stage .life-touch-run { left: calc(var(--hud-edge) + 145px); bottom: calc(var(--hud-bottom) + 33px); }
+  .third-person .life-stage .life-interact { left: auto; right: var(--hud-right); bottom: calc(var(--hud-bottom) + 4px); width: min(210px,32vw); min-height: 50px; max-width: none; }
+  .third-person .life-stage .life-notice,.third-person.hud-system.life-game-mode .life-notice { left: 50%; bottom: calc(var(--hud-bottom) + 126px); transform: translateX(-50%); width: max-content; max-width: 50vw; }
+  .third-person .life-stage .life-object-hint { display: none; }
+  .third-person .life-hud-tools { top: calc(var(--hud-top) + 56px); }
+  .third-person.life-studio-mode .life-stage { height: max(320px,calc(100dvh - 85px)); min-height: 0; }
+}
+
+@media (max-width: 1100px) and (min-width: 701px) and (min-height: 551px) {
+  .third-person .life-stage .life-location { left: var(--hud-edge); top: var(--hud-top); }
+  .third-person .life-stage .life-top-tools { right: var(--hud-right); top: var(--hud-top); }
+  .third-person #life-guide.quest-hud { right: var(--hud-right); left: auto; top: calc(var(--hud-top) + 65px); max-height: calc(100% - 255px); }
+  .third-person .life-stage .life-map-wrap { left: var(--hud-edge); top: calc(var(--hud-top) + 70px); }
+  .third-person .life-stage .life-touch-movement { left: var(--hud-edge); bottom: calc(var(--hud-bottom) + 18px); }
+  .third-person .life-stage .life-touch-run { left: calc(var(--hud-edge) + 12px); bottom: calc(var(--hud-bottom) + 175px); }
+  .third-person .life-stage .life-interact { right: var(--hud-right); bottom: calc(var(--hud-bottom) + 68px); }
+}
+
+@media (max-width: 700px), (max-height: 550px) {
+  .third-person.has-preview-panel :is(.life-touch-movement,.life-touch-run) { visibility: hidden; pointer-events: none; }
+  .third-person.has-quest-sheet #life-guide.quest-hud { z-index: 9; left: var(--hud-edge); right: var(--hud-right); width: auto; max-width: none; max-height: calc(100dvh - var(--hud-top) - var(--hud-bottom) - 75px); overflow: auto; background: rgb(3 30 48 / 94%); }
+  .third-person.has-quest-sheet :is(.life-touch-movement,.life-touch-run,.life-interact,.life-map-wrap,.life-hud-tools,.life-meter-anchor,.third-camera-controls) { visibility: hidden; pointer-events: none; }
+  .third-person.has-quest-sheet .life-stage::after { content: ''; position: absolute; inset: 0; z-index: 3; pointer-events: none; background: #07191070; }
+  .third-person.has-quest-sheet .life-top-tools,.third-person.has-quest-sheet .hud-languages { z-index: 10; }
+  .third-person.has-quest-sheet #life-guide.quest-hud { z-index: 11; }
+}
+
+@media (forced-colors: active) {
+  .third-person .life-hud-tools,.third-person .life-hud-tools button { background: Canvas; color: CanvasText; border-color: CanvasText; box-shadow: none; }
+}
+
+@media (max-width: 650px), (max-height: 550px) {
+  .third-person .life-touch-movement > span { display: none; }
+  .third-person .life-touch-run { min-width: 76px; width: 76px; }
+  .third-person.life-game-mode.is-language-hidden .life-pause-top { display: none; }
+  .third-person #life-guide.quest-hud:not(.quest-hud-compact) { cursor: pointer; }
+}
+@media (max-width: 650px) and (min-height: 551px) {
+  .third-person .life-stage .life-joystick { width: 104px; height: 104px; }
+  .third-person .life-stage .life-touch-run { bottom: calc(var(--hud-bottom) + 153px); }
+  .third-person #life-guide.quest-hud-compact { right: auto; width: min(300px,calc(100vw - 24px)); }
+  .third-person.life-game-mode.is-language-hidden #life-guide.quest-hud { top: calc(var(--hud-top) + 54px); }
+  .third-person.hud-system.life-game-mode.is-language-hidden .life-stage .life-location { right: 110px; }
+}
+@media (max-height: 550px) {
+  .third-person.life-game-mode.is-language-hidden .life-stage .life-top-tools { right: var(--hud-right); }
+}

@@ -1,0 +1,49 @@
+[
+  {
+    "slug": "rubble",
+    "triangles": [
+      3787,
+      1704,
+      255
+    ],
+    "source": "Meshy T2; normalized in Blender",
+    "textureBudget": "2K color, 1K normal, 512 packed; shared across LODs"
+  },
+  {
+    "slug": "basket",
+    "triangles": [
+      4256,
+      1914,
+      287
+    ],
+    "source": "Meshy T2; normalized in Blender",
+    "textureBudget": "2K color, 1K normal, 512 packed; shared across LODs"
+  },
+  {
+    "slug": "canopy",
+    "triangles": [
+      1984,
+      892,
+      180
+    ],
+    "source": "Blender authored",
+    "textureBudget": "2K color, 1K normal, 512 packed; shared across LODs",
+    "distantSilhouetteRepair": {
+      "tool": "tools/assets/build_giza_canopy_lod.mjs",
+      "clothTriangles": 60,
+      "woodTriangles": 120,
+      "previousTriangles": 279,
+      "reason": "Whole-object decimation collapsed cloth to one triangle and most pole faces."
+    }
+  },
+  {
+    "slug": "jar",
+    "triangles": [
+      2240,
+      1008,
+      215
+    ],
+    "source": "Blender authored",
+    "textureBudget": "2K color, 1K normal, 512 packed; shared across LODs"
+  }
+]

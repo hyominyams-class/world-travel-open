@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "cup_sip",
+      "path": "public/audio/travel/sfx/cup_sip.mp3",
+      "sha256": "83f51cacd888056d1f007b47b8d0bc8eecd1c53b5035e791a451d1a056dbce52",
+      "use": "Drinking from a cup or bottle without a straw: Seoul water and hot drink, Egypt water bottle, Russia warm cup",
+      "title": "Drink Sip and Swallow",
+      "author": "OwlStorm (Ashe Kirk / Owlish Media)",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "url": "https://freesound.org/people/OwlStorm/sounds/320139/",
+      "creditNote": "CC0, no credit required; the author welcomes an optional credit to Ashe Kirk or Owlish Media.",
+      "sourceFile": "assets-src/audio/freesound-2026-12-09/320139_140737-hq.ogg (Freesound HQ preview, Ogg Vorbis 44.1 kHz stereo, 2.54 s; the original WAV needs a Freesound sign-in)",
+      "sourceSha256": "0f259c022468db50ee25a429f5396f00131b7357705665b4bdc1f5211296ed55",
+      "builder": "tools/audio/build_cup_sip.mjs",
+      "processing": "70 Hz high-pass, mono 48 kHz, first 130 ms (lip touch) cut with a 10 ms fade-in, swallow from 1.51 s lowered 13 dB, tail below −60 dB cut with an 80 ms fade, −23 LUFS integrated, peak −4.8 dBFS, MP3 96 kbps",
+      "checkedAt": "2026-12-09"
+    }
+  ]
+}

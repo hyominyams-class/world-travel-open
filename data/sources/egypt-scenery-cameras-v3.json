@@ -1,0 +1,190 @@
+{
+  "version": 3,
+  "width": 1440,
+  "height": 900,
+  "fov": 0.82,
+  "cameras": [
+    {
+      "id": "giza-arrival",
+      "zone": "giza",
+      "index": 1,
+      "player": [
+        -20,
+        0,
+        88
+      ],
+      "position": [
+        -8,
+        2.1,
+        104
+      ],
+      "target": [
+        -96,
+        42,
+        -310
+      ]
+    },
+    {
+      "id": "giza-riding",
+      "zone": "giza",
+      "index": 6,
+      "player": [
+        -62,
+        0,
+        20
+      ],
+      "position": [
+        -52,
+        3.4,
+        30
+      ],
+      "target": [
+        -210,
+        42,
+        -210
+      ]
+    },
+    {
+      "id": "giza-rest",
+      "zone": "giza",
+      "index": 2,
+      "player": [
+        22,
+        0,
+        71
+      ],
+      "position": [
+        30,
+        2.2,
+        78
+      ],
+      "target": [
+        18,
+        1.3,
+        67
+      ],
+      "seated": true
+    },
+    {
+      "id": "siwa-entry",
+      "zone": "siwa",
+      "index": 10,
+      "player": [
+        0,
+        0,
+        140
+      ],
+      "position": [
+        6,
+        2.3,
+        150
+      ],
+      "target": [
+        0,
+        3,
+        72
+      ]
+    },
+    {
+      "id": "siwa-water",
+      "zone": "siwa",
+      "index": 11,
+      "player": [
+        -12,
+        0,
+        46
+      ],
+      "position": [
+        -8,
+        2.2,
+        53
+      ],
+      "target": [
+        -16,
+        0.8,
+        39
+      ]
+    },
+    {
+      "id": "siwa-farm",
+      "zone": "siwa",
+      "index": 16,
+      "player": [
+        24,
+        0,
+        -45
+      ],
+      "position": [
+        31,
+        2.3,
+        -38
+      ],
+      "target": [
+        18,
+        4,
+        -74
+      ]
+    },
+    {
+      "id": "cairo-entry",
+      "zone": "cairo",
+      "index": 18,
+      "player": [
+        0,
+        0,
+        110
+      ],
+      "position": [
+        4,
+        2.2,
+        120
+      ],
+      "target": [
+        -2,
+        2.5,
+        58
+      ]
+    },
+    {
+      "id": "cairo-shops",
+      "zone": "cairo",
+      "index": 19,
+      "player": [
+        -6,
+        0,
+        36
+      ],
+      "position": [
+        3,
+        2.1,
+        46
+      ],
+      "target": [
+        -10,
+        1.8,
+        28
+      ]
+    },
+    {
+      "id": "cairo-meal",
+      "zone": "cairo",
+      "index": 22,
+      "player": [
+        -7,
+        0,
+        -6
+      ],
+      "position": [
+        -1,
+        2.1,
+        -1
+      ],
+      "target": [
+        -9,
+        1,
+        -7
+      ],
+      "seated": true
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Gameplay shell candidates selected from OSM building footprints. They are not verified cafes, tenants, interiors, doorway locations, window layouts, or accessible-route claims.",
+  "zoneId": "city",
+  "coordinateSpace": "EPSG:32652-local-meters",
+  "preferredCandidateId": "myeongdong-cafe-shell-a",
+  "source": {
+    "processedGeo": "data/processed/geo/seoul-buildings.json",
+    "rawGeo": "data/raw/geo/seoul/city.overpass.json",
+    "attribution": "© OpenStreetMap contributors, ODbL 1.0"
+  },
+  "candidates": [
+    {
+      "id": "myeongdong-cafe-shell-a",
+      "preferred": true,
+      "osmFeatureId": "osm-way-358304735",
+      "osmWayId": 358304735,
+      "sourceTags": {"building":"commercial", "building:levels":"4"},
+      "sourceCentroidWgs84": [126.9866309, 37.5616708],
+      "sourceCentroidLocalXYM": [20.877, 258.358],
+      "ringsWgs84": [[[126.9860631,37.5617344],[126.9860202,37.5619151],[126.9861248,37.5619343],[126.9861355,37.5618896],[126.9863233,37.5619024],[126.986334,37.5617727],[126.9860631,37.5617344]]],
+      "ringsLocalXYM": [[[10.889,247.813],[7.529,267.945],[16.814,269.877],[17.653,264.897],[34.272,265.962],[34.909,251.55],[10.889,247.813]]],
+      "localBoundsXYM": [7.529,247.813,34.909,269.877],
+      "footprintAreaM2": 433.35,
+      "heightM": 12.4,
+      "heightSource": "building-levels × 3.1m",
+      "nearbySourceRoad": {"osmFeatureId":"osm-way-198691082", "name":"명동8가길", "highway":"residential", "centroidToSegmentM":17.08},
+      "selectionRationale": "A moderate, four-level generic commercial shell with a broad enough footprint for an authored 12×14m cafe while retaining street-facing mass around it. Its nearby named residential street supports a readable approach in the authored Myeongdong walk.",
+      "authoredFacadeGuidance": "Place the entrance and large weather-observation window on the authored street-facing edge after the world transform. OSM footprints do not contain doorway or glazing evidence.",
+      "authoredWorldChoice": {"fictionalName":"산책 카페","gameCentroidXYM":[28,65],"sourceToGameTranslationBlenderXYZM":[7.123,-193.358,0],"doorGameXYM":[14.65,64],"interiorRoomSizeM":[12,14],"note":"Root world/layout choice. It translates the source shell for the authored corridor and uses a separate cafe interior; it is not geographic ground truth."}
+    },
+    {
+      "id": "myeongdong-cafe-shell-b",
+      "preferred": false,
+      "osmFeatureId": "osm-way-355592128",
+      "osmWayId": 355592128,
+      "sourceTags": {"building":"commercial", "building:levels":"5"},
+      "sourceCentroidWgs84": [126.9846029,37.561632],
+      "sourceCentroidLocalXYM": [-125.697,236.659],
+      "ringsWgs84": [[[126.9843816,37.5617045],[126.9846098,37.5617358],[126.9846588,37.5615105],[126.9844307,37.5614793],[126.9843816,37.5617045]]],
+      "ringsLocalXYM": [[[-137.712,247.681],[-117.48,250.721],[-113.688,225.629],[-133.911,222.599],[-137.712,247.681]]],
+      "localBoundsXYM": [-137.712,222.599,-113.688,250.721],
+      "footprintAreaM2": 518.97,
+      "heightM": 15.5,
+      "heightSource": "building-levels × 3.1m",
+      "nearbySourceRoad": {"osmFeatureId":"osm-way-198691065", "name":"명동8나길", "highway":"residential", "centroidToSegmentM":16.87},
+      "selectionRationale": "A larger five-level generic commercial fallback shell near a named local street; useful if the authored loading transition needs more exterior mass around the cafe.",
+      "authoredFacadeGuidance": "Door and windows must be authored after world layout; source geometry contains no facade opening information."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+.travel-cinematic{position:absolute;inset:0;z-index:80;visibility:hidden;pointer-events:none;overflow:hidden;isolation:isolate;color:#f5efdf;outline:none}
+.travel-cinematic.is-active{visibility:visible;pointer-events:auto}
+.travel-cinematic-screen{position:absolute;inset:0;background:#070d12;opacity:0}
+.travel-cinematic.is-active .travel-cinematic-screen{animation:arrival-screen .65s ease-out both}
+.travel-cinematic-screen video{display:block;width:100%;height:100%;object-fit:contain}
+.travel-cinematic-top{position:absolute;top:max(18px,env(safe-area-inset-top));left:max(20px,env(safe-area-inset-left));right:max(20px,env(safe-area-inset-right));display:flex;align-items:center;justify-content:space-between;gap:12px;z-index:3}
+.travel-cinematic button{min-height:44px;padding:10px 14px;background:#0a141de8;border:1px solid #cdb78a80;border-radius:3px;color:#f5efdf;display:inline-flex;align-items:center;justify-content:center;gap:10px;cursor:pointer;font:inherit}
+.travel-cinematic button:hover{background:#263742}.travel-cinematic button:focus-visible{outline:2px solid #f7d490;outline-offset:3px}
+.travel-cinematic .language-switcher{display:flex;flex-wrap:wrap;gap:4px}.travel-cinematic .language-switcher button{font-size:12px;min-height:40px;padding:8px 10px;background:#0a141de8;border-color:#cdb78a66;color:#f5efdf}
+.travel-cinematic .language-switcher button[aria-pressed=true]{border-color:#f7d490;background:#283844}
+.travel-cinematic-controls{position:absolute;bottom:max(24px,env(safe-area-inset-bottom));left:max(24px,env(safe-area-inset-left));right:max(24px,env(safe-area-inset-right));display:flex;align-items:center;gap:18px;z-index:3}
+.travel-cinematic-controls button{flex:none;font-size:13px}.travel-cinematic-progress{height:2px;background:#ffffff40;flex:1}.travel-cinematic-progress i{display:block;height:100%;background:#e4c48b;transition:width .2s linear}
+.travel-cinematic-status{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:90px 28px;pointer-events:none}
+.travel-cinematic-status p{padding:12px 18px;background:#0a141de0;max-width:80%;text-align:center;font-size:14px;line-height:1.6}.travel-cinematic-status button{pointer-events:auto}
+.travel-cinematic-portal{position:absolute;left:var(--portal-x);top:var(--portal-y);width:0;height:0;pointer-events:none}
+.portal-ring{position:absolute;width:50px;height:24px;margin:-12px -25px;border:2px solid #e9c682;border-radius:50%;box-shadow:0 0 22px #f5cc8988,inset 0 0 12px #f5cc8955;animation:arrival-ring .7s ease-out both}
+.portal-spark{position:absolute;left:0;top:0;width:3px;height:3px;border-radius:50%;background:#ffe6ae;box-shadow:0 0 8px #ffce77;animation:arrival-spark .65s ease-out var(--delay) both}
+@keyframes arrival-screen{0%{opacity:0;clip-path:circle(0% at var(--portal-x) var(--portal-y))}25%{opacity:1}100%{opacity:1;clip-path:circle(150% at var(--portal-x) var(--portal-y))}}
+@keyframes arrival-ring{0%{opacity:.9;transform:scale(1)}100%{opacity:0;transform:scale(20)}}
+@keyframes arrival-spark{0%{opacity:0;transform:rotate(var(--angle)) translateX(8px)}15%{opacity:1}100%{opacity:0;transform:rotate(var(--angle)) translateX(var(--reach))}}
+.travel-cinematic.is-reduced .travel-cinematic-portal{display:none}.travel-cinematic.is-reduced .travel-cinematic-screen{animation:arrival-fade .3s ease-out both}
+@keyframes arrival-fade{from{opacity:0}to{opacity:1}}
+.travel-game.is-cinematic>:is(.travel-hud,.travel-objective,.travel-language,.travel-guide,.travel-notice,.travel-save-warning){visibility:hidden;pointer-events:none}
+@media(max-width:600px){.travel-cinematic-top{top:12px;left:12px;right:12px;gap:6px}.travel-cinematic-top>button{padding:10px}.travel-cinematic-controls{left:12px;right:12px;bottom:18px;gap:10px}.travel-cinematic-controls button{font-size:12px;padding:10px}.travel-cinematic .language-switcher button{padding:8px;font-size:11px}.travel-cinematic-status p{max-width:100%}}
+@media(prefers-reduced-motion:reduce){.travel-cinematic-portal{display:none}.travel-cinematic.is-active .travel-cinematic-screen{animation:arrival-fade .2s ease-out both}.travel-cinematic-progress i{transition:none}}
+
+.travel-cinematic.is-revealing{opacity:0;transition:opacity .45s ease-out}.travel-cinematic.is-revealing .travel-cinematic-top{visibility:hidden}

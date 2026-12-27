@@ -1,0 +1,8 @@
+{
+  "date": "2026-09-26",
+  "mode": "built-in image_gen",
+  "prompt": "Use case: product-mockup\nAsset type: transparent botanical foliage texture for real-time 3D canopy cards, square image.\nPrimary request: A single natural branching tropical rainforest twig spray with about 25 to 40 small to medium entire-margin elliptic leaves, leaves with pointed drip tips, irregular alternating angles and gaps between individual leaves. The cluster forms a roughly circular but uneven loose silhouette. Rich varied medium and deep greens, pale leaf underside mixed in, visible veins and thin brown twigs, photoreal natural material, soft diffuse illumination with no directional shadows. Face-on botanical capture. Genuinely transparent background with clean alpha around every leaf and through gaps. Keep entire cluster within frame with narrow transparent margins. No pot, no trunk, no ground, no text, no border, no white backdrop, no ginkgo fan leaves, no maple leaves, no fruit, no flowers. This is foliage for a Southeast Asian lowland evergreen canopy, not a whole tree or isolated oversized single leaf.",
+  "original": "exec-473b0e8f-44b8-4e72-a22b-94f4e104bf7a.png",
+  "path": "assets-src/textures/generated/singapore-canopy-v1.png",
+  "usage": "Generic entire-margin evergreen branch alpha cards, not a taxonomic botanical claim."
+}

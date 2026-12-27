@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-09-26",
+  "purpose": "Photoreal food illustrations for all travel menus and food detail views. Label as AI illustrations, not camera photographs.",
+  "assets": [
+    {
+      "id": "curry-puff",
+      "mode": "built-in image_gen",
+      "prompt": "Use case: photorealistic-natural\nAsset type: food photograph for a Singapore educational travel game's menu and food detail card, landscape 3:2.\nPrimary request: Show real-looking Singapore curry puffs (karipap). One golden crescent pastry intact with hand-crimped rope edge, one cut half showing yellow curried potato, small chicken pieces and a little egg. They sit on a small white enamel plate on a worn marble-topped hawker table. Close-up appetizing documentary food photography, honest human-scale snack, flaking fried pastry skin, visible potato pieces, warm natural daylight from an open-front shophouse, shallow background blur. Fill most of the frame with the pastry; keep all food inside frame. No fish shape, no Korean red bean filling, no dumpling pleats, no croissant layers, no logos, no words, no graphic layout, no hands, no extra dish. This is a photoreal illustrative image, not a 3D render.",
+      "original": "exec-51d9c3bb-e24e-4498-b117-ccdfd040e368.png",
+      "sourcePath": "assets-src/references/food-2026-09-26/curry-puff-v1.png",
+      "runtimePath": "public/assets/travel/field-guide/food/curry-puff-v1.webp"
+    },
+    {
+      "id": "bandung",
+      "mode": "built-in image_gen",
+      "prompt": "Use case: photorealistic-natural\nAsset type: landscape 3:2 food detail photograph for a Singapore travel game.\nPrimary request: Authentic iced bandung, a pale rosy pink drink made from rose syrup and evaporated milk, in one clear unbranded takeaway cup with clear flat lid, simple plain straw, irregular ice cubes, natural condensation. Cup sits on a small white saucer on a worn marble table inside a Singapore shophouse eatery. View at table height, whole cup and straw visible with comfortable margins, cup fills central frame, soft busy hawker background out of focus, tropical daylight. Real food photography, convincing milky opacity, fine droplets and ice, no fruit topping, no boba pearls, no coffee layer, no whipped cream, no lettering or logo, no person, no graphic layout.",
+      "original": "exec-5a0550d2-4a0f-4585-bc0d-4d962e5a85ad.png",
+      "sourcePath": "assets-src/references/food-2026-09-26/bandung-v1.png",
+      "runtimePath": "public/assets/travel/field-guide/food/bandung-v1.webp"
+    },
+    {
+      "id": "peach-iced-tea",
+      "mode": "built-in image_gen",
+      "prompt": "Use case: photorealistic-natural\nAsset type: landscape 3:2 menu food photograph for a Seoul travel game.\nPrimary request: A single clear unbranded takeaway cup of peach iced tea on a pale wooden table in an ordinary Korean café. Amber golden tea, four irregular ice cubes, transparent flat lid, a plain straw, realistic condensation. Include one small fresh peach wedge beside the cup to explain the flavor. Whole cup and straw comfortably inside frame, soft green summer street through a blurred café window, natural side daylight, editorial food photography, modest portion. Real liquid and plastic textures. No coffee, no latte, no pink milk, no whipped cream, no logo, no words, no person, no graphic layout.",
+      "original": "exec-d49e7d92-053a-4c6a-9144-a1419e5de3ad.png",
+      "sourcePath": "assets-src/references/food-2026-09-26/peach-iced-tea-v1.png",
+      "runtimePath": "public/assets/travel/field-guide/food/peach-iced-tea-v1.webp"
+    },
+    {
+      "id": "bungeoppang",
+      "mode": "built-in image_gen",
+      "prompt": "Use case: photorealistic-natural\nAsset type: landscape 3:2 food photograph for a Seoul travel game menu and item card.\nPrimary request: Authentic Korean bungeoppang street snack, two palm-sized golden-brown fish-shaped waffles on a plain kraft paper bag on a stainless steel winter street-food counter. One intact fish showing embossed scales, eye, fin and tail, the other broken open with dark sweet red-bean filling visible. Photoreal editorial closeup, crisp uneven browning from a fish-shaped iron mould, thin waffle shell, subtle steam, blurred Seoul winter street behind, warm stall light balanced with cool daylight. Entire snacks inside frame. No actual fish meat, no curry, no croissant, no logo, no text, no people, no graphic layout.",
+      "original": "exec-2dce5c56-be8d-496f-8ac6-7515b64a2267.png",
+      "sourcePath": "assets-src/references/food-2026-09-26/bungeoppang-v1.png",
+      "runtimePath": "public/assets/travel/field-guide/food/bungeoppang-v1.webp"
+    },
+    {
+      "id": "eomuk-broth",
+      "mode": "built-in image_gen",
+      "prompt": "Use case: photorealistic-natural\nAsset type: landscape 3:2 food detail photograph for a Korean travel game.\nPrimary request: A modest plain paper cup of warm clear Korean eomuk broth on a Seoul street-food stall counter. Pale amber broth with a few scallion slices, thin natural steam, no noodles. Beside the cup, a small stainless tray with one folded beige fish-cake skewer establishes what eomuk broth is. Focus on the cup of broth, photoreal documentary food photography, winter evening warm stall lighting and blurred cold street in background, tangible paper cup fibers and droplets. All cup and skewer inside image, no visible people, no lettering, no logos, no graphic layout.",
+      "original": "exec-bd18b761-5f33-4477-b3a5-eafac0b03ba3.png",
+      "sourcePath": "assets-src/references/food-2026-09-26/eomuk-broth-v1.png",
+      "runtimePath": "public/assets/travel/field-guide/food/eomuk-broth-v1.webp"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "version": 1,
+  "description": "Authored game scenery rendered in Blender. No location photographs, generative media, or external audio appear in these videos.",
+  "renderer": "tools/blender/render_new_map_arrivals.py",
+  "encoder": "tools/content/encode_new_map_arrivals.mjs",
+  "durationSeconds": 15,
+  "views": [
+    {
+      "country": "rwanda",
+      "kind": "loading",
+      "path": "public/assets/travel/new-map-loading-v1/kigali.jpg",
+      "sources": [
+        "assets-src/blender/rwanda/kigali-scenery-v2.blend"
+      ],
+      "bytes": 55607,
+      "sha256": "2c1ee7fde98ee1fa07570496b43d3d1641238122a4267c1d5bc9236169901ab8"
+    },
+    {
+      "country": "rwanda",
+      "kind": "loading",
+      "path": "public/assets/travel/new-map-loading-v1/musanze.jpg",
+      "sources": [
+        "assets-src/blender/rwanda/musanze-scenery-v2.blend"
+      ],
+      "bytes": 87167,
+      "sha256": "d0ef3a13a519e2c8b99c25e90fdcd35839019fb1cf701e12feed18d08d6ae644"
+    },
+    {
+      "country": "rwanda",
+      "kind": "loading",
+      "path": "public/assets/travel/new-map-loading-v1/kinigi.jpg",
+      "sources": [
+        "assets-src/blender/rwanda/kinigi-scenery-v2.blend"
+      ],
+      "bytes": 70479,
+      "sha256": "72520fc9ef448e4f9e9808d8128efd65c9e7709f730424b4c284be48cd933dab"
+    },
+    {
+      "country": "rwanda",
+      "kind": "poster",
+      "path": "public/assets/travel/rwanda-arrival-poster.jpg",
+      "sources": [
+        "assets-src/blender/rwanda/kigali-scenery-v2.blend"
+      ],
+      "bytes": 55607,
+      "sha256": "2c1ee7fde98ee1fa07570496b43d3d1641238122a4267c1d5bc9236169901ab8"
+    },
+    {
+      "country": "rwanda",
+      "kind": "720p",
+      "path": "public/assets/travel/rwanda-arrival-720.mp4",
+      "sources": [
+        "assets-src/blender/rwanda/kigali-scenery-v2.blend",
+        "assets-src/blender/rwanda/musanze-scenery-v2.blend",
+        "assets-src/blender/rwanda/kinigi-scenery-v2.blend"
+      ],
+      "bytes": 962248,
+      "sha256": "92d32facac271c44a04e4f20381cda681e0f6526706e60f6ed5ae8847657cac9"
+    },
+    {
+      "country": "rwanda",
+      "kind": "540p",
+      "path": "public/assets/travel/rwanda-arrival-540.mp4",
+      "sources": [
+        "assets-src/blender/rwanda/kigali-scenery-v2.blend",
+        "assets-src/blender/rwanda/musanze-scenery-v2.blend",
+        "assets-src/blender/rwanda/kinigi-scenery-v2.blend"
+      ],
+      "bytes": 574243,
+      "sha256": "69f9b1899abb179b0319459b8d55acf645a5626247239cc577b61476f81a26a3"
+    },
+    {
+      "country": "russia",
+      "kind": "loading",
+      "path": "public/assets/travel/new-map-loading-v1/tiksi_town.jpg",
+      "sources": [
+        "assets-src/blender/russia/tiksi_town-scenery-v2.blend"
+      ],
+      "bytes": 37076,
+      "sha256": "091ac468b4268add6fbfc42263f7e8616f5c4e772d7d1af9fa4fed1260cd561c"
+    },
+    {
+      "country": "russia",
+      "kind": "loading",
+      "path": "public/assets/travel/new-map-loading-v1/tiksi_station.jpg",
+      "sources": [
+        "assets-src/blender/russia/tiksi_station-scenery-v2.blend"
+      ],
+      "bytes": 34089,
+      "sha256": "4308b7c87f67fae11c4fa75b44d353d26e9a80d49a94ea77137e8ebb93d7d30d"
+    },
+    {
+      "country": "russia",
+      "kind": "loading",
+      "path": "public/assets/travel/new-map-loading-v1/tiksi_tundra.jpg",
+      "sources": [
+        "assets-src/blender/russia/tiksi_tundra-scenery-v2.blend"
+      ],
+      "bytes": 88311,
+      "sha256": "9c6609c04cc42f4200d6ab6bba172ed4d627e32166fe551067581a3f1518dcdd"
+    },
+    {
+      "country": "russia",
+      "kind": "poster",
+      "path": "public/assets/travel/russia-arrival-poster.jpg",
+      "sources": [
+        "assets-src/blender/russia/tiksi_town-scenery-v2.blend"
+      ],
+      "bytes": 37076,
+      "sha256": "091ac468b4268add6fbfc42263f7e8616f5c4e772d7d1af9fa4fed1260cd561c"
+    },
+    {
+      "country": "russia",
+      "kind": "720p",
+      "path": "public/assets/travel/russia-arrival-720.mp4",
+      "sources": [
+        "assets-src/blender/russia/tiksi_town-scenery-v2.blend",
+        "assets-src/blender/russia/tiksi_station-scenery-v2.blend",
+        "assets-src/blender/russia/tiksi_tundra-scenery-v2.blend"
+      ],
+      "bytes": 805736,
+      "sha256": "fda717b1494f1fc5c005f7c21ddf8ed2e412089e00772e993b1f791b5ea086a3"
+    },
+    {
+      "country": "russia",
+      "kind": "540p",
+      "path": "public/assets/travel/russia-arrival-540.mp4",
+      "sources": [
+        "assets-src/blender/russia/tiksi_town-scenery-v2.blend",
+        "assets-src/blender/russia/tiksi_station-scenery-v2.blend",
+        "assets-src/blender/russia/tiksi_tundra-scenery-v2.blend"
+      ],
+      "bytes": 474303,
+      "sha256": "77fe97c67bec6f4d4b121ed257584fec3430d84bee75d2a372c218803314bde9"
+    }
+  ]
+}

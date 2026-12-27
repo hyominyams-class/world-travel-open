@@ -1,0 +1,62 @@
+/* A separate mobile composition, using the game's existing charcoal tokens. */
+.travel-game .mobile-travel-hud{position:absolute;inset:var(--hud-top) var(--hud-right) auto var(--hud-edge);z-index:8;display:flex;align-items:flex-start;justify-content:space-between;gap:12px;pointer-events:none}
+.travel-game .mobile-travel-hud>button{pointer-events:auto}
+.travel-game .mobile-hud-objective{display:flex;align-items:center;gap:10px;width:max-content;max-width:min(420px,calc(100% - 56px));min-height:44px;padding:9px 12px;color:var(--hud-text);background:var(--hud-surface);border:1px solid var(--hud-line);border-radius:10px;text-align:left}
+.travel-game .mobile-hud-objective h1{margin:0;min-width:0;font:600 14px/1.4 SUIT,sans-serif;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.travel-game .mobile-hud-objective>svg{flex:none;color:var(--hud-accent)}
+.travel-game .mobile-hud-objective>svg:last-child{width:14px;color:var(--hud-muted)}
+.travel-game .mobile-hud-distance{flex:none;padding-left:10px;border-left:1px solid var(--hud-line);font:500 12px/1.4 SUIT,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--hud-muted)}
+.travel-game .mobile-hud-dialog{width:min(540px,calc(100% - var(--hud-edge) - var(--hud-right)));max-height:calc(100dvh - var(--hud-top) - var(--hud-bottom));margin:auto}
+.travel-game .mobile-hud-context{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;font-size:13px;color:var(--hud-muted);margin-bottom:12px}
+.travel-game .mobile-hud-context>strong{display:flex;align-items:center;gap:6px;font-size:14px;font-weight:600;color:var(--hud-text)}
+.travel-game .mobile-hud-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.travel-game .mobile-hud-grid>button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;min-height:76px;padding:10px 6px!important;text-align:center;overflow-wrap:anywhere}
+.travel-game .mobile-hud-grid>button svg{flex:none;color:var(--hud-accent)}
+.travel-game .mobile-hud-extras{display:grid;gap:8px;margin-top:12px;padding-top:12px;border-top:1px solid var(--hud-line)}
+.travel-game .mobile-hud-extras:empty{display:none}
+.travel-game .mobile-hud-extras>button{width:100%;text-align:left}
+.travel-game .mobile-hud-extras>label{display:grid;gap:8px;font-size:13px;color:var(--hud-muted)}
+.travel-game .mobile-hud-objective-copy{font-size:17px;line-height:1.6;margin:0 0 12px;text-wrap:pretty}
+.travel-game .mobile-hud-details{display:flex;flex-direction:column;align-items:stretch;gap:8px}
+.travel-game .mobile-hud-details .travel-stamina{margin:0;padding:12px 0}
+.travel-game .mobile-hud-details>button{display:flex;align-items:center;justify-content:center;gap:8px}
+.travel-game .mobile-hud-details time{font-size:12px;color:var(--hud-muted)}
+.travel-game .mobile-hud-map .giza-radar{position:relative;inset:auto;width:min(260px,calc(100dvh - 180px),100%);margin:auto;box-sizing:border-box}
+.travel-game .life-run-icon{display:none}
+.life-touch-run .life-run-icon{display:none}
+.travel-game .mobile-hud-vitality{position:absolute;left:var(--hud-edge);bottom:calc(var(--hud-bottom) + clamp(80px,24dvh,100px) + 8px);z-index:8;display:flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:6px 10px;background:var(--hud-surface);color:#e7d9b8;border:1px solid #ddb5a5;border-radius:8px;font-size:13px;font-variant-numeric:tabular-nums}
+.travel-game.is-mobile-hud{--hud-edge:max(12px,env(safe-area-inset-left));--hud-right:max(12px,env(safe-area-inset-right));--hud-top:max(10px,env(safe-area-inset-top));--hud-bottom:max(12px,env(safe-area-inset-bottom))}
+.travel-game.is-mobile-hud .life-joystick{width:clamp(80px,24dvh,100px);height:clamp(80px,24dvh,100px)}
+.travel-game.is-mobile-hud .life-joystick-thumb{width:40px;height:40px}
+.travel-game.is-mobile-hud .life-touch-run{left:calc(var(--hud-edge) + clamp(80px,24dvh,100px) + 12px);bottom:var(--hud-bottom);width:44px;min-width:44px;height:44px;padding:0;display:grid;place-items:center;border-radius:50%}
+.travel-game.is-mobile-hud .life-run-icon{display:block;width:21px;height:21px}
+.travel-game.is-mobile-hud .life-run-label{display:none}
+.travel-game.is-mobile-hud .life-touch-run[aria-pressed=true]{background:var(--hud-accent);color:#20282d}
+.travel-game.is-mobile-hud .travel-action-dock:not(.travel-action-strip){width:max-content;max-width:min(240px,calc(100% - 184px));padding:0;bottom:var(--hud-bottom);gap:6px;overflow:visible}
+.travel-game.is-mobile-hud .travel-interact.travel-primary{min-height:48px;padding:10px 16px;background:var(--hud-accent);color:#20282d;border-radius:9px}
+.travel-game.is-mobile-hud .travel-interact>span{font-size:14px}
+.travel-game.is-mobile-hud .travel-action-dock>small{display:block;padding:8px 12px;max-height:64px;font-size:12px;line-height:1.5;overflow:auto}
+.travel-game.is-mobile-hud .travel-action-dock:not(:has(button,select)){max-width:min(300px,calc(100% - 184px))}
+.travel-game.is-mobile-hud .travel-action-dock:has(.travel-quick-actions){display:flex;flex-direction:column;flex-wrap:nowrap;align-items:stretch;width:min(330px,calc(100% - 184px));max-width:none;max-height:47dvh;overflow:auto;padding:6px;gap:6px}
+.travel-game.is-mobile-hud .travel-action-dock .travel-quick-choice{flex:1 1 125px;max-width:none;min-height:44px;font-size:13px;padding:8px}
+.travel-game.is-mobile-hud .travel-action-strip{width:min(540px,calc(100% - var(--hud-edge) - var(--hud-right)));max-width:none;bottom:var(--hud-bottom);max-height:calc(100dvh - 90px);overflow:auto}
+.travel-game.is-mobile-hud .travel-feedback{top:auto;bottom:calc(var(--hud-bottom) + 108px);max-width:min(360px,calc(100% - 200px));max-height:calc(100dvh - 180px);overflow:auto}
+.travel-game.is-mobile-hud .travel-feedback>:is(.travel-notice,.travel-save-warning,.travel-photo-recent){padding:8px 12px;font-size:13px}
+.travel-game.is-mobile-hud .travel-heat-notice{display:none}
+.travel-game.is-mobile-hud.is-stamina-low .life-touch-run{border-color:#ddb5a5}
+.travel-game.is-mobile-hud .mobile-hud-weather-focus{position:absolute;top:calc(var(--hud-top) + 56px);right:var(--hud-right);z-index:9;max-width:calc(100% - var(--hud-edge) - var(--hud-right));font-size:13px}
+.travel-game.is-mobile-hud[data-hud-mode=panel] .mobile-travel-hud{visibility:hidden}
+.travel-game.is-mobile-hud[data-hud-mode=photo] .travel-photo-mode>header{top:var(--hud-top);left:var(--hud-edge);right:calc(var(--hud-right) + 56px)}
+.travel-game.is-mobile-hud[data-hud-mode=photo] .travel-photo-mode>header>div{max-width:calc(100% - 56px)}
+@media(max-height:400px){
+ .travel-game .mobile-hud-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .travel-game .mobile-hud-grid>button{min-height:66px;gap:5px}
+ .travel-game.is-mobile-hud .travel-action-strip{padding:8px 12px}
+}
+@media(forced-colors:active){
+ .travel-game .mobile-hud-objective{background:Canvas;color:CanvasText;border-color:CanvasText}
+}
+.travel-game.is-mobile-hud.is-dialogue .mobile-hud-weather-focus{top:var(--hud-top);right:calc(var(--hud-right) + 56px)}
+.travel-game.is-mobile-hud .travel-guide-portrait{left:0}
+.travel-game .mobile-hud-lead:has(.field-orient) .mobile-hud-objective{max-width:calc(100% - 52px)}
+.travel-game .mobile-hud-lead .field-orient{width:44px;height:44px;flex:none;color:var(--hud-accent);background:var(--hud-surface);border:1px solid var(--hud-line)}

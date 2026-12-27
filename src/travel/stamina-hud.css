@@ -1,0 +1,65 @@
+/* Stamina that stays in view on every layout, and the notice shown when an action ends (2026-12-09). */
+/* Desktop: the meter inside the objective panel. */
+.travel-game .travel-stamina-head span{color:var(--hud-text);font-size:14px}
+.travel-game .travel-stamina-head span svg{color:var(--hud-accent)}
+.travel-game .travel-stamina-head strong{display:flex;align-items:center;gap:4px;font-size:20px;font-weight:700;line-height:1.2}
+.travel-game .travel-stamina-head strong svg{color:var(--hud-accent)}
+.travel-game .travel-stamina-track{height:10px;border-radius:5px;background:#f3f2ed2e}
+.travel-game .travel-stamina-track i{border-radius:5px}
+.travel-game .travel-stamina.is-low .travel-stamina-head :is(strong,span svg){color:#e7d9b8}
+.travel-game .travel-stamina.is-empty .travel-stamina-head :is(strong,span svg){color:#ddb5a5}
+
+/* Phone and tablet: a meter beside the objective, wrapping under it when the row is full. */
+.travel-game .mobile-hud-lead{display:flex;flex-wrap:wrap;align-items:flex-start;gap:8px;min-width:0;max-width:calc(100% - 56px);pointer-events:none}
+.travel-game .mobile-hud-lead>button{pointer-events:auto}
+.travel-game .mobile-hud-lead .mobile-hud-objective{max-width:min(420px,100%)}
+.travel-game .mobile-hud-stamina{display:flex;align-items:center;gap:8px;flex:none;min-height:44px;padding:8px 12px;color:var(--hud-text);background:var(--hud-surface);border:1px solid var(--hud-line);border-radius:10px;font:700 15px/1.2 SUIT,sans-serif;font-variant-numeric:tabular-nums}
+.travel-game .mobile-hud-stamina>svg{flex:none;color:var(--hud-accent)}
+.travel-game .mobile-hud-stamina>span{display:block;width:clamp(48px,9vw,88px);height:8px;border-radius:4px;background:#f3f2ed2e;overflow:hidden}
+.travel-game .mobile-hud-stamina>span>i{display:block;height:100%;border-radius:4px;background:var(--hud-accent);transition:width 160ms linear}
+.travel-game .mobile-hud-stamina>b{display:flex;align-items:center;gap:2px;min-width:2.6em;justify-content:flex-end;font-weight:700}
+.travel-game .mobile-hud-stamina.has-status{display:grid;grid-template-columns:auto 1fr auto;max-width:min(245px,100%);gap:5px 8px;text-align:left}
+.travel-game .mobile-hud-stamina.has-status>small{grid-column:1/-1;font:500 12px/1.35 SUIT,sans-serif;color:var(--hud-text);overflow-wrap:anywhere}
+.travel-game .mobile-hud-stamina.is-low{border-color:#d7caa7;color:#e7d9b8}
+.travel-game .mobile-hud-stamina.is-low>svg{color:#e7d9b8}
+.travel-game .mobile-hud-stamina.is-low>span>i{background:#d7caa7}
+.travel-game .mobile-hud-stamina.is-empty{border-color:#ddb5a5;color:#ddb5a5}
+.travel-game .mobile-hud-stamina.is-empty>svg{color:#ddb5a5}
+.travel-game .mobile-hud-stamina.is-empty>span>i{background:#ddb5a5}
+
+/* Action result: what was done, its effect, and the stamina it leaves. */
+.travel-game .travel-feedback>.travel-action-done{display:flex;align-items:center;gap:12px;padding:10px 14px;border-color:var(--hud-accent);pointer-events:none}
+.travel-game .travel-action-done>svg{flex:none;color:var(--hud-accent)}
+.travel-game .travel-action-done>span{display:flex;flex-direction:column;gap:2px;min-width:0}
+.travel-game .travel-action-done strong{font-size:16px;font-weight:700;line-height:1.4}
+.travel-game .travel-action-done small{font-size:14px;line-height:1.4;color:var(--hud-accent)}
+.travel-game .travel-action-done em{display:flex;align-items:center;gap:6px;flex:none;margin-left:4px;padding-left:12px;border-left:1px solid var(--hud-line);font:700 16px/1.2 SUIT,sans-serif;font-style:normal;font-variant-numeric:tabular-nums}
+.travel-game .travel-action-done em svg{color:var(--hud-accent)}
+.travel-game .travel-action-done em.is-low,.travel-game .travel-action-done em.is-low svg{color:#e7d9b8}
+.travel-game.is-mobile-hud .travel-feedback>.travel-action-done{padding:8px 12px;gap:10px}
+.travel-game.is-mobile-hud .travel-action-done strong{font-size:14px}
+.travel-game.is-mobile-hud .travel-action-done small{font-size:13px}
+@media(prefers-reduced-motion:no-preference){
+ .travel-game .travel-action-done{animation:travel-action-done-in 220ms ease-out}
+ @keyframes travel-action-done-in{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+}
+@media(prefers-reduced-motion:reduce){.travel-game .mobile-hud-stamina>span>i{transition:none}}
+@media(forced-colors:active){
+ .travel-game .mobile-hud-stamina{background:Canvas;color:CanvasText;border-color:CanvasText}
+ .travel-game .mobile-hud-stamina>span,.travel-game .mobile-hud-stamina>span>i{forced-color-adjust:none}
+ .travel-game .mobile-hud-stamina>span{background:Canvas;outline:1px solid CanvasText}
+ .travel-game .mobile-hud-stamina>span>i{background:Highlight}
+}
+
+/* Clothes worn against the weather, beside the meter. */
+.travel-game .travel-worn{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0;padding:0;list-style:none}
+.travel-game .travel-worn li{display:flex;align-items:center;gap:5px;padding:3px 8px;border:1px solid var(--hud-line);border-radius:8px;color:var(--hud-text);font:600 13px/1.3 SUIT,sans-serif}
+.travel-game .travel-worn-icon{flex:none;color:var(--hud-accent)}
+.travel-game .mobile-hud-worn{display:flex;align-items:center;gap:4px;padding-left:8px;border-left:1px solid var(--hud-line);font-style:normal}
+.travel-game .mobile-hud-stamina.has-status.has-worn{grid-template-columns:auto 1fr auto auto}
+
+/* Out of stamina in the cold: which way the warm shelter is. */
+.travel-game .travel-shelter-notice{display:flex;align-items:center;gap:10px;border-color:var(--hud-accent)}
+.travel-game .travel-shelter-notice>svg{flex:none;color:var(--hud-accent)}
+.travel-game .travel-shelter-notice .travel-shelter-pointer{display:flex;align-items:center;gap:6px;flex:none;margin-left:4px;padding-left:12px;border-left:1px solid var(--hud-line);font:700 15px/1.2 SUIT,sans-serif;font-style:normal;font-variant-numeric:tabular-nums;white-space:nowrap}
+.travel-game .travel-shelter-pointer svg{color:var(--hud-accent)}

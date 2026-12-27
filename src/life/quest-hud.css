@@ -1,0 +1,262 @@
+/* The selected system window is screen anchored; it never changes world or camera coordinates. */
+.third-person.hud-system {
+  --hud-cyan: #36edff;
+  --hud-ink: #effcff;
+  --hud-muted: #c8e8f0;
+  --hud-surface: rgb(3 30 48 / 34%);
+  --hud-control: rgb(3 26 42 / 58%);
+  --hud-font: "SUIT", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --hud-data-font: "SFMono-Regular", Consolas, monospace;
+  --hud-line: rgb(54 237 255 / 48%);
+  --tp-accent: #63edf6;
+  font-family: var(--hud-font);
+  -webkit-font-smoothing: antialiased;
+}
+.third-person #life-guide.quest-hud {
+  position: absolute;
+  isolation: isolate;
+  z-index: 4;
+  left: 60%;
+  top: 19%;
+  right: auto;
+  bottom: auto;
+  width: clamp(330px, 29vw, 460px);
+  max-width: calc(40% - 26px);
+  max-height: calc(100% - 200px);
+  overflow: auto;
+  padding: 19px 24px 21px;
+  color: var(--hud-ink);
+  background: var(--hud-surface);
+  border: 1px solid rgb(84 238 255 / 78%);
+  border-radius: 2px;
+  box-shadow: 0 0 0 4px rgb(6 45 65 / 12%),
+    0 0 0 5px rgb(54 237 255 / 16%), 0 0 22px rgb(0 210 255 / 12%),
+    inset 0 1px 0 rgb(220 255 255 / 28%), 0 12px 32px rgb(0 16 32 / 16%);
+  backdrop-filter: blur(1px) saturate(1.3);
+  -webkit-backdrop-filter: blur(1px) saturate(1.3);
+  transform: none;
+  transform-origin: left center;
+  scrollbar-width: thin;
+  scrollbar-color: var(--hud-line) transparent;
+}
+.third-person #life-guide.quest-hud::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  pointer-events: none;
+  background: rgb(178 246 255 / 2%);
+  clip-path: polygon(19% 0, 27% 0, 51% 100%, 43% 100%);
+}
+.third-person #life-guide.quest-hud::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 5px;
+  pointer-events: none;
+  border: 1px solid rgb(112 234 255 / 12%);
+  border-radius: 2px;
+  box-shadow: 0 0 6px rgb(94 229 255 / 13%);
+}
+.quest-hud-corners { position: absolute; inset: 6px; pointer-events: none; }
+.quest-hud-corners i { position: absolute; width: 22px; height: 12px; border: 0 solid #aeffff; filter: drop-shadow(0 0 3px rgb(100 240 255 / 70%)); }
+.quest-hud-corners i:nth-child(1) { top: 0; left: 0; border-width: 2px 0 0 2px; }
+.quest-hud-corners i:nth-child(2) { top: 0; right: 0; border-width: 2px 2px 0 0; }
+.quest-hud-corners i:nth-child(3) { bottom: 0; right: 0; border-width: 0 2px 2px 0; }
+.quest-hud-corners i:nth-child(4) { bottom: 0; left: 0; border-width: 0 0 2px 2px; }
+.quest-hud-header, .quest-hud-header > div { display: flex; align-items: center; justify-content: space-between; }
+.quest-hud-header { gap: 12px; margin: -5px -8px 5px 0; }
+.quest-hud-header > span { display: inline-flex; align-items: center; gap: 6px; color: var(--hud-cyan); font-size: 14px; font-weight: 650; text-shadow: 0 0 7px rgb(90 230 255 / 45%), 0 1px 2px #073547; }
+.hud-system .quest-hud-icon { display: inline-grid; place-items: center; flex-shrink: 0; width: 44px; height: 44px; min-width: 44px; padding: 0; border: 0; border-radius: 3px; background: transparent; color: var(--hud-cyan); }
+.quest-hud-collapse { opacity: .65; }
+.hud-system .quest-hud-icon:hover, .hud-system .quest-hud-symbol:hover { background: rgb(99 237 246 / 10%); color: #fff; }
+.third-person #life-guide.quest-hud h2 { margin: 0 0 13px; font-size: clamp(26px, 2.1vw, 32px); line-height: 1.4; font-weight: 620; letter-spacing: -.025em; color: var(--hud-ink); text-shadow: 0 1px 2px #031824, 0 2px 8px rgb(0 16 32 / 60%); word-break: keep-all; overflow-wrap: anywhere; text-wrap: pretty; }
+.quest-hud-message > p { margin: 0; color: var(--hud-muted); font-size: 15px; font-weight: 500; line-height: 1.65; text-shadow: 0 1px 2px #031824, 0 2px 5px rgb(0 16 32 / 75%); word-break: keep-all; overflow-wrap: anywhere; }
+.quest-hud-action-row { display: flex; flex-direction: row; flex-wrap: nowrap; align-items: center; justify-content: space-between; gap: 14px; margin: 21px 0 0; padding: 13px 0 0; border-top: 1px solid var(--hud-line); }
+.hud-system .quest-hud-symbol { display: grid; place-items: center; width: 48px; height: 48px; flex-shrink: 0; color: var(--hud-cyan); background: transparent; border: 0; border-radius: 4px; padding: 0; }
+.hud-system .quest-hud-action { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 46px; max-width: calc(100% - 62px); padding: 9px 13px; color: var(--hud-ink); background: rgb(0 132 169 / 24%); border: 1px solid var(--hud-cyan); box-shadow: inset 0 1px 0 rgb(200 255 255 / 18%), 0 0 10px rgb(0 210 255 / 15%); border-radius: 2px; text-align: left; font-size: 15px; font-weight: 650; line-height: 1.4; text-shadow: 0 1px 3px rgb(0 23 42 / 80%); overflow-wrap: anywhere; }
+.hud-system .quest-hud-action:not(:disabled):hover { background: rgb(11 94 117 / 60%); color: #fff; box-shadow: inset 0 0 0 2px rgb(152 246 255 / 30%), 0 0 12px rgb(77 223 255 / 48%); }
+.hud-system .quest-hud-action:disabled { opacity: 1; color: #c1d9e2; border-color: rgb(133 223 240 / 45%); box-shadow: none; background: rgb(4 35 52 / 32%); }
+.hud-system .quest-hud-action:disabled .quest-hud-enter { opacity: .7; }
+.quest-hud-symbol > svg, .quest-hud-icon > svg { filter: drop-shadow(0 0 3px rgb(87 228 255 / 48%)); }
+.quest-hud-enter { display: grid; place-items: center; flex-shrink: 0; width: 24px; height: 26px; background: var(--hud-ink); color: #103b4b; border-radius: 3px; font: 700 20px/1 ui-monospace, monospace; }
+.hud-system .quest-hud-distance { display: flex; align-items: center; justify-content: flex-end; gap: 7px; width: 100%; min-height: 44px; padding: 8px 0 0; border: 0; background: transparent; color: var(--hud-muted); font-size: 12px; text-align: right; }
+.third-person #life-guide.quest-hud-compact { top: 90px; padding: 7px 10px 7px 16px; transform: none; }
+.quest-hud-compact-row { display: flex; align-items: center; gap: 4px; }
+.hud-system .quest-hud-expand { display: flex; align-items: center; flex: 1; min-width: 0; min-height: 44px; gap: 10px; padding: 4px 0; color: var(--hud-ink); background: transparent; border: 0; text-align: left; font-size: 14px; line-height: 1.5; }
+.quest-hud-expand > span { flex: 1; overflow-wrap: anywhere; }
+.quest-hud-expand > svg { flex-shrink: 0; color: var(--hud-cyan); }
+.quest-hud-compact .quest-hud-corners { display: none; }
+.hud-system .hud-live { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* Quiet corner controls frame the scene; the quest is the only prominent pane. */
+.third-person.hud-system.life-game-mode .life-location { left: 20px; top: 20px; max-width: calc(100% - 200px); min-height: 46px; background: var(--hud-control); border-color: var(--hud-line); border-radius: 3px; }
+.hud-system.life-game-mode .life-location strong { color: #f4fcff; font-size: 15px; }
+.hud-system.life-game-mode .life-location time { color: var(--hud-cyan); font-family: var(--hud-data-font); font-variant-numeric: tabular-nums; font-size: 13px; }
+.hud-system.life-game-mode .life-top-tools { gap: 8px; }
+.hud-system.life-game-mode .life-top-tools > button { width: 46px; min-width: 46px; height: 46px; min-height: 46px; padding: 0; justify-content: center; background: var(--hud-control); border: 1px solid var(--hud-line); border-radius: 3px; color: #f4fcff; }
+.hud-system.life-game-mode .life-top-tools > button > svg { width: 23px; height: 23px; }
+.hud-system.life-game-mode .life-quest-launcher > span:not(.life-unread-dot) { display: none; }
+.hud-system.life-game-mode .life-quest-launcher { position: relative; }
+.hud-system.life-game-mode .life-quest-launcher .life-unread-dot { display: block; position: absolute; right: 6px; top: 6px; margin: 0; background: var(--hud-cyan); }
+.hud-system.life-game-mode .life-stage .life-map-wrap { left: 20px; right: auto; top: 90px; width: 108px; height: 108px; border: 1px solid var(--hud-line); background: rgb(3 30 48 / 48%); border-radius: 7px; }
+.hud-system.life-game-mode .life-minimap { border-radius: 6px; }
+.hud-system.life-game-mode .life-map-wrap > button { width: 44px; height: 44px; right: -1px; bottom: -47px; border-radius: 5px; }
+.hud-system.life-game-mode .life-map-route { stroke: #18dcff; }
+.hud-system.life-game-mode .life-meter-anchor { min-width: 44px; min-height: 44px; border-color: var(--hud-cyan); color: var(--hud-cyan); background: rgb(5 48 63 / 85%); }
+.hud-system .hud-languages { position: absolute; bottom: 20px; right: 20px; z-index: 5; }
+.hud-system .hud-languages .language-switcher { gap: 3px; margin: 0; padding: 5px; border: 1px solid var(--hud-line); border-radius: 3px; background: var(--hud-control); }
+.hud-system .hud-languages .language-switcher button { min-height: 44px; min-width: 44px; padding: 8px 10px; border: 1px solid transparent; border-radius: 6px; background: transparent; color: #e0e8ed; font-size: 12px; font-weight: 550; }
+.hud-system .hud-languages .language-switcher button[aria-pressed=true] { color: var(--hud-cyan); border-color: var(--hud-cyan); background: rgb(99 237 246 / 7%); }
+.hud-system.life-game-mode .third-camera-controls { bottom: 88px; }
+.hud-system.life-game-mode .third-camera-controls button { min-height: 44px; min-width: 44px; }
+.hud-system.life-game-mode .life-stage .life-camera { right: 180px; bottom: 88px; min-height: 44px; }
+.hud-system.life-game-mode .third-controls-hint { bottom: 24px; left: 20px; transform: none; max-width: calc(100% - 320px); text-align: left; color: #d7e9ec; background: rgb(15 32 41 / 65%); }
+.hud-system.life-game-mode .life-object-hint { top: auto; bottom: 156px; color: #f4fcff; border-color: var(--hud-line); background: var(--hud-surface); }
+.hud-system.life-game-mode .life-notice { bottom: 205px; background: var(--hud-surface); border-color: var(--hud-line); }
+
+.hud-system .hud-journal { width: min(480px, calc(100vw - 32px)); max-height: calc(100dvh - 40px); margin: auto; padding: 24px; overflow: auto; color: var(--hud-ink); background: rgb(3 26 42 / 88%); border: 1px solid var(--hud-cyan); border-radius: 7px; box-shadow: 0 0 0 3px rgb(99 237 246 / 15%), 0 24px 80px rgb(0 18 31 / 45%); }
+.hud-journal::backdrop { background: rgb(2 21 31 / 55%); backdrop-filter: blur(3px); }
+.hud-journal > header, .hud-journal > header > div { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.hud-journal > header { margin-bottom: 20px; padding-bottom: 13px; border-bottom: 1px solid var(--hud-line); }
+.hud-journal > header h2 { font-size: 21px; font-weight: 650; margin: 0; }
+.hud-journal > header svg { color: var(--hud-cyan); }
+.hud-journal-content > h3 { font-size: 17px; margin: 0 0 15px; line-height: 1.5; }
+.hud-system .hud-journal .life-primary { background: #075367; border-color: var(--hud-cyan); color: var(--hud-ink); }
+.hud-system .hud-journal .life-secondary { color: var(--hud-muted); border-color: var(--hud-line); }
+.hud-system .hud-journal :is(button, summary, select, a) { min-height: 44px; }
+.hud-system .hud-journal summary { align-content: center; }
+.hud-system .hud-journal .life-books button { min-height: 56px; font-size: 12px; }
+.hud-system .hud-journal .language-switcher button { border: 1px solid var(--hud-line); border-radius: 4px; background: transparent; color: var(--hud-ink); }
+.hud-system .hud-journal .language-switcher button[aria-pressed=true] { background: #075367; border-color: var(--hud-cyan); }
+.hud-system .life-introduction { background: rgb(3 26 42 / 88%); border-color: var(--hud-cyan); border-radius: 7px; }
+.hud-system .life-introduction .life-primary { background: #075367; color: var(--hud-ink); border-color: var(--hud-cyan); }
+.hud-system :is(.quest-hud, .hud-journal, .hud-languages, .life-top-tools) button:focus-visible { outline: 3px solid #ffe1a1; outline-offset: 4px; }
+
+/* One optical language across the scene controls, without blurring the world. */
+.hud-system .life-stage {
+  --tp-accent: var(--hud-cyan);
+  --tp-pane: var(--hud-control);
+  --tp-ink: var(--hud-ink);
+  --tp-muted: var(--hud-muted);
+  --tp-line: var(--hud-line);
+}
+.hud-system .life-stage :is(.life-location, .life-top-tools > button, .life-camera, .third-camera-controls button, .life-map-wrap, .language-switcher, .life-interact, .life-touch-run) {
+  backdrop-filter: blur(2px) saturate(1.2);
+  -webkit-backdrop-filter: blur(2px) saturate(1.2);
+  box-shadow: inset 0 1px 0 rgb(190 255 255 / 14%), 0 4px 18px rgb(0 16 32 / 14%);
+}
+.hud-system .quest-hud-header > span { font-weight: 650; letter-spacing: .06em; }
+.hud-system .quest-hud-distance { font-variant-numeric: tabular-nums; letter-spacing: .02em; color: var(--hud-cyan); text-shadow: 0 1px 3px #031824; }
+.hud-system .quest-hud-enter { color: var(--hud-cyan); background: rgb(0 30 48 / 45%); border: 1px solid var(--hud-line); border-radius: 1px; }
+.hud-system .life-weather-meter dd { font-family: var(--hud-data-font); font-variant-numeric: tabular-nums; }
+.third-person.hud-system .life-interact, .hud-system .life-touch-run {
+  background: var(--hud-control); border: 1px solid var(--hud-cyan); border-radius: 3px;
+  color: var(--hud-ink); font-family: var(--hud-font);
+}
+.hud-system .life-joystick { background: rgb(3 30 48 / 30%); border: 1px solid var(--hud-line); }
+.hud-system .life-joystick-thumb { background: rgb(0 132 169 / 45%); border: 1px solid var(--hud-cyan); }
+.hud-system .hud-journal { font-family: var(--hud-font); backdrop-filter: blur(6px); }
+.hud-system :is(.life-touch-run, .life-interact, .third-camera-controls button):focus-visible { outline: 3px solid #ffe1a1; outline-offset: 4px; }
+
+@media (min-width: 701px) and (max-width: 1100px) {
+  .third-person #life-guide.quest-hud { top: 18%; left: auto; right: 24px; width: 330px; max-width: 36%; padding: 16px 21px; }
+  .third-person #life-guide.quest-hud h2 { font-size: 25px; }
+  .third-person #life-guide.quest-hud-compact { top: 84px; padding: 7px 10px 7px 16px; }
+}
+@media (max-width: 700px) {
+  .third-person.hud-system.life-game-mode .life-location { left: 14px; top: 14px; right: 172px; max-width: none; padding: 5px 10px; gap: 2px 5px; min-height: 46px; }
+  .hud-system.life-game-mode .life-location > svg { display: none; }
+  .hud-system.life-game-mode .life-location strong { font-size: 12px; min-width: 0; max-width: 100%; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+  .hud-system.life-game-mode .life-location time { display: block; width: 100%; font-size: 10px; border: 0; padding: 0; }
+  .hud-system.life-game-mode .life-top-tools { top: 14px; right: 14px; gap: 5px; }
+  .hud-system.life-game-mode .life-top-tools > button { width: 44px; min-width: 44px; }
+  .third-person #life-guide.quest-hud { top: 86px; left: 18px; right: 18px; width: auto; max-width: none; max-height: calc(100% - 370px); padding: 13px 19px 15px; transform: none; }
+  .third-person #life-guide.quest-hud h2 { font-size: 25px; margin-bottom: 9px; line-height: 1.35; }
+  .quest-hud-message > p { font-size: 13px; line-height: 1.6; }
+  .quest-hud-header { margin-bottom: 3px; }
+  .quest-hud-header > span { font-size: 12px; }
+  .quest-hud-action-row { margin-top: 15px; padding-top: 10px; }
+  .hud-system .quest-hud-action { font-size: 13px; padding: 8px 11px; }
+  .third-person #life-guide.quest-hud-compact { top: 84px; padding: 6px 9px 6px 14px; }
+  .hud-system.life-game-mode .life-stage .life-map-wrap { top: auto; bottom: 280px; left: 14px; width: 78px; height: 78px; }
+  .hud-system.life-game-mode .life-stage .life-pad { bottom: 80px; }
+  .hud-system .hud-languages { right: 14px; bottom: 14px; }
+  .hud-system .hud-languages .language-switcher button { font-size: 11px; padding: 8px; }
+  .hud-system.life-game-mode .third-camera-controls { bottom: 86px; right: 14px; }
+  .hud-system.life-game-mode .life-stage .life-camera { right: 14px; bottom: 145px; }
+  .hud-system.life-game-mode .life-interact { bottom: 204px; }
+  .hud-system.life-game-mode .third-touch-hint { bottom: 274px; }
+  .hud-system.life-game-mode .life-object-hint { bottom: 244px; max-width: calc(100% - 32px); flex-direction: column; gap: 3px; text-align: center; }
+  .hud-system.life-game-mode .life-notice { bottom: 290px; max-width: calc(100% - 32px); left: 16px; }
+  .hud-system .hud-journal { padding: 18px; }
+  .hud-system .hud-journal .life-books { grid-template-columns: 1fr 1fr; }
+}
+@media (max-height: 550px) and (min-width: 701px) {
+  .third-person #life-guide.quest-hud { top: 82px; right: 24px; left: auto; width: 350px; max-width: 46%; max-height: calc(100dvh - 172px); padding: 10px 18px; }
+  .third-person #life-guide.quest-hud h2 { font-size: 23px; margin-bottom: 7px; }
+  .quest-hud-header { margin-bottom: 0; }
+  .quest-hud-message > p { font-size: 12px; line-height: 1.5; }
+  .quest-hud-action-row { margin-top: 10px; padding-top: 8px; }
+  .hud-system.life-game-mode .third-camera-controls { bottom: 20px; right: 286px; }
+  .hud-system.life-game-mode .life-stage .life-camera { bottom: 20px; right: 445px; }
+  .hud-system.life-game-mode .life-camera small { display: none; }
+  .hud-system.life-game-mode .third-controls-hint { display: none; }
+  .third-person #life-guide.quest-hud-compact { padding: 7px 10px 7px 16px; }
+}
+@media (max-height: 550px) and (max-width: 700px) {
+  .third-person #life-guide.quest-hud { left: auto; right: 18px; width: calc(100% - 205px); max-height: calc(100dvh - 160px); padding: 9px 13px; }
+  .third-person #life-guide.quest-hud h2 { font-size: 19px; }
+  .quest-hud-message > p { font-size: 12px; }
+  .quest-hud-collapse { display: none !important; }
+  .hud-system .quest-hud-action { max-width: calc(100% - 56px); font-size: 12px; }
+  .hud-system.life-game-mode .third-camera-controls { left: 14px; right: auto; bottom: auto; top: 74px; }
+  .hud-system.life-game-mode .life-stage .life-pad { bottom: 18px; }
+  .hud-system.life-game-mode .life-stage .life-camera { bottom: 77px; right: 14px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .quest-hud-message { animation: quest-message-arrive .22s ease-out both; }
+  @keyframes quest-message-arrive { from { opacity: .3; transform: translateY(5px); } to { opacity: 1; transform: none; } }
+}
+@media (min-width: 1101px) and (prefers-reduced-motion: no-preference) {
+  .quest-hud-corners { animation: quest-projection 7s ease-in-out infinite; }
+  .quest-hud:is(:focus-within, :hover) .quest-hud-corners { animation-play-state: paused; }
+  @keyframes quest-projection {
+    0%, 100% { opacity: .72; filter: drop-shadow(0 0 2px rgb(89 233 255 / 15%)); }
+    50% { opacity: 1; filter: drop-shadow(0 0 5px rgb(89 233 255 / 46%)); }
+  }
+}
+@supports not (backdrop-filter: blur(1px)) {
+  .third-person #life-guide.quest-hud { background: rgb(4 40 61 / 78%); }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .third-person #life-guide.quest-hud { background: #073342; backdrop-filter: none; }
+  .third-person #life-guide.quest-hud::before { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .third-person #life-guide.quest-hud { transform: none; }
+}
+@media (prefers-contrast: more) {
+  .third-person #life-guide.quest-hud { background: rgb(3 33 52 / 94%); }
+  .quest-hud-message > p { color: #eefaff; }
+}
+@media (forced-colors: active) {
+  .third-person #life-guide.quest-hud, .hud-system .hud-journal, .hud-system .hud-languages .language-switcher { color: CanvasText; background: Canvas; border: 1px solid CanvasText; box-shadow: none; }
+  .hud-system :is(.quest-hud, .hud-journal, .hud-languages) :is(h2, p, span, button, svg) { color: CanvasText; background-color: Canvas; border-color: CanvasText; }
+  .quest-hud-corners { display: none; }
+  .third-person #life-guide.quest-hud { transform: none; backdrop-filter: none; }
+  .third-person #life-guide.quest-hud::before, .third-person #life-guide.quest-hud::after { display: none; }
+  .third-person #life-guide.quest-hud h2 { color: CanvasText; }
+  .hud-system #life-guide.quest-hud * { text-shadow: none; box-shadow: none; filter: none; }
+  .hud-system .hud-languages button[aria-pressed=true] { outline: 2px solid Highlight; }
+}
+
+/* Readability preferences also cover peripheral controls and the journal. */
+@media (prefers-reduced-transparency: reduce), (prefers-contrast: more) {
+  .third-person.hud-system { --hud-surface: #071e30; --hud-control: #071e30; }
+  .third-person.hud-system.life-game-mode .life-stage .life-map-wrap,
+  .hud-system :is(.hud-journal, .life-introduction, .life-joystick) { background: #071e30; backdrop-filter: none; -webkit-backdrop-filter: none; }
+}
+@media (forced-colors: active) {
+  .hud-system .life-stage :is(.life-location, .life-top-tools > button, .life-camera, .third-camera-controls button, .life-interact, .life-touch-run, .life-joystick, .life-joystick-thumb) { background: Canvas; color: CanvasText; border-color: CanvasText; box-shadow: none; backdrop-filter: none; }
+}

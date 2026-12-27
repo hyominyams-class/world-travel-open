@@ -1,0 +1,21 @@
+{
+  "closeTrees": 28,
+  "midTrees": 28,
+  "farTrees": 963,
+  "oldMainBytes": 4116920,
+  "files": {
+    "namsan.glb": 4261020,
+    "landscape.glb": 106564,
+    "forest.json": 37194,
+    "forest-leaves.webp": 1936518,
+    "forest-wood.webp": 982088
+  },
+  "addedBytes": 3206464,
+  "walkBounds": {
+    "minX": -38,
+    "maxX": 38,
+    "minZ": 112,
+    "maxZ": 220
+  },
+  "paidGeneration": false
+}

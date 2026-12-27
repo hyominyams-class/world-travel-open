@@ -1,0 +1,1691 @@
+{
+  "version": 1,
+  "encoder": "Basis Universal LDR/HDR GPU Texture Supercompression System v2.50.0",
+  "settings": [
+    "-ktx2",
+    "-uastc",
+    "-uastc_level",
+    "3",
+    "-mipmap",
+    "-mip_filter",
+    "box",
+    "-mip_clamp",
+    "-max_threads",
+    "2"
+  ],
+  "applied": true,
+  "textures": [
+    {
+      "key": "87a4d2411d24da2f1fd1b2f97a1b688ff058b8026987d8399e65f50e23d59463",
+      "name": "914da61ae24f9be17b4b643c70c44edb6bda599ba5d17b52d14b2c60a687f611.ktx2",
+      "url": "/assets/map-render-v1/914da61ae24f9be17b4b643c70c44edb6bda599ba5d17b52d14b2c60a687f611.ktx2",
+      "sha256": "914da61ae24f9be17b4b643c70c44edb6bda599ba5d17b52d14b2c60a687f611",
+      "sourceSha256": "371794fe78ed17da8a9501e0d7f6780194847f89f705c89964e6796bd08cb9ff",
+      "width": 1024,
+      "height": 1024,
+      "mipLevels": 11,
+      "space": "linear",
+      "normal": true,
+      "bytes": 1110874,
+      "sourceBytes": 65710,
+      "command": [
+        "-ktx2",
+        "-uastc",
+        "-uastc_level",
+        "3",
+        "-mipmap",
+        "-mip_filter",
+        "box",
+        "-mip_clamp",
+        "-max_threads",
+        "2",
+        "-linear",
+        "-normal_map"
+      ]
+    },
+    {
+      "key": "9d28cc5ffcfbbb0ec5dcfab1cb1de4900e0314a3f4ea90cbac2128039d6a0f52",
+      "name": "4024e4b16ead9348437222fea6f2ced693e05103def0323604e4153bcd1bdfbc.ktx2",
+      "url": "/assets/map-render-v1/4024e4b16ead9348437222fea6f2ced693e05103def0323604e4153bcd1bdfbc.ktx2",
+      "sha256": "4024e4b16ead9348437222fea6f2ced693e05103def0323604e4153bcd1bdfbc",
+      "sourceSha256": "200b3236c38f6c45e77159faca3759259dff2d7ea21995f7522b49b607436c30",
+      "width": 1024,
+      "height": 1024,
+      "mipLevels": 11,
+      "space": "linear",
+      "normal": false,
+      "bytes": 1046981,
+      "sourceBytes": 116640,
+      "command": [
+        "-ktx2",
+        "-uastc",
+        "-uastc_level",
+        "3",
+        "-mipmap",
+        "-mip_filter",
+        "box",
+        "-mip_clamp",
+        "-max_threads",
+        "2",
+        "-linear"
+      ]
+    },
+    {
+      "key": "789c469beaedf9309de922c8ca7a49c22cd879e885ed3a464da6462fa7855c0d",
+      "name": "2a836af6c8af5ff91a651d1b9dcbc981d864f2bcd38a1d2dccb0f1d91146c79b.ktx2",
+      "url": "/assets/map-render-v1/2a836af6c8af5ff91a651d1b9dcbc981d864f2bcd38a1d2dccb0f1d91146c79b.ktx2",
+      "sha256": "2a836af6c8af5ff91a651d1b9dcbc981d864f2bcd38a1d2dccb0f1d91146c79b",
+      "sourceSha256": "1e5f9fec96ae5bc5c6492f5201e7ad9335a4991feed51261418bb7aa9144b60c",
+      "width": 1024,
+      "height": 1024,
+      "mipLevels": 11,
+      "space": "srgb",
+      "normal": false,
+      "bytes": 706595,
+      "sourceBytes": 23132,
+      "command": [
+        "-ktx2",
+        "-uastc",
+        "-uastc_level",
+        "3",
+        "-mipmap",
+        "-mip_filter",
+        "box",
+        "-mip_clamp",
+        "-max_threads",
+        "2",
+        "-srgb"
+      ]
+    },
+    {
+      "key": "4728ed88de95d6dcfdea399cd7a897cf818ca412bdbd7455f92dc468706ce144",
+      "name": "b8275878a020043503150476e673a44baed403aeb3b49fe9597974c544090186.ktx2",
+      "url": "/assets/map-render-v1/b8275878a020043503150476e673a44baed403aeb3b49fe9597974c544090186.ktx2",
+      "sha256": "b8275878a020043503150476e673a44baed403aeb3b49fe9597974c544090186",
+      "sourceSha256": "8926a6675eb33994a59848461ad08e5f2c6e4df4a7c16650a32c4025339d6e82",
+      "width": 1024,
+      "height": 1024,
+      "mipLevels": 11,
+      "space": "linear",
+      "normal": true,
+      "bytes": 72626,
+      "sourceBytes": 4586,
+      "command": [
+        "-ktx2",
+        "-uastc",
+        "-uastc_level",
+        "3",
+        "-mipmap",
+        "-mip_filter",
+        "box",
+        "-mip_clamp",
+        "-max_threads",
+        "2",
+        "-linear",
+        "-normal_map"
+      ]
+    },
+    {
+      "key": "49b2eff1c86283204e94b33323f2565a6f3d5424a0350bbe975ad4e308546466",
+      "name": "af06ac80db69b016914ef4584cd39c1ef1721a4ad52d53bfb3273b95197f03aa.ktx2",
+      "url": "/assets/map-render-v1/af06ac80db69b016914ef4584cd39c1ef1721a4ad52d53bfb3273b95197f03aa.ktx2",
+      "sha256": "af06ac80db69b016914ef4584cd39c1ef1721a4ad52d53bfb3273b95197f03aa",
+      "sourceSha256": "32ffb1a11e9d9e965350594615f45586e7df424fe0f2439db4b4636646c38047",
+      "width": 1024,
+      "height": 1024,
+      "mipLevels": 11,
+      "space": "linear",
+      "normal": false,
+      "bytes": 1078133,
+      "sourceBytes": 134908,
+      "command": [
+        "-ktx2",
+        "-uastc",
+        "-uastc_level",
+        "3",
+        "-mipmap",
+        "-mip_filter",
+        "box",
+        "-mip_clamp",
+        "-max_threads",
+        "2",
+        "-linear"
+      ]
+    },
+    {
+      "key": "98bfc4af5670c0a324aa9b12153dd9210873e80e8d0a8a193c53f9e3a75cfbec",
+      "name": "8dffa53bb3966711b03c37c1a0c24a87a7acef5e5ab6b5a08121f65da834aeda.ktx2",
+      "url": "/assets/map-render-v1/8dffa53bb3966711b03c37c1a0c24a87a7acef5e5ab6b5a08121f65da834aeda.ktx2",
+      "sha256": "8dffa53bb3966711b03c37c1a0c24a87a7acef5e5ab6b5a08121f65da834aeda",
+      "sourceSha256": "e306610b7d06261fc1c20fcd56796d758bcbdb029be1bb1ec14fc62bb93baf03",
+      "width": 1024,
+      "height": 1024,
+      "mipLevels": 11,
+      "space": "linear",
+      "normal": true,
+      "bytes": 1363529,
+      "sourceBytes": 338122,
+      "command": [
+        "-ktx2",
+        "-uastc",
+        "-uastc_level",
+        "3",
+        "-mipmap",
+        "-mip_filter",
+        "box",
+        "-mip_clamp",
+        "-max_threads",
+        "2",
+        "-linear",
+        "-normal_map"
+      ]
+    },
+    {
+      "key": "47aebd6e3e5b904c8e7fd9ba37fe9e8263ac0c6fc460c6d8ae09bb16fc68f2ca",
+      "name": "220e44bc494ced5a4e1f26a1606169e33b3c6d9b9b4d8e5be995e7f109377de5.ktx2",
+      "url": "/assets/map-render-v1/220e44bc494ced5a4e1f26a1606169e33b3c6d9b9b4d8e5be995e7f109377de5.ktx2",
+      "sha256": "220e44bc494ced5a4e1f26a1606169e33b3c6d9b9b4d8e5be995e7f109377de5",
+      "sourceSha256": "23bc73ae0b4b7af1b68db8bcee305bd3dfef2bf72e80d9c067ab50983f5898fe",
+      "width": 1024,
+      "height": 1024,
+      "mipLevels": 11,
+      "space": "linear",
+      "normal": false,
+      "bytes": 1072892,
+      "sourceBytes": 67614,
+      "command": [
+        "-ktx2",
+        "-uastc",
+        "-uastc_level",
+        "3",
+        "-mipmap",
+        "-mip_filter",
+        "box",
+        "-mip_clamp",
+        "-max_threads",
+        "2",
+        "-linear"
+      ]
+    },
+    {
+      "key": "58ccc1725ee049f0559ed2876181112397b2ff23389a40a064644b5abfdb3337",
+      "name": "7d91ebbdd0c8da718c18681b7a571547e60ea69245ab4c2bc3004d75d988e1fc.ktx2",
+      "url": "/assets/map-render-v1/7d91ebbdd0c8da718c18681b7a571547e60ea69245ab4c2bc3004d75d988e1fc.ktx2",
+      "sha256": "7d91ebbdd0c8da718c18681b7a571547e60ea69245ab4c2bc3004d75d988e1fc",
+      "sourceSha256": "2f72c9fda9d7ef6807de3cfc1a63d505cd80b3dce116ae480cbdd6bb839b597f",
+      "width": 1024,
+      "height": 1024,
+      "mipLevels": 11,
+      "space": "linear",
+      "normal": true,
+      "bytes": 1236570,
+      "sourceBytes": 1436592,
+      "command": [
+        "-ktx2",
+        "-uastc",
+        "-uastc_level",
+        "3",
+        "-mipmap",
+        "-mip_filter",
+        "box",
+        "-mip_clamp",
+        "-max_threads",
+        "2",
+        "-linear",
+        "-normal_map"
+      ]
+    },
+    {
+      "key": "8af6ccdea19723e24a7ef6e9a67a507eb83d5f57027674b90d1ad4fe0503e46c",
+      "name": "0d1c89293134eff89cf1983290c8c245dc04de82bba8b6f03551104f4a275a15.ktx2",
+      "url": "/assets/map-render-v1/0d1c89293134eff89cf1983290c8c245dc04de82bba8b6f03551104f4a275a15.ktx2",
+      "sha256": "0d1c89293134eff89cf1983290c8c245dc04de82bba8b6f03551104f4a275a15",
+      "sourceSha256": "34183705a6a683d9dbca66ff408bfa2b3a2b679b627458fb9f84f7b57f2a7021",
+      "width": 1024,
+      "height": 1024,
+      "mipLevels": 11,
+      "space": "srgb",
+      "normal": false,
+      "bytes": 1124488,
+      "sourceBytes": 136892,
+      "command": [
+        "-ktx2",
+        "-uastc",
+        "-uastc_level",
+        "3",
+        "-mipmap",
+        "-mip_filter",
+        "box",
+        "-mip_clamp",
+        "-max_threads",
+        "2",
+        "-srgb"
+      ]
+    },
+    {
+      "key": "663949325661f4df941c5b1acc8263c2558647f1a62c0e97b40ab0308c87545b",
+      "name": "5e94bf83454e80c24e5a42d550377c15391deec684ac814a3dc826eabe0bfaaf.ktx2",
+      "url": "/assets/map-render-v1/5e94bf83454e80c24e5a42d550377c15391deec684ac814a3dc826eabe0bfaaf.ktx2",
+      "sha256": "5e94bf83454e80c24e5a42d550377c15391deec684ac814a3dc826eabe0bfaaf",
+      "sourceSha256": "fac32e4b3e95b23139c5e5d61c1373131732a8bea3027df214babcab744b0597",
+      "width": 1024,
+      "height": 1024,
+      "mipLevels": 11,
+      "space": "linear",
+      "normal": false,
+      "bytes": 1101979,
+      "sourceBytes": 268926,
+      "command": [
+        "-ktx2",
+        "-uastc",
+        "-uastc_level",
+        "3",
+        "-mipmap",
+        "-mip_filter",
+        "box",
+        "-mip_clamp",
+        "-max_threads",
+        "2",
+        "-linear"
+      ]
+    },
+    {
+      "key": "06795021da61d219def195b827544af156339007c57e33590bd25d556a94fa57",
+      "name": "4ea35e5fce7aecff43f60177095386aaa7f724a57a696bd2d1c75887510315ae.ktx2",
+      "url": "/assets/map-render-v1/4ea35e5fce7aecff43f60177095386aaa7f724a57a696bd2d1c75887510315ae.ktx2",
+      "sha256": "4ea35e5fce7aecff43f60177095386aaa7f724a57a696bd2d1c75887510315ae",
+      "sourceSha256": "5aadb32251d5eb36b28ee95fd7376057a8f74a43316a35af2c8e5a4d99fbfb8f",
+      "width": 1024,
+      "height": 1024,
+      "mipLevels": 11,
+      "space": "linear",
+      "normal": true,
+      "bytes": 1370584,
+      "sourceBytes": 2677936,
+      "command": [
+        "-ktx2",
+        "-uastc",
+        "-uastc_level",
+        "3",
+        "-mipmap",
+        "-mip_filter",
+        "box",
+        "-mip_clamp",
+        "-max_threads",
+        "2",
+        "-linear",
+        "-normal_map"
+      ]
+    },
+    {
+      "key": "4311a5bc1e5701e31191e164467c904396e5f4c849ab1fdc49ff5066ca2ebf0f",
+      "name": "5bbcdedee06388b1a207ea27c1f59c13ca75e4b42274b140078ed5535c703546.ktx2",
+      "url": "/assets/map-render-v1/5bbcdedee06388b1a207ea27c1f59c13ca75e4b42274b140078ed5535c703546.ktx2",
+      "sha256": "5bbcdedee06388b1a207ea27c1f59c13ca75e4b42274b140078ed5535c703546",
+      "sourceSha256": "f8ef7497e6a42b2d7787c77568665435e5913c747a34919d4a22b02f750c73f3",
+      "width": 1024,
+      "height": 1024,
+      "mipLevels": 11,
+      "space": "srgb",
+      "normal": false,
+      "bytes": 1396822,
+      "sourceBytes": 496502,
+      "command": [
+        "-ktx2",
+        "-uastc",
+        "-uastc_level",
+        "3",
+        "-mipmap",
+        "-mip_filter",
+        "box",
+        "-mip_clamp",
+        "-max_threads",
+        "2",
+        "-srgb"
+      ]
+    },
+    {
+      "key": "ad64c311426d00d00d9ebb2529dcba9f38c2fc48b6b27db997b3dd4363a37a82",
+      "name": "97a309e161b5ab3f1ee395a5cb7d0a1aa5e4a9c6a54972f594f9fab346053e19.ktx2",
+      "url": "/assets/map-render-v1/97a309e161b5ab3f1ee395a5cb7d0a1aa5e4a9c6a54972f594f9fab346053e19.ktx2",
+      "sha256": "97a309e161b5ab3f1ee395a5cb7d0a1aa5e4a9c6a54972f594f9fab346053e19",
+      "sourceSha256": "c81ee9222b8812ad043bbb42097e18db1660ca185746f01aead0884bcb4b475f",
+      "width": 1024,
+      "height": 1024,
+      "mipLevels": 11,
+      "space": "linear",
+      "normal": false,
+      "bytes": 1213168,
+      "sourceBytes": 303268,
+      "command": [
+        "-ktx2",
+        "-uastc",
+        "-uastc_level",
+        "3",
+        "-mipmap",
+        "-mip_filter",
+        "box",
+        "-mip_clamp",
+        "-max_threads",
+        "2",
+        "-linear"
+      ]
+    },
+    {
+      "key": "830d4ccbe979a288fcbb53c71661550e0716653d338928c84832144b6a240d79",
+      "name": "526124a6f6cb907192d81058b414f3423121510133d6b8c2b3d467bf781525cf.ktx2",
+      "url": "/assets/map-render-v1/526124a6f6cb907192d81058b414f3423121510133d6b8c2b3d467bf781525cf.ktx2",
+      "sha256": "526124a6f6cb907192d81058b414f3423121510133d6b8c2b3d467bf781525cf",
+      "sourceSha256": "852122c2bea462bc22842e0129bf29b129626a1c9008ea2f580220e994f2e7b9",
+      "width": 1024,
+      "height": 1024,
+      "mipLevels": 11,
+      "space": "linear",
+      "normal": true,
+      "bytes": 994164,
+      "sourceBytes": 707360,
+      "command": [
+        "-ktx2",
+        "-uastc",
+        "-uastc_level",
+        "3",
+        "-mipmap",
+        "-mip_filter",
+        "box",
+        "-mip_clamp",
+        "-max_threads",
+        "2",
+        "-linear",
+        "-normal_map"
+      ]
+    },
+    {
+      "key": "085f5f5db4f0e1a59e65ecf2a8f1f11bef28a0260674a237fc5e55657f6dc84a",
+      "name": "e796d41673ec6abb529f7455615b7811ce5ae0780b7c54a9eb28997eb3cd0dd0.ktx2",
+      "url": "/assets/map-render-v1/e796d41673ec6abb529f7455615b7811ce5ae0780b7c54a9eb28997eb3cd0dd0.ktx2",
+      "sha256": "e796d41673ec6abb529f7455615b7811ce5ae0780b7c54a9eb28997eb3cd0dd0",
+      "sourceSha256": "135279937f11a928a4e018885925c5923a464b48041e9edbf492f284d1d4142e",
+      "width": 1024,
+      "height": 1024,
+      "mipLevels": 11,
+      "space": "srgb",
+      "normal": false,
+      "bytes": 565839,
+      "sourceBytes": 67022,
+      "command": [
+        "-ktx2",
+        "-uastc",
+        "-uastc_level",
+        "3",
+        "-mipmap",
+        "-mip_filter",
+        "box",
+        "-mip_clamp",
+        "-max_threads",
+        "2",
+        "-srgb"
+      ]
+    },
+    {
+      "key": "31aaaf304d242fafd1f4b78ed4f603bf5f0f8cf8e06eee56165095444229daf4",
+      "name": "99e8f00aec522c885035e683705a641a1e1fd99e19add5b915981d8a7f987631.ktx2",
+      "url": "/assets/map-render-v1/99e8f00aec522c885035e683705a641a1e1fd99e19add5b915981d8a7f987631.ktx2",
+      "sha256": "99e8f00aec522c885035e683705a641a1e1fd99e19add5b915981d8a7f987631",
+      "sourceSha256": "8399302f3f8e0c3f02480e8901de5c7abbae9b548a152fc0ea7afbb25faa481b",
+      "width": 1024,
+      "height": 1024,
+      "mipLevels": 11,
+      "space": "linear",
+      "normal": true,
+      "bytes": 886372,
+      "sourceBytes": 415858,
+      "command": [
+        "-ktx2",
+        "-uastc",
+        "-uastc_level",
+        "3",
+        "-mipmap",
+        "-mip_filter",
+        "box",
+        "-mip_clamp",
+        "-max_threads",
+        "2",
+        "-linear",
+        "-normal_map"
+      ]
+    },
+    {
+      "key": "1bd64a048f2f50e6ae2641a3b860f16d0a90293bb649872677f0e323dbd6fb38",
+      "name": "00eadf45a1dc9b10501a8c24565d3508b62f71983dc06202ffa34a9a106c755e.ktx2",
+      "url": "/assets/map-render-v1/00eadf45a1dc9b10501a8c24565d3508b62f71983dc06202ffa34a9a106c755e.ktx2",
+      "sha256": "00eadf45a1dc9b10501a8c24565d3508b62f71983dc06202ffa34a9a106c755e",
+      "sourceSha256": "b0c2cbcb0ae1f4e7b269e184add47bb9ff53e6c414a0ee37ed7316088aeb24e8",
+      "width": 1024,
+      "height": 1024,
+      "mipLevels": 11,
+      "space": "srgb",
+      "normal": false,
+      "bytes": 560640,
+      "sourceBytes": 29340,
+      "command": [
+        "-ktx2",
+        "-uastc",
+        "-uastc_level",
+        "3",
+        "-mipmap",
+        "-mip_filter",
+        "box",
+        "-mip_clamp",
+        "-max_threads",
+        "2",
+        "-srgb"
+      ]
+    },
+    {
+      "key": "478e16eb826667fc248775d311c7ec611a1f0b44818656b48e7f49a54aa48ea2",
+      "name": "d14fe8eaff65324719a22f77ef6dcf0e877069cf0880e2cb178ae4c1fcbf96d8.ktx2",
+      "url": "/assets/map-render-v1/d14fe8eaff65324719a22f77ef6dcf0e877069cf0880e2cb178ae4c1fcbf96d8.ktx2",
+      "sha256": "d14fe8eaff65324719a22f77ef6dcf0e877069cf0880e2cb178ae4c1fcbf96d8",
+      "sourceSha256": "c3d792d3d07b9256fad5e68666490f3aced3faccc91b7aa576d08b2cb5a84123",
+      "width": 1024,
+      "height": 1024,
+      "mipLevels": 11,
+      "space": "linear",
+      "normal": true,
+      "bytes": 827,
+      "sourceBytes": 342,
+      "command": [
+        "-ktx2",
+        "-uastc",
+        "-uastc_level",
+        "3",
+        "-mipmap",
+        "-mip_filter",
+        "box",
+        "-mip_clamp",
+        "-max_threads",
+        "2",
+        "-linear",
+        "-normal_map"
+      ]
+    },
+    {
+      "key": "2183fe291311a3f6b65e3e478fe39a44b90537e3c1bfabb6bb31e587610f59e4",
+      "name": "5f29ead6fa080a18b8bfba633d72f0c8ebdbc8c9978244776c1654818a2685c7.ktx2",
+      "url": "/assets/map-render-v1/5f29ead6fa080a18b8bfba633d72f0c8ebdbc8c9978244776c1654818a2685c7.ktx2",
+      "sha256": "5f29ead6fa080a18b8bfba633d72f0c8ebdbc8c9978244776c1654818a2685c7",
+      "sourceSha256": "9a194b4804aacefb0d8cb9e340406bed0b44caa8413ad19aa199600b46116c4a",
+      "width": 1024,
+      "height": 1024,
+      "mipLevels": 11,
+      "space": "srgb",
+      "normal": false,
+      "bytes": 452611,
+      "sourceBytes": 32206,
+      "command": [
+        "-ktx2",
+        "-uastc",
+        "-uastc_level",
+        "3",
+        "-mipmap",
+        "-mip_filter",
+        "box",
+        "-mip_clamp",
+        "-max_threads",
+        "2",
+        "-srgb"
+      ]
+    },
+    {
+      "key": "e58d2fd51c71aab81eb7eca82ce98c7ef06c481af01779b188faec5c24ad0c2d",
+      "name": "eaf42c782c1a48228e22ae927fa57de02f2c492dfd2ada6f261f13cd699cb5cd.ktx2",
+      "url": "/assets/map-render-v1/eaf42c782c1a48228e22ae927fa57de02f2c492dfd2ada6f261f13cd699cb5cd.ktx2",
+      "sha256": "eaf42c782c1a48228e22ae927fa57de02f2c492dfd2ada6f261f13cd699cb5cd",
+      "sourceSha256": "c306c3ec0351f8ccf42b313af2e42706ae370ce7b5f3920efda00664dc9aaebf",
+      "width": 1024,
+      "height": 1024,
+      "mipLevels": 11,
+      "space": "linear",
+      "normal": true,
+      "bytes": 1085777,
+      "sourceBytes": 1054814,
+      "command": [
+        "-ktx2",
+        "-uastc",
+        "-uastc_level",
+        "3",
+        "-mipmap",
+        "-mip_filter",
+        "box",
+        "-mip_clamp",
+        "-max_threads",
+        "2",
+        "-linear",
+        "-normal_map"
+      ]
+    },
+    {
+      "key": "3d8992bd74741a7028a4414b0061641d8f4ed95217a32c6198923630ee7a81f5",
+      "name": "cdd14a470c8aa7afcdfb23b648205b2c2adccec830e3036318425db5e166279a.ktx2",
+      "url": "/assets/map-render-v1/cdd14a470c8aa7afcdfb23b648205b2c2adccec830e3036318425db5e166279a.ktx2",
+      "sha256": "cdd14a470c8aa7afcdfb23b648205b2c2adccec830e3036318425db5e166279a",
+      "sourceSha256": "b540245f114063f6e5eafa13e12d8a11fc72e825c3eda707f239c483e293921b",
+      "width": 1024,
+      "height": 1024,
+      "mipLevels": 11,
+      "space": "srgb",
+      "normal": false,
+      "bytes": 681643,
+      "sourceBytes": 82616,
+      "command": [
+        "-ktx2",
+        "-uastc",
+        "-uastc_level",
+        "3",
+        "-mipmap",
+        "-mip_filter",
+        "box",
+        "-mip_clamp",
+        "-max_threads",
+        "2",
+        "-srgb"
+      ]
+    },
+    {
+      "key": "8433019e39b12ad7a2f0488f0a83f873defc75ff5beb68a19c574514e01a4623",
+      "name": "390add327496b482dafaf7ea74ddf787090ef1d25e07aae9b77a6beded555458.ktx2",
+      "url": "/assets/map-render-v1/390add327496b482dafaf7ea74ddf787090ef1d25e07aae9b77a6beded555458.ktx2",
+      "sha256": "390add327496b482dafaf7ea74ddf787090ef1d25e07aae9b77a6beded555458",
+      "sourceSha256": "b6d91453346e19899dba965ac6f4c58a4c21848a82ef6d810c0060dd0e5baccd",
+      "width": 1024,
+      "height": 1024,
+      "mipLevels": 11,
+      "space": "linear",
+      "normal": true,
+      "bytes": 1009902,
+      "sourceBytes": 754796,
+      "command": [
+        "-ktx2",
+        "-uastc",
+        "-uastc_level",
+        "3",
+        "-mipmap",
+        "-mip_filter",
+        "box",
+        "-mip_clamp",
+        "-max_threads",
+        "2",
+        "-linear",
+        "-normal_map"
+      ]
+    },
+    {
+      "key": "a5da128e40562c4fecd805aff6d2a35f774f3188227dc3f589338b6a18390717",
+      "name": "3f3c14523ad855a749a51aaa49010a1fc676470b4cdca2b11391bb91b02f385c.ktx2",
+      "url": "/assets/map-render-v1/3f3c14523ad855a749a51aaa49010a1fc676470b4cdca2b11391bb91b02f385c.ktx2",
+      "sha256": "3f3c14523ad855a749a51aaa49010a1fc676470b4cdca2b11391bb91b02f385c",
+      "sourceSha256": "46cb3103952b9e401337d048ed96c5e7495c05fdbadfc86bb25a2380d1ffaa5e",
+      "width": 1024,
+      "height": 1024,
+      "mipLevels": 11,
+      "space": "srgb",
+      "normal": false,
+      "bytes": 311661,
+      "sourceBytes": 21642,
+      "command": [
+        "-ktx2",
+        "-uastc",
+        "-uastc_level",
+        "3",
+        "-mipmap",
+        "-mip_filter",
+        "box",
+        "-mip_clamp",
+        "-max_threads",
+        "2",
+        "-srgb"
+      ]
+    },
+    {
+      "key": "7282963489f5ade23fc648ccf264128bd4528bedef69ebc2d8128e1faa6a2e3b",
+      "name": "028b342198c735b46283decea8ac7eb1a9dff0b242ce11633d82b0a0ce19cb9b.ktx2",
+      "url": "/assets/map-render-v1/028b342198c735b46283decea8ac7eb1a9dff0b242ce11633d82b0a0ce19cb9b.ktx2",
+      "sha256": "028b342198c735b46283decea8ac7eb1a9dff0b242ce11633d82b0a0ce19cb9b",
+      "sourceSha256": "8fe83f26cad6212c883dabb20f90e0c054931cda69a9c6419fdb538a2b842351",
+      "width": 1024,
+      "height": 1024,
+      "mipLevels": 11,
+      "space": "linear",
+      "normal": true,
+      "bytes": 455361,
+      "sourceBytes": 211468,
+      "command": [
+        "-ktx2",
+        "-uastc",
+        "-uastc_level",
+        "3",
+        "-mipmap",
+        "-mip_filter",
+        "box",
+        "-mip_clamp",
+        "-max_threads",
+        "2",
+        "-linear",
+        "-normal_map"
+      ]
+    },
+    {
+      "key": "6b6742a48ccfb0a5d72a11e922388c2826886023c59cd3535f39e9a30c01f028",
+      "name": "6d47a03a3a59eceefc835943b69bbdf3622f0be7a77fdee65e5e54a2e501152a.ktx2",
+      "url": "/assets/map-render-v1/6d47a03a3a59eceefc835943b69bbdf3622f0be7a77fdee65e5e54a2e501152a.ktx2",
+      "sha256": "6d47a03a3a59eceefc835943b69bbdf3622f0be7a77fdee65e5e54a2e501152a",
+      "sourceSha256": "871dac509a0f5767febb8704989aa8c37566c8ad709eb1b58667c6c7939c7267",
+      "width": 1024,
+      "height": 1024,
+      "mipLevels": 11,
+      "space": "srgb",
+      "normal": false,
+      "bytes": 876784,
+      "sourceBytes": 73488,
+      "command": [
+        "-ktx2",
+        "-uastc",
+        "-uastc_level",
+        "3",
+        "-mipmap",
+        "-mip_filter",
+        "box",
+        "-mip_clamp",
+        "-max_threads",
+        "2",
+        "-srgb"
+      ]
+    },
+    {
+      "key": "98f8759b1b33064f3ffe17da49f7fc56bbd5702d68ddea1359e6aacec85890e1",
+      "name": "51d36a7b0c4a8e4e2e1c6b047136f46799cfc883e1d5230cbb7ba77c1410416a.ktx2",
+      "url": "/assets/map-render-v1/51d36a7b0c4a8e4e2e1c6b047136f46799cfc883e1d5230cbb7ba77c1410416a.ktx2",
+      "sha256": "51d36a7b0c4a8e4e2e1c6b047136f46799cfc883e1d5230cbb7ba77c1410416a",
+      "sourceSha256": "5c6cfc4c3238ddd9da7db87bc9729e7eb74fdccccf5dfd73f9b03eb29ad7c45f",
+      "width": 2048,
+      "height": 2048,
+      "mipLevels": 12,
+      "space": "linear",
+      "normal": true,
+      "bytes": 5300119,
+      "sourceBytes": 6483318,
+      "command": [
+        "-ktx2",
+        "-uastc",
+        "-uastc_level",
+        "3",
+        "-mipmap",
+        "-mip_filter",
+        "box",
+        "-mip_clamp",
+        "-max_threads",
+        "2",
+        "-linear",
+        "-normal_map"
+      ]
+    },
+    {
+      "key": "6459bca0af26a04abe5d163a3a13c5746c5f64ed63276768a6a54ba1503ab654",
+      "name": "5653bbab34ef2a20c13d086c0b7535a0bd0151b6fb3a4623976f11ad8421f74a.ktx2",
+      "url": "/assets/map-render-v1/5653bbab34ef2a20c13d086c0b7535a0bd0151b6fb3a4623976f11ad8421f74a.ktx2",
+      "sha256": "5653bbab34ef2a20c13d086c0b7535a0bd0151b6fb3a4623976f11ad8421f74a",
+      "sourceSha256": "1308a85e1eff4e5b80fff33ff50ff7dc121fcc2f0f5096599d11643cf2085d76",
+      "width": 4096,
+      "height": 4096,
+      "mipLevels": 13,
+      "space": "srgb",
+      "normal": false,
+      "bytes": 18900517,
+      "sourceBytes": 5677102,
+      "command": [
+        "-ktx2",
+        "-uastc",
+        "-uastc_level",
+        "3",
+        "-mipmap",
+        "-mip_filter",
+        "box",
+        "-mip_clamp",
+        "-max_threads",
+        "2",
+        "-srgb"
+      ]
+    },
+    {
+      "key": "6001965bc9f913e05edd2aa7b2f2c70cdb9f81f198698c5f2493b6a789468487",
+      "name": "9138baaf930f7ccabf574f027ee9a588b089cc0e7cf48cf14b638fbbe9b7e759.ktx2",
+      "url": "/assets/map-render-v1/9138baaf930f7ccabf574f027ee9a588b089cc0e7cf48cf14b638fbbe9b7e759.ktx2",
+      "sha256": "9138baaf930f7ccabf574f027ee9a588b089cc0e7cf48cf14b638fbbe9b7e759",
+      "sourceSha256": "58388fc633ad6ca655ede9aeb71de64ad205933b9491e44d9f6fb72251dcacba",
+      "width": 1024,
+      "height": 1024,
+      "mipLevels": 11,
+      "space": "linear",
+      "normal": false,
+      "bytes": 893555,
+      "sourceBytes": 349292,
+      "command": [
+        "-ktx2",
+        "-uastc",
+        "-uastc_level",
+        "3",
+        "-mipmap",
+        "-mip_filter",
+        "box",
+        "-mip_clamp",
+        "-max_threads",
+        "2",
+        "-linear"
+      ]
+    },
+    {
+      "key": "92e4c0a3761fce4eeecc3dc2d771d9bda72375b9fe147521a4f18691ff74b829",
+      "name": "519345cdb1ed92f4b22f8d748c17c011ff146fb30f825bf8df1c794f2541254d.ktx2",
+      "url": "/assets/map-render-v1/519345cdb1ed92f4b22f8d748c17c011ff146fb30f825bf8df1c794f2541254d.ktx2",
+      "sha256": "519345cdb1ed92f4b22f8d748c17c011ff146fb30f825bf8df1c794f2541254d",
+      "sourceSha256": "12a33491fd09f6718229c9f8b5b42efd728f23aa49ef54420c74cfd20931a9de",
+      "width": 1024,
+      "height": 1024,
+      "mipLevels": 11,
+      "space": "linear",
+      "normal": true,
+      "bytes": 204755,
+      "sourceBytes": 63722,
+      "command": [
+        "-ktx2",
+        "-uastc",
+        "-uastc_level",
+        "3",
+        "-mipmap",
+        "-mip_filter",
+        "box",
+        "-mip_clamp",
+        "-max_threads",
+        "2",
+        "-linear",
+        "-normal_map"
+      ]
+    },
+    {
+      "key": "7a10f8f151719dab7afcababb7157abc8201ebc61e3ca30a71596f56106be531",
+      "name": "b4afd359896d89abc0dccb7d76ebdd282bf8caf87ce52a7ebfd5b34b7b0e17f0.ktx2",
+      "url": "/assets/map-render-v1/b4afd359896d89abc0dccb7d76ebdd282bf8caf87ce52a7ebfd5b34b7b0e17f0.ktx2",
+      "sha256": "b4afd359896d89abc0dccb7d76ebdd282bf8caf87ce52a7ebfd5b34b7b0e17f0",
+      "sourceSha256": "7a2b598e9edc83dfbffe554828533e47fc0fa5bf95b8b681f5aa61bcaa495feb",
+      "width": 1024,
+      "height": 1024,
+      "mipLevels": 11,
+      "space": "srgb",
+      "normal": false,
+      "bytes": 733402,
+      "sourceBytes": 43098,
+      "command": [
+        "-ktx2",
+        "-uastc",
+        "-uastc_level",
+        "3",
+        "-mipmap",
+        "-mip_filter",
+        "box",
+        "-mip_clamp",
+        "-max_threads",
+        "2",
+        "-srgb"
+      ]
+    },
+    {
+      "key": "73551e76a98022357b3eff8b0052fd455e00117ae5ad2791951c5c1ace43d3ff",
+      "name": "006a56f3003821e5ad9d400fe3bb81eb2159852435b23332f1b85817bd1b7889.ktx2",
+      "url": "/assets/map-render-v1/006a56f3003821e5ad9d400fe3bb81eb2159852435b23332f1b85817bd1b7889.ktx2",
+      "sha256": "006a56f3003821e5ad9d400fe3bb81eb2159852435b23332f1b85817bd1b7889",
+      "sourceSha256": "1f07d4dc1933ccdf80eb1dfa248f70d2b44173d26a2254b9a2985ce30842c254",
+      "width": 1024,
+      "height": 1024,
+      "mipLevels": 11,
+      "space": "linear",
+      "normal": true,
+      "bytes": 66934,
+      "sourceBytes": 12816,
+      "command": [
+        "-ktx2",
+        "-uastc",
+        "-uastc_level",
+        "3",
+        "-mipmap",
+        "-mip_filter",
+        "box",
+        "-mip_clamp",
+        "-max_threads",
+        "2",
+        "-linear",
+        "-normal_map"
+      ]
+    },
+    {
+      "key": "8c1fbddca647c7525734c31fff056c858116c0406cb9bf8dc03e449bd458c00b",
+      "name": "a4f869eb92123f89178fe1b590b85c9cdfe80368f15d88f2919eb21ebace99a2.ktx2",
+      "url": "/assets/map-render-v1/a4f869eb92123f89178fe1b590b85c9cdfe80368f15d88f2919eb21ebace99a2.ktx2",
+      "sha256": "a4f869eb92123f89178fe1b590b85c9cdfe80368f15d88f2919eb21ebace99a2",
+      "sourceSha256": "e02f4f248f313f690182b6cd13dbc55d15dbc9f41d5df11d027f8991d6666432",
+      "width": 1024,
+      "height": 1024,
+      "mipLevels": 11,
+      "space": "srgb",
+      "normal": false,
+      "bytes": 566118,
+      "sourceBytes": 29188,
+      "command": [
+        "-ktx2",
+        "-uastc",
+        "-uastc_level",
+        "3",
+        "-mipmap",
+        "-mip_filter",
+        "box",
+        "-mip_clamp",
+        "-max_threads",
+        "2",
+        "-srgb"
+      ]
+    },
+    {
+      "key": "2b7e44b4379260c98465e4b2d4d8c3a382b24eb85fe8b2f02865f16bc4d79f7d",
+      "name": "229509d45d95922be9b4e0c272464eab17034cac5147a3c6e544382422cb58c0.ktx2",
+      "url": "/assets/map-render-v1/229509d45d95922be9b4e0c272464eab17034cac5147a3c6e544382422cb58c0.ktx2",
+      "sha256": "229509d45d95922be9b4e0c272464eab17034cac5147a3c6e544382422cb58c0",
+      "sourceSha256": "b0c0f8ad343e46ca4b9f144f0668aa04d6cf93d2bee6bd56223ba9968ae3c238",
+      "width": 1024,
+      "height": 1024,
+      "mipLevels": 11,
+      "space": "linear",
+      "normal": true,
+      "bytes": 973343,
+      "sourceBytes": 457804,
+      "command": [
+        "-ktx2",
+        "-uastc",
+        "-uastc_level",
+        "3",
+        "-mipmap",
+        "-mip_filter",
+        "box",
+        "-mip_clamp",
+        "-max_threads",
+        "2",
+        "-linear",
+        "-normal_map"
+      ]
+    },
+    {
+      "key": "a2de7fda3c4e16cc8933368ef362edd82f6457e8058ec45318f3d0d49f947e5e",
+      "name": "ebd050a5884fa1d0c7ccab495aec7bda916ad6fc7501ec6de63c914a0f1444ea.ktx2",
+      "url": "/assets/map-render-v1/ebd050a5884fa1d0c7ccab495aec7bda916ad6fc7501ec6de63c914a0f1444ea.ktx2",
+      "sha256": "ebd050a5884fa1d0c7ccab495aec7bda916ad6fc7501ec6de63c914a0f1444ea",
+      "sourceSha256": "5ca7e6bc90cb4296a8dd0e20f29f29dc8aee8f9f44169af72563ea70f52ee31b",
+      "width": 1024,
+      "height": 1024,
+      "mipLevels": 11,
+      "space": "srgb",
+      "normal": false,
+      "bytes": 934960,
+      "sourceBytes": 107442,
+      "command": [
+        "-ktx2",
+        "-uastc",
+        "-uastc_level",
+        "3",
+        "-mipmap",
+        "-mip_filter",
+        "box",
+        "-mip_clamp",
+        "-max_threads",
+        "2",
+        "-srgb"
+      ]
+    }
+  ],
+  "models": [
+    {
+      "place": "myeongdong",
+      "source": "public/assets/life/myeongdong-street-v3/myeongdong.glb",
+      "sourceSha256": "e603c62d062bcb6b033dd6d8cfa21fa6eaa3bfe7d71155fa4256e918b3688882",
+      "url": "/assets/map-render-v1/life-myeongdong-ktx2-8d4aaa2dafb1.glb",
+      "sha256": "8d4aaa2dafb1b6d5a78bb62fb19ec168495da8da31e3203e6b774cadea8dab7b",
+      "sourceBytes": 28664564,
+      "geometryGlbBytes": 27914868,
+      "converted": [
+        {
+          "texture": 1,
+          "originalImage": 1,
+          "compressedImage": 8,
+          "url": "/assets/map-render-v1/914da61ae24f9be17b4b643c70c44edb6bda599ba5d17b52d14b2c60a687f611.ktx2",
+          "space": "linear"
+        },
+        {
+          "texture": 2,
+          "originalImage": 2,
+          "compressedImage": 9,
+          "url": "/assets/map-render-v1/4024e4b16ead9348437222fea6f2ced693e05103def0323604e4153bcd1bdfbc.ktx2",
+          "space": "linear"
+        },
+        {
+          "texture": 3,
+          "originalImage": 4,
+          "compressedImage": 10,
+          "url": "/assets/map-render-v1/2a836af6c8af5ff91a651d1b9dcbc981d864f2bcd38a1d2dccb0f1d91146c79b.ktx2",
+          "space": "srgb"
+        },
+        {
+          "texture": 4,
+          "originalImage": 3,
+          "compressedImage": 11,
+          "url": "/assets/map-render-v1/b8275878a020043503150476e673a44baed403aeb3b49fe9597974c544090186.ktx2",
+          "space": "linear"
+        },
+        {
+          "texture": 5,
+          "originalImage": 5,
+          "compressedImage": 12,
+          "url": "/assets/map-render-v1/af06ac80db69b016914ef4584cd39c1ef1721a4ad52d53bfb3273b95197f03aa.ktx2",
+          "space": "linear"
+        },
+        {
+          "texture": 6,
+          "originalImage": 6,
+          "compressedImage": 13,
+          "url": "/assets/map-render-v1/8dffa53bb3966711b03c37c1a0c24a87a7acef5e5ab6b5a08121f65da834aeda.ktx2",
+          "space": "linear"
+        },
+        {
+          "texture": 7,
+          "originalImage": 7,
+          "compressedImage": 14,
+          "url": "/assets/map-render-v1/220e44bc494ced5a4e1f26a1606169e33b3c6d9b9b4d8e5be995e7f109377de5.ktx2",
+          "space": "linear"
+        }
+      ],
+      "errors": 0,
+      "validatorWarnings": [
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png', 'image/webp').",
+          "severity": 1,
+          "pointer": "/images/8/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png', 'image/webp').",
+          "severity": 1,
+          "pointer": "/images/9/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png', 'image/webp').",
+          "severity": 1,
+          "pointer": "/images/10/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png', 'image/webp').",
+          "severity": 1,
+          "pointer": "/images/11/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png', 'image/webp').",
+          "severity": 1,
+          "pointer": "/images/12/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png', 'image/webp').",
+          "severity": 1,
+          "pointer": "/images/13/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png', 'image/webp').",
+          "severity": 1,
+          "pointer": "/images/14/mimeType"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/8"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/9"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/10"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/11"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/12"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/13"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/14"
+        }
+      ],
+      "ktxValidatedBy": "basisu 2.50.0 -validate, header/DFD/mipmap checks",
+      "accessorsExact": true,
+      "bindingsPreserved": true,
+      "visualCheck": "Fixed-camera pavement error 0.11–0.16/255; initial larger differences were idle camera motion. Full compression retained."
+    },
+    {
+      "place": "sg_rainforest",
+      "source": "public/assets/singapore/rainforest.glb",
+      "sourceSha256": "a13483d0503b8b30781d99c3900fa27dc63b85487e2345e75d2b4417a84da82d",
+      "url": "/assets/map-render-v1/singapore-rainforest-ktx2-ce6844b1f1b2.glb",
+      "sha256": "ce6844b1f1b265affc538a05bf8424a75f4e3a9dc8440fc18442c9971609bde4",
+      "sourceBytes": 10251976,
+      "geometryGlbBytes": 10253280,
+      "converted": [
+        {
+          "texture": 0,
+          "originalImage": 0,
+          "compressedImage": 7,
+          "url": "/assets/map-render-v1/7d91ebbdd0c8da718c18681b7a571547e60ea69245ab4c2bc3004d75d988e1fc.ktx2",
+          "space": "linear"
+        },
+        {
+          "texture": 1,
+          "originalImage": 1,
+          "compressedImage": 8,
+          "url": "/assets/map-render-v1/0d1c89293134eff89cf1983290c8c245dc04de82bba8b6f03551104f4a275a15.ktx2",
+          "space": "srgb"
+        },
+        {
+          "texture": 2,
+          "originalImage": 2,
+          "compressedImage": 9,
+          "url": "/assets/map-render-v1/5e94bf83454e80c24e5a42d550377c15391deec684ac814a3dc826eabe0bfaaf.ktx2",
+          "space": "linear"
+        },
+        {
+          "texture": 3,
+          "originalImage": 3,
+          "compressedImage": 10,
+          "url": "/assets/map-render-v1/4ea35e5fce7aecff43f60177095386aaa7f724a57a696bd2d1c75887510315ae.ktx2",
+          "space": "linear"
+        },
+        {
+          "texture": 4,
+          "originalImage": 4,
+          "compressedImage": 11,
+          "url": "/assets/map-render-v1/5bbcdedee06388b1a207ea27c1f59c13ca75e4b42274b140078ed5535c703546.ktx2",
+          "space": "srgb"
+        },
+        {
+          "texture": 5,
+          "originalImage": 5,
+          "compressedImage": 12,
+          "url": "/assets/map-render-v1/97a309e161b5ab3f1ee395a5cb7d0a1aa5e4a9c6a54972f594f9fab346053e19.ktx2",
+          "space": "linear"
+        }
+      ],
+      "errors": 0,
+      "validatorWarnings": [
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png', 'image/webp').",
+          "severity": 1,
+          "pointer": "/images/7/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png', 'image/webp').",
+          "severity": 1,
+          "pointer": "/images/8/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png', 'image/webp').",
+          "severity": 1,
+          "pointer": "/images/9/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png', 'image/webp').",
+          "severity": 1,
+          "pointer": "/images/10/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png', 'image/webp').",
+          "severity": 1,
+          "pointer": "/images/11/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png', 'image/webp').",
+          "severity": 1,
+          "pointer": "/images/12/mimeType"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/7"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/8"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/9"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/10"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/11"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/12"
+        }
+      ],
+      "ktxValidatedBy": "basisu 2.50.0 -validate, header/DFD/mipmap checks",
+      "accessorsExact": true,
+      "bindingsPreserved": true
+    },
+    {
+      "place": "eg_giza",
+      "source": "public/assets/egypt/giza.glb",
+      "sourceSha256": "e75a0e5b4358ad53168365bdcd0efce05c5b85e6dfac1ce6add3a964878def72",
+      "url": "/assets/map-render-v1/egypt-giza-ktx2-6dd05b662ac6.glb",
+      "sha256": "6dd05b662ac6cbfe6c87e895d76a1a948df5203a97d243514d6a4b51cdd80e4c",
+      "sourceBytes": 14617144,
+      "geometryGlbBytes": 14621280,
+      "converted": [
+        {
+          "texture": 0,
+          "originalImage": 0,
+          "compressedImage": 21,
+          "url": "/assets/map-render-v1/526124a6f6cb907192d81058b414f3423121510133d6b8c2b3d467bf781525cf.ktx2",
+          "space": "linear"
+        },
+        {
+          "texture": 1,
+          "originalImage": 1,
+          "compressedImage": 22,
+          "url": "/assets/map-render-v1/e796d41673ec6abb529f7455615b7811ce5ae0780b7c54a9eb28997eb3cd0dd0.ktx2",
+          "space": "srgb"
+        },
+        {
+          "texture": 2,
+          "originalImage": 2,
+          "compressedImage": 23,
+          "url": "/assets/map-render-v1/99e8f00aec522c885035e683705a641a1e1fd99e19add5b915981d8a7f987631.ktx2",
+          "space": "linear"
+        },
+        {
+          "texture": 3,
+          "originalImage": 3,
+          "compressedImage": 24,
+          "url": "/assets/map-render-v1/00eadf45a1dc9b10501a8c24565d3508b62f71983dc06202ffa34a9a106c755e.ktx2",
+          "space": "srgb"
+        },
+        {
+          "texture": 4,
+          "originalImage": 4,
+          "compressedImage": 25,
+          "url": "/assets/map-render-v1/d14fe8eaff65324719a22f77ef6dcf0e877069cf0880e2cb178ae4c1fcbf96d8.ktx2",
+          "space": "linear"
+        },
+        {
+          "texture": 5,
+          "originalImage": 5,
+          "compressedImage": 26,
+          "url": "/assets/map-render-v1/5f29ead6fa080a18b8bfba633d72f0c8ebdbc8c9978244776c1654818a2685c7.ktx2",
+          "space": "srgb"
+        },
+        {
+          "texture": 6,
+          "originalImage": 6,
+          "compressedImage": 27,
+          "url": "/assets/map-render-v1/eaf42c782c1a48228e22ae927fa57de02f2c492dfd2ada6f261f13cd699cb5cd.ktx2",
+          "space": "linear"
+        },
+        {
+          "texture": 7,
+          "originalImage": 7,
+          "compressedImage": 28,
+          "url": "/assets/map-render-v1/cdd14a470c8aa7afcdfb23b648205b2c2adccec830e3036318425db5e166279a.ktx2",
+          "space": "srgb"
+        },
+        {
+          "texture": 8,
+          "originalImage": 8,
+          "compressedImage": 29,
+          "url": "/assets/map-render-v1/390add327496b482dafaf7ea74ddf787090ef1d25e07aae9b77a6beded555458.ktx2",
+          "space": "linear"
+        },
+        {
+          "texture": 9,
+          "originalImage": 9,
+          "compressedImage": 30,
+          "url": "/assets/map-render-v1/3f3c14523ad855a749a51aaa49010a1fc676470b4cdca2b11391bb91b02f385c.ktx2",
+          "space": "srgb"
+        },
+        {
+          "texture": 10,
+          "originalImage": 0,
+          "compressedImage": 31,
+          "url": "/assets/map-render-v1/526124a6f6cb907192d81058b414f3423121510133d6b8c2b3d467bf781525cf.ktx2",
+          "space": "linear"
+        },
+        {
+          "texture": 11,
+          "originalImage": 1,
+          "compressedImage": 32,
+          "url": "/assets/map-render-v1/e796d41673ec6abb529f7455615b7811ce5ae0780b7c54a9eb28997eb3cd0dd0.ktx2",
+          "space": "srgb"
+        },
+        {
+          "texture": 12,
+          "originalImage": 10,
+          "compressedImage": 33,
+          "url": "/assets/map-render-v1/028b342198c735b46283decea8ac7eb1a9dff0b242ce11633d82b0a0ce19cb9b.ktx2",
+          "space": "linear"
+        },
+        {
+          "texture": 13,
+          "originalImage": 11,
+          "compressedImage": 34,
+          "url": "/assets/map-render-v1/6d47a03a3a59eceefc835943b69bbdf3622f0be7a77fdee65e5e54a2e501152a.ktx2",
+          "space": "srgb"
+        },
+        {
+          "texture": 14,
+          "originalImage": 12,
+          "compressedImage": 35,
+          "url": "/assets/map-render-v1/51d36a7b0c4a8e4e2e1c6b047136f46799cfc883e1d5230cbb7ba77c1410416a.ktx2",
+          "space": "linear"
+        },
+        {
+          "texture": 15,
+          "originalImage": 13,
+          "compressedImage": 36,
+          "url": "/assets/map-render-v1/5653bbab34ef2a20c13d086c0b7535a0bd0151b6fb3a4623976f11ad8421f74a.ktx2",
+          "space": "srgb"
+        },
+        {
+          "texture": 16,
+          "originalImage": 14,
+          "compressedImage": 37,
+          "url": "/assets/map-render-v1/9138baaf930f7ccabf574f027ee9a588b089cc0e7cf48cf14b638fbbe9b7e759.ktx2",
+          "space": "linear"
+        },
+        {
+          "texture": 17,
+          "originalImage": 15,
+          "compressedImage": 38,
+          "url": "/assets/map-render-v1/519345cdb1ed92f4b22f8d748c17c011ff146fb30f825bf8df1c794f2541254d.ktx2",
+          "space": "linear"
+        },
+        {
+          "texture": 18,
+          "originalImage": 16,
+          "compressedImage": 39,
+          "url": "/assets/map-render-v1/b4afd359896d89abc0dccb7d76ebdd282bf8caf87ce52a7ebfd5b34b7b0e17f0.ktx2",
+          "space": "srgb"
+        },
+        {
+          "texture": 19,
+          "originalImage": 17,
+          "compressedImage": 40,
+          "url": "/assets/map-render-v1/006a56f3003821e5ad9d400fe3bb81eb2159852435b23332f1b85817bd1b7889.ktx2",
+          "space": "linear"
+        },
+        {
+          "texture": 20,
+          "originalImage": 18,
+          "compressedImage": 41,
+          "url": "/assets/map-render-v1/a4f869eb92123f89178fe1b590b85c9cdfe80368f15d88f2919eb21ebace99a2.ktx2",
+          "space": "srgb"
+        },
+        {
+          "texture": 21,
+          "originalImage": 19,
+          "compressedImage": 42,
+          "url": "/assets/map-render-v1/229509d45d95922be9b4e0c272464eab17034cac5147a3c6e544382422cb58c0.ktx2",
+          "space": "linear"
+        },
+        {
+          "texture": 22,
+          "originalImage": 20,
+          "compressedImage": 43,
+          "url": "/assets/map-render-v1/ebd050a5884fa1d0c7ccab495aec7bda916ad6fc7501ec6de63c914a0f1444ea.ktx2",
+          "space": "srgb"
+        }
+      ],
+      "errors": 0,
+      "validatorWarnings": [
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png', 'image/webp').",
+          "severity": 1,
+          "pointer": "/images/21/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png', 'image/webp').",
+          "severity": 1,
+          "pointer": "/images/22/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png', 'image/webp').",
+          "severity": 1,
+          "pointer": "/images/23/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png', 'image/webp').",
+          "severity": 1,
+          "pointer": "/images/24/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png', 'image/webp').",
+          "severity": 1,
+          "pointer": "/images/25/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png', 'image/webp').",
+          "severity": 1,
+          "pointer": "/images/26/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png', 'image/webp').",
+          "severity": 1,
+          "pointer": "/images/27/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png', 'image/webp').",
+          "severity": 1,
+          "pointer": "/images/28/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png', 'image/webp').",
+          "severity": 1,
+          "pointer": "/images/29/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png', 'image/webp').",
+          "severity": 1,
+          "pointer": "/images/30/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png', 'image/webp').",
+          "severity": 1,
+          "pointer": "/images/31/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png', 'image/webp').",
+          "severity": 1,
+          "pointer": "/images/32/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png', 'image/webp').",
+          "severity": 1,
+          "pointer": "/images/33/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png', 'image/webp').",
+          "severity": 1,
+          "pointer": "/images/34/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png', 'image/webp').",
+          "severity": 1,
+          "pointer": "/images/35/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png', 'image/webp').",
+          "severity": 1,
+          "pointer": "/images/36/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png', 'image/webp').",
+          "severity": 1,
+          "pointer": "/images/37/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png', 'image/webp').",
+          "severity": 1,
+          "pointer": "/images/38/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png', 'image/webp').",
+          "severity": 1,
+          "pointer": "/images/39/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png', 'image/webp').",
+          "severity": 1,
+          "pointer": "/images/40/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png', 'image/webp').",
+          "severity": 1,
+          "pointer": "/images/41/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png', 'image/webp').",
+          "severity": 1,
+          "pointer": "/images/42/mimeType"
+        },
+        {
+          "code": "VALUE_NOT_IN_LIST",
+          "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png', 'image/webp').",
+          "severity": 1,
+          "pointer": "/images/43/mimeType"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/21"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/22"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/23"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/24"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/25"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/26"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/27"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/28"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/29"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/30"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/31"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/32"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/33"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/34"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/35"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/36"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/37"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/38"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/39"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/40"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/41"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/42"
+        },
+        {
+          "code": "IMAGE_UNRECOGNIZED_FORMAT",
+          "message": "Image format not recognized.",
+          "severity": 1,
+          "pointer": "/images/43"
+        }
+      ],
+      "ktxValidatedBy": "basisu 2.50.0 -validate, header/DFD/mipmap checks",
+      "accessorsExact": true,
+      "bindingsPreserved": true
+    }
+  ],
+  "rollback": "assets-src/runtime-originals/ktx2-583599dc2643.json"
+}

@@ -1,0 +1,49 @@
+id	place	anchor	radius	visual	title	onsite	context
+kr_home	apartment	bed	3	ondol	바닥 아래로 흐르는 열	seasons	floor warm
+kr_square	cityhall	kr_cityhall_contrast	8	cityhall-plaza	계절을 바꾸는 광장	civic	peninsula rink
+kr_street	myeongdong	cafe_door	9	myeongdong-street-01	쇼핑 거리와 지하철	shops monsoon	metro hotteok
+kr_tea	cafe	coffee_table	4	food	창가의 여름비	rainfall	omija
+kr_shop	convenience	umbrella_counter	4	food	편의점 한 끼	-	roll combo
+kr_pines	namsan	autumn_sit	9	autumn-park	도시 속 숲길	forest	pine walk
+kr_fort	namsan	tower_door	9	ridges	능선을 따라간 성벽	-	ridges wall beacon boundary
+kr_view	observatory	view	4	hangang	강과 도시를 한눈에	-	river riverbank
+kr_south	gangnam	gangnam_view	7	gangnam-station-street	한강을 건너 자란 강남	winter	bridge
+kr_truck	gangnam	snack_order	6	food	김이 오르는 간식차	bun broth	stalls
+sg_coast	sg_marina	sg_sun_walk	8	marina-cbd-merlion-skyline	적도의 물가	temperature	location fill
+sg_lion	sg_marina	sg_bay_photo	7	marina-merlion-axadem-waterfront	머라이언이 바라보는 만	statue	rivermouth
+sg_water	sg_marina	sg_to_kampong	7	barrage	바닷가에 만든 저수지	-	reservoir gather flood
+sg_heritage	sg_kampong	sg_arcade	8	kampong-glam-bussorah-axis	돔 아래 직물 가게	mosque	batik textile
+sg_roof	sg_kampong	sg_kampong_dome	6	kampong-glam-kandahar-facade	가게 앞 지붕길	arcade	shutters tiles
+sg_market	sg_kampong	sg_order	7	food	노점에서 함께 먹는 식사	milk puff	shared street
+sg_taste	sg_kampong	sg_sit	5	food	아침 토스트와 한 그릇 음식	-	kaya chicken laksa
+sg_storm	sg_kampong	sg_wet_walk	8	kampong-glam-gareth-street	비가 지나간 거리	showers	monsoons
+sg_tree	sg_rainforest	sg_roots	7	botanic-rainforest	나무를 받치는 뿌리	roots layers	floor
+sg_trail	sg_rainforest	sg_forest_photo	8	botanic-rainforest	습한 숲의 산책로	moisture trail	-
+eg_monument	eg_giza	eg_giza_arrive	8	egypt-giza-pyramids	돌로 쌓은 무덤	khufu stone	lion
+eg_desert	eg_giza	eg_climate_lesson	7	egypt-giza-pyramids	사막과 도시의 경계	summer	dust area
+eg_spring	eg_siwa	eg_water_source	8	egypt-siwa-palms	사막에서 만난 물	aquifer dry	lakes
+eg_gate	eg_siwa	eg_irrigate	7	water	물을 나누는 농부들	farmer	waterturn
+eg_palms	eg_siwa	eg_crop_layers	8	egypt-siwa-palms	야자나무 아래의 생활	layers dates weave	olives brick
+eg_city	eg_cairo	eg_cairo_arrive	7	nile	나일강을 따라 이어진 도시	-	nile delta bridge season
+eg_lane	eg_cairo	eg_cairo_street	7	egypt-cairo-street	오랜 도시의 장인들	-	old mosque market
+eg_breakfast	eg_cairo	eg_meal_order	6	food	누에콩과 빵	ful bread	fritter
+eg_lunch	eg_cairo	eg_meal	6	food	코샤리 한 그릇	-	koshary sauce
+rw_rise	rw_kigali	rw_city_walk	8	rw-kigali-skyline	언덕을 따라 자란 수도	valley height	capital district
+rw_form	rw_kigali	rw_city_view	7	roof	둥근 지붕의 두 시대	-	palace convention
+rw_crafts	rw_kigali	rw_to_musanze	6	pattern	공예와 오늘의 도시	-	art pattern craft
+rw_drinks	rw_kigali	rw_kigali_arrive	6	food	찻잔과 커피 농가	-	coffee tea cash
+rw_fields	rw_musanze	rw_farm_view	7	rw-musanze-street	비룽가 기슭의 밭	farm	foot tuber shadow
+rw_harvest	rw_musanze	rw_meal_order	6	basket	농산물을 담는 바구니	basket	plantation
+rw_dish	rw_musanze	rw_meal_table	6	food	밭에서 식탁까지	-	leaves ugali
+rw_wet	rw_kinigi	rw_clouds	8	rw-kinigi-sabyinyo	건기에 만난 소나기	dry	rains kinigi
+rw_wild	rw_kinigi	rw_volcano_view	7	rw-kinigi-sabyinyo	산을 지키는 사람들	-	bamboo monkeys gorilla schools
+ru_harbor	ru_tiksi_town	ru_town_view	7	ru-tiksi-town-panorama	북극해의 항구 마을	polar	bay port harbour
+ru_town	ru_tiksi_town	ru_winter_walk	6	ru-tiksi-town-panorama	눈보라와 마을의 하루	wind	snow library
+ru_shelter	ru_tiksi_town	house_model	3	stilts	집 아래 빈 공간	-	raise pipe
+ru_kitchen	ru_tiksi_town	ru_meal_order	4	food	눈 내리는 날의 식탁	-	soup pancake salamaat feast
+ru_sweets	ru_tiksi_town	ru_meal_sit	5	food	숲 열매를 곁들인 크림	-	cream
+ru_weather	ru_tiksi_station	ru_station_walk	7	ru-tiksi-station	기상 관측의 역사	station	lab newlab
+ru_air	ru_tiksi_station	ru_station_view	7	ru-tiksi-caf	날씨를 재는 방법	-	windmeter science
+ru_year	ru_tiksi_station	ru_winter_photo	6	season	한 해의 기온	-	latitude normal
+ru_earth	ru_tiksi_tundra	ru_tundra_walk	7	ground	여름에 녹는 땅	-	ground active mosaic
+ru_sun	ru_tiksi_tundra	ru_tundra_view	7	ru-tiksi-tundra	해가 지지 않는 여름	light	delta berries herds

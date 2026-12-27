@@ -1,0 +1,185 @@
+{
+  "version": 2,
+  "created": "2026-12-06",
+  "provider": "built-in image_gen",
+  "kind": "AI-generated photorealistic illustration, not a photograph or gameplay capture",
+  "images": [
+    {
+      "id": "kigali",
+      "prompt": "Create a polished photorealistic travel landscape illustration for a game's full-screen loading artwork. Wide 16:9 composition. Kigali, Rwanda, dry-season afternoon: a richly detailed hillside city, dense yet low-rise homes with warm terracotta and pale metal rooftops following layered green hills, a curving paved street with planted verges in foreground and believable contemporary Kigali architecture. Natural warm sunlight, readable open shadows, clear air, subtle atmospheric depth only in far hills. Beautiful editorial travel photography aesthetic, authentic East African highland vegetation, no generic European landmarks, no skyscraper forest. Keep upper-left third visually calm for an overlaid title and bottom 15% quiet for a UI card; composition must survive cropping to ultrawide mobile landscape. Single continuous scene, one weather condition. No text, lettering, logos, watermark, UI or collage. This is an AI-created illustration, not a documentary photo. High visual detail, never low-poly or empty mockup terrain.",
+      "source": "assets-src/concepts/new-map-loading-v2/kigali.png",
+      "sourceSha256": "aee0a2733e4a0526dade279413c6c44f42a8e77713540abb063fd0c28031d66b",
+      "variants": [
+        {
+          "path": "public/assets/travel/new-map-loading-v2/kigali.webp",
+          "size": [
+            1920,
+            1080
+          ],
+          "quality": 84,
+          "bytes": 448276,
+          "sha256": "8d868719c2854645203594bac6c3412fb250b84ef5386708528514f0599c7a17"
+        },
+        {
+          "path": "public/assets/travel/new-map-loading-v2/kigali-mobile.webp",
+          "size": [
+            960,
+            540
+          ],
+          "quality": 88,
+          "bytes": 171104,
+          "sha256": "a20c7ffe9329834af9f6b7cc5c4a5589590d1cc9a7399d4e605436b93a47d5cc"
+        }
+      ]
+    },
+    {
+      "id": "musanze",
+      "prompt": "Create a polished photorealistic travel landscape illustration for a game's loading artwork, wide 16:9. Rich natural detail and editorial travel photography aesthetic; readable open shadows, no muddy darkness, realistic restrained colors. Main scenery centered/right, calm upper-left for overlaid title, quiet bottom 15% for UI, survive ultrawide mobile landscape crop. One continuous scene, one weather condition. No text, logos, watermark, UI, collage, low-poly geometry or empty mockup terrain. AI-created illustration, not documentary photography. Musanze district in Rwanda, cool clear highland morning: cultivated potato and bean fields in foreground with reddish footpath, a believable modest Rwandan village of brick and plaster houses and metal roofs in middle distance, lush green ridges and subtle distant Virunga volcanic mountains. Soft morning sun, inviting and lived-in, no savanna wildlife, no European architecture.",
+      "source": "assets-src/concepts/new-map-loading-v2/musanze.png",
+      "sourceSha256": "dfae3c2f68d1718394997fc54f0e98d055f5fc9c797b81a1d7d40f76264b9d5a",
+      "variants": [
+        {
+          "path": "public/assets/travel/new-map-loading-v2/musanze.webp",
+          "size": [
+            1920,
+            1080
+          ],
+          "quality": 80,
+          "bytes": 392936,
+          "sha256": "200dfac2c3c9a147dc1ce18bc39ed9e727287f67343c7928c33e2ade3ace28cb"
+        },
+        {
+          "path": "public/assets/travel/new-map-loading-v2/musanze-mobile.webp",
+          "size": [
+            960,
+            540
+          ],
+          "quality": 84,
+          "bytes": 159518,
+          "sha256": "828b34e234bba5f3e8301a0ee348e196db222ca166d336022bd1998a9d813ee9"
+        }
+      ]
+    },
+    {
+      "id": "kinigi",
+      "prompt": "Create a polished photorealistic travel landscape illustration for a game's loading artwork, wide 16:9. Rich natural detail and editorial travel photography aesthetic; readable open shadows, no muddy darkness, realistic restrained colors. Main scenery centered/right, calm upper-left for overlaid title, quiet bottom 15% for UI, survive ultrawide mobile landscape crop. One continuous scene, one weather condition. No text, logos, watermark, UI, collage, low-poly geometry or empty mockup terrain. AI-created illustration, not documentary photography. Kinigi in northern Rwanda, overcast highland afternoon at the foot of the Virunga volcanoes: impressive jagged Mount Sabyinyo volcanic silhouette behind cultivated green fields and a modest village with low plaster/brick houses and corrugated roofs, lush native vegetation, stone-edged rural footpath. Clouds on upper slopes but the ridge recognizable, bright diffuse light with clear readable foreground, no snow or alpine chalet.",
+      "source": "assets-src/concepts/new-map-loading-v2/kinigi.png",
+      "sourceSha256": "4eec2271c958de2883c80859024f460c288faaf2e99a0bffd2173436eea60200",
+      "variants": [
+        {
+          "path": "public/assets/travel/new-map-loading-v2/kinigi.webp",
+          "size": [
+            1920,
+            1080
+          ],
+          "quality": 80,
+          "bytes": 407312,
+          "sha256": "ad41ff82a1c979fd9289f8f71039a5f93171ea653119475b116dd1c11fec4bf7"
+        },
+        {
+          "path": "public/assets/travel/new-map-loading-v2/kinigi-mobile.webp",
+          "size": [
+            960,
+            540
+          ],
+          "quality": 84,
+          "bytes": 166990,
+          "sha256": "2a3b5b13aa8ebd63d9ddaeeb4e0223d6081ca42e91e4d35294e3004be9eb9483"
+        }
+      ]
+    },
+    {
+      "id": "tiksi_town",
+      "prompt": "Create a polished photorealistic travel landscape illustration for a game's loading artwork, wide 16:9. Rich natural detail and editorial travel photography aesthetic; readable open shadows, no muddy darkness, realistic restrained colors. Main scenery centered/right, calm upper-left for overlaid title, quiet bottom 15% for UI, survive ultrawide mobile landscape crop. One continuous scene, one weather condition. No text, logos, watermark, UI, collage, low-poly geometry or empty mockup terrain. AI-created illustration, not documentary photography. Tiksi, Arctic Sakha Russia in winter polar twilight: treeless snow-covered street with believable weathered Soviet-era low-rise apartment blocks, colorful muted facades, raised utility pipes and warm window lights, small windswept snowdrifts. Cold luminous blue sky with a pale pink strip near the horizon. Exquisite crisp snow textures and warm/cool contrast, foreground road clearly visible, no pine forest, no onion domes, no high-rise metropolis.",
+      "source": "assets-src/concepts/new-map-loading-v2/tiksi_town.png",
+      "sourceSha256": "470b9047179e3971369e12fb0b69634df638cd4b46b040e635fdf5016d96aa95",
+      "variants": [
+        {
+          "path": "public/assets/travel/new-map-loading-v2/tiksi_town.webp",
+          "size": [
+            1920,
+            1080
+          ],
+          "quality": 88,
+          "bytes": 306998,
+          "sha256": "67a7426036a90bb1f9d0b8d1ce167ba57fc08acd1a15ee99fac2eb47a630a54b"
+        },
+        {
+          "path": "public/assets/travel/new-map-loading-v2/tiksi_town-mobile.webp",
+          "size": [
+            960,
+            540
+          ],
+          "quality": 88,
+          "bytes": 105802,
+          "sha256": "510ac821989e465a30b51e304d8db4b12a66e33a048a74ea84915b0aef63a7a8"
+        }
+      ]
+    },
+    {
+      "id": "tiksi_station",
+      "prompt": "Create a polished photorealistic travel landscape illustration for a game's loading artwork, wide 16:9. Rich natural detail and editorial travel photography aesthetic; readable open shadows, no muddy darkness, realistic restrained colors. Main scenery centered/right, calm upper-left for overlaid title, quiet bottom 15% for UI, survive ultrawide mobile landscape crop. One continuous scene, one weather condition. No text, logos, watermark, UI, collage, low-poly geometry or empty mockup terrain. AI-created illustration, not documentary photography. A plausible remote meteorological station near Tiksi on Arctic treeless snow-covered coastal tundra in winter twilight: low utilitarian station buildings, compact instrument mast, weather screen and measurement instruments, wind-carved snow and broad distant flat coastline. Cold soft blue sky and subtle warm lit station windows. Open readable snow shadows, no aurora, no trees, no mountain resort, no radar fantasy or enormous telescopes.",
+      "source": "assets-src/concepts/new-map-loading-v2/tiksi_station.png",
+      "sourceSha256": "deeb2bfe130edd0b9d127130d4f90dfa9718625bbab530541d41a769e7528eeb",
+      "variants": [
+        {
+          "path": "public/assets/travel/new-map-loading-v2/tiksi_station.webp",
+          "size": [
+            1920,
+            1080
+          ],
+          "quality": 88,
+          "bytes": 201794,
+          "sha256": "8eedd86cf49a09e34137e75bdb112dfa0c13fe9e1ad031c4f16cc13125f6b863"
+        },
+        {
+          "path": "public/assets/travel/new-map-loading-v2/tiksi_station-mobile.webp",
+          "size": [
+            960,
+            540
+          ],
+          "quality": 88,
+          "bytes": 73976,
+          "sha256": "6221955c3d6c7481f70aa108234e6491c9bc39ebcd36792ba4b9761cd5561628"
+        }
+      ]
+    },
+    {
+      "id": "tiksi_tundra",
+      "prompt": "Create a polished photorealistic travel landscape illustration for a game's loading artwork, wide 16:9. Rich natural detail and editorial travel photography aesthetic; readable open shadows, no muddy darkness, realistic restrained colors. Main scenery centered/right, calm upper-left for overlaid title, quiet bottom 15% for UI, survive ultrawide mobile landscape crop. One continuous scene, one weather condition. No text, logos, watermark, UI, collage, low-poly geometry or empty mockup terrain. AI-created illustration, not documentary photography. Arctic coastal tundra near Tiksi during summer midnight light: low moss, grasses and dwarf shrubs, winding shallow stream and reflective small pools, a simple narrow wooden research boardwalk, broad low rolling treeless landscape towards distant sea and luminous pale gold horizon under soft blue clouds. Quiet expansive atmosphere, lush tiny foreground plants rendered realistically, no tall trees, no snow, no alpine peaks, no cabins crowd.",
+      "source": "assets-src/concepts/new-map-loading-v2/tiksi_tundra.png",
+      "sourceSha256": "1fe7d82225d08820443b5057d055b9add0549f5365d9df4d422a2c4b57c2fbab",
+      "variants": [
+        {
+          "path": "public/assets/travel/new-map-loading-v2/tiksi_tundra.webp",
+          "size": [
+            1920,
+            1080
+          ],
+          "quality": 84,
+          "bytes": 435102,
+          "sha256": "2a802a19ea3456ddff4a505ade1207f4bee0287835b9b3d652ea676784f88b5d"
+        },
+        {
+          "path": "public/assets/travel/new-map-loading-v2/tiksi_tundra-mobile.webp",
+          "size": [
+            960,
+            540
+          ],
+          "quality": 88,
+          "bytes": 161858,
+          "sha256": "783e4a4b7fbdc77f9f9ed339ec0cfaaabce5b659c0889465f53a0f13d4b584e0"
+        }
+      ]
+    }
+  ],
+  "references": [
+    "docs/RWANDA_RUSSIA_CONTENT_SPEC.md",
+    "src/travel/newMaps/weather.ts",
+    "src/travel/newMaps/uiMessages.ts",
+    "public/assets/travel/loading-cities-v2/singapore-rain.jpg"
+  ],
+  "review": "Six illustrations inspected for scene, weather, vegetation, readable foreground and absence of baked text. Not a reconstruction or a verified photograph.",
+  "sourceStorage": "Local assets-src directory, excluded from Git by existing repository policy; deployed variants and this provenance ledger are tracked.",
+  "referenceUse": "Text-only generation. Listed project references and the existing loading artwork were reviewed; no reference image was supplied to the generation calls."
+}

@@ -1,0 +1,40 @@
+import type {CountryId} from './countries';
+import type { SensoryLevel } from './comfort';
+import type { Place } from '../life/state';
+import type { LifeWeatherFrame } from '../life/weather';
+import type { TravelState } from './state';
+import type { ActionKind } from './story';
+import type { Destination } from '../life/navigation';
+import type {PhotoRequest,PhotoFrame} from './photo';
+import type {CamelPose,MountMode} from './egypt/types';
+export type SpecialTravelAction='hotDrinkPick'|'hotDrinkDrink'|'hotDrinkReturn'|'homeRest'|'egyptWater'|'benchRest';
+export interface TravelRequest {countryId?:CountryId;runId?:string;nonce:number;id:string;benchId?:string;observation?:string;returnUmbrella?:boolean;umbrellaToggle?:'open'|'close';extraSip?:boolean;travelAction?:SpecialTravelAction;kind:ActionKind;seconds:number;finishView?:boolean;viewMinute?:number;water?:'pick'|'place'|'fill'|'drink'|'return';}
+export interface TravelSceneBridge {
+ outfit?:import('./wardrobe').Outfit;
+ serving?:import('./foodJourney/presentation').ServingView;
+ mobileHud?:boolean;
+ followRide?:boolean;
+ stopRide?():void;
+ coldReaction?():number;
+ onHillFade?(amount:number):void;
+ onHillStage?(stage:import('./highlandEffort').HillStage):void;
+ bodyBreathSerial?():number;
+ onCamelPose?(pose:CamelPose,mode:MountMode,safeFoot?:number[]):void;
+ onActionPresentationChange?(action:{id:string;kind:ActionKind}|null):void;
+ onLookLockChange?(locked:boolean):void;
+ onLookSample?(yaw:number,pitch:number):void;
+ onSettingsRequest?():void;
+ quality?:import('../life/graphicsQuality').GraphicsQuality;
+ onService?(message:import('./serviceEvents').ServiceMessage):void;
+ photo?:PhotoRequest;
+ onPhotoFrame?(frame:PhotoFrame):void;
+ sensory?:SensoryLevel;
+ onWalkSample?(place:Place,from:number[],to:number[],seconds:number,running:boolean):void;
+ onExposure?(place:Place,position:number[],seconds:number,shade:boolean,stationary:boolean,running:boolean,moving:boolean):void;
+ onTarget?(id:string|null):void;
+ onEffect?(nonce:number,event:string,origin?:[number,number]):void;
+ onFailure?():void;
+ state:TravelState; dialogue:boolean; crossingClear:boolean; weather:LifeWeatherFrame; destination:Destination|null; request?:TravelRequest;
+ onComplete(request:TravelRequest,position:number[]):void;
+ onProgress(value:number):void;
+}

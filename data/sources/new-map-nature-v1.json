@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-02",
+  "version": 1,
+  "tool": "built-in image_gen",
+  "kind": "Generated botanical texture assets and authored material tiles, not species-identification evidence or actual location photographs",
+  "prompts": "assets-src/imagegen/new-map-nature-v1/prompts.json",
+  "files": [
+    {
+      "file": "public/assets/new-map-nature-v1/gravel-road.png",
+      "source": "assets-src/imagegen/new-map-nature-v1/gravel-road.png",
+      "sha256": "a6d06f02264201dc3f3029e4ea9f3c93bcd01275179f92d3d54aebec4bbc7618",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 4070694,
+      "transparent": false
+    },
+    {
+      "file": "public/assets/new-map-nature-v1/highland-ground.png",
+      "source": "assets-src/imagegen/new-map-nature-v1/highland-ground.png",
+      "sha256": "1979cc085978b9b13877b084abd5c25aa263e1a68af1ce24dd5caff466ebb6ab",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 4070737,
+      "transparent": false
+    },
+    {
+      "file": "public/assets/new-map-nature-v1/metal-siding.png",
+      "source": "assets-src/imagegen/new-map-nature-v1/metal-siding.png",
+      "sha256": "211b1fcd52ce231ed63c1dbe855f98d89bdc00720390a8fab43dd75f3bf9ac5f",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 2870813,
+      "transparent": false
+    },
+    {
+      "file": "public/assets/new-map-nature-v1/rwanda-foliage.png",
+      "source": "assets-src/imagegen/new-map-nature-v1/rwanda-foliage.png",
+      "sha256": "b2ed5fa2fdce205948a92b858bbfd36725036a2301b3f8b526732b5f134a8b63",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 2137505,
+      "transparent": true
+    },
+    {
+      "file": "public/assets/new-map-nature-v1/tundra-foliage.png",
+      "source": "assets-src/imagegen/new-map-nature-v1/tundra-foliage.png",
+      "sha256": "3d4342239bd6682c5f1f2f48be18486055133c942facf7c7dc43731564addb8c",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 2727985,
+      "transparent": true
+    },
+    {
+      "file": "public/assets/new-map-nature-v1/tundra-ground.png",
+      "source": "assets-src/imagegen/new-map-nature-v1/tundra-ground.png",
+      "sha256": "82979c1bfce83585b85f0f1987ea4e88ad7f22e694d6c9d27248f74d2b325a4b",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 4456603,
+      "transparent": false
+    },
+    {
+      "file": "public/assets/new-map-nature-v1/warm-brick.png",
+      "source": "assets-src/imagegen/new-map-nature-v1/warm-brick.png",
+      "sha256": "c86b6da61fd3a13cb28290dc0f8cd1098a06d840d3234146e8824ae11cc1d54d",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 3575740,
+      "transparent": false
+    }
+  ],
+  "runtime": "Alpha-test foliage on branching/cluster geometry; shared materials and spatial cells with two geometry detail levels",
+  "existingBarkSource": "/assets/scenery-kit-v1/shared-772d7a35b1d9.jpg"
+}

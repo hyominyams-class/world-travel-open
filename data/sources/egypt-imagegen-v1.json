@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "country": "eg",
+  "generator": "built-in imagegen",
+  "items": [
+    {
+      "id": "camel",
+      "prompt": "Use case: product-mockup. Asset type: clean single reference for a rigged 3D game animal generated with Meshy. Primary request: one anatomically accurate adult one-humped dromedary camel, warm sandy tan coat with subtle real fur, healthy neutral calm expression, long curved neck, small head, one natural hump, four long slender legs with broad two-toed padded feet. Full body including all feet visible, standing in a relaxed neutral riggable pose. Camera is a clean left side three-quarter view, mostly side-on, with the far legs offset just enough that all four legs and their joints are separately visible, no crossed or touching legs. Realistic high-quality 3D asset studio render, soft even lighting and clear readable silhouette. No person, saddle, reins, clothing, props, scene, text, logo or watermark. Single camel only, no contact shadow blob. Genuinely transparent alpha background.",
+      "transparent": true,
+      "original": "exec-3d4c71f9-23d0-4586-8d62-57fa7b7fd734.png",
+      "file": "assets-src/references/egypt/models/camel-studio-v1.png",
+      "sha256": "5ed873485868ee1dd28c242b4c26b2c3653fb509cf284b213b0421e1323994b7",
+      "kind": "ai-generated",
+      "notPhotograph": true,
+      "version": 1
+    },
+    {
+      "id": "date-palm",
+      "prompt": "Use case: product-mockup. Asset type: Meshy 3D model reference. One mature Phoenix dactylifera date palm from an Egyptian oasis, full tree including base visible, straight slightly irregular rough trunk with layered old frond scars, an abundant open crown of long arching feather-like pinnate fronds with hundreds of thin leaflets. Botanically accurate date palm, not a coconut palm or fan palm. No ripe fruit clusters, no pot, people, ground, scene, text or labels. Realistic high-quality studio asset rendering with detailed bark and individually readable leaves, genuinely transparent alpha background.",
+      "transparent": true,
+      "original": "exec-8738bd12-7502-4537-bc8b-24fdbdbef83a.png",
+      "file": "assets-src/references/egypt/models/date-palm-studio-v1.png",
+      "sha256": "9c1f183bbb73c0ac05b501acaf0ca9558dc8e8566294a5fb24119d89acff75f7",
+      "kind": "ai-generated",
+      "notPhotograph": true,
+      "version": 1
+    },
+    {
+      "id": "olive-tree",
+      "prompt": "Use case: product-mockup. Asset type: Meshy 3D model reference. One mature Egyptian olive tree, full base and entire crown visible, gnarled gray-brown branching trunk, an airy irregular rounded crown of many small narrow olive-green leaves with silvery undersides. Realistic botanically accurate Olea europaea, about 4.5m tall proportions. No large fruit, no pots, people, ground, scene, text or labels. Detailed realistic studio asset render on genuinely transparent alpha background.",
+      "transparent": true,
+      "original": "exec-d90b6358-aa1d-418e-8ce2-e719f8e6184d.png",
+      "file": "assets-src/references/egypt/models/olive-tree-studio-v1.png",
+      "sha256": "6dacfd791a34033ea8a6e0f739c21098cb49bdf07ac1fd7784896f7fdbb3101b",
+      "kind": "ai-generated",
+      "notPhotograph": true,
+      "version": 1
+    },
+    {
+      "id": "dates",
+      "prompt": "Use case: photorealistic-natural. Asset type: Egyptian food field-guide image and isolated 3D food reference. A small handful of six ripe Egyptian date palm fruits, dark amber-brown slightly wrinkled skins, elongated oval shape, natural irregularities, one small separated fruit beside the group so its entire form is readable. Highly photorealistic food studio photography, believable soft natural light, full subject visible. Dates only, no jujubes, bowl, hands, package, other food, text, logo or watermark. Genuinely transparent alpha background.",
+      "transparent": true,
+      "original": "exec-563b9ac0-a3c9-451a-b07d-3636d96e3319.png",
+      "file": "assets-src/references/egypt/models/dates-studio-v1.png",
+      "sha256": "c23ec02bae56d7b3116cb05a2e2ae409a877de3d403a9b4c504230d08f334d96",
+      "kind": "ai-generated",
+      "notPhotograph": true,
+      "version": 1,
+      "foodGuideFile": "public/assets/travel/field-guide/food/egypt-dates-v1.webp"
+    },
+    {
+      "id": "ful",
+      "prompt": "Use case: photorealistic-natural. Asset type: Egyptian food field-guide image and 3D dish reference. One simple shallow off-white ceramic bowl of authentic Egyptian ful medames, cooked fava beans, partly mashed creamy brown beans with some whole broad beans visible, a little olive oil sheen and restrained finely chopped parsley, realistic moist cooked texture. Photorealistic food studio photography with a readable three-quarter overhead view of the complete bowl and its edge, soft light. Single bowl only, no bread, spoon, people, other props, text, logo or watermark. Genuinely transparent alpha background.",
+      "transparent": true,
+      "original": "exec-fe83c2ef-d4d8-46a8-baf9-257eae29a6fb.png",
+      "file": "assets-src/references/egypt/models/ful-studio-v1.png",
+      "sha256": "9a4f6d65ea6b56b908850fab4e2dba7716bd4f2ed81aaf4a2df3318377c2bdad",
+      "kind": "ai-generated",
+      "notPhotograph": true,
+      "version": 1,
+      "foodGuideFile": "public/assets/travel/field-guide/food/egypt-ful-v1.webp"
+    },
+    {
+      "id": "baladi",
+      "prompt": "Use case: photorealistic-natural. Asset type: Egyptian food field-guide image and isolated 3D bread reference. One authentic Egyptian eish baladi flatbread, round and moderately flat, light whole-wheat brown surface dusted in fine bran, natural toasted patches and small airy uneven pockets, soft slightly puffy edge. Photorealistic bakery studio photography, the entire loaf visible in a readable three-quarter view. One bread only, no plate, toppings, fillings, other props, hands, text, logo or watermark. Genuinely transparent alpha background.",
+      "transparent": true,
+      "original": "exec-75185672-3436-4c34-9cc1-d448183a0acc.png",
+      "file": "assets-src/references/egypt/models/baladi-studio-v1.png",
+      "sha256": "716789531c8396461694514ba1356dfd21e803343aa7872a53d3c53b65122f9f",
+      "kind": "ai-generated",
+      "notPhotograph": true,
+      "version": 1,
+      "foodGuideFile": "public/assets/travel/field-guide/food/egypt-baladi-v1.webp"
+    },
+    {
+      "id": "water",
+      "prompt": "Use case: photorealistic-natural. Asset type: Egyptian drinking-water field-guide image. A simple unbranded clear reusable water bottle filled with drinking water, standing beside one plain clear glass with water on a shaded light sandstone table, softly blurred warm Egyptian desert light beyond the shade. Photorealistic everyday travel photography, realistic condensation and reflections without advertising gloss. No person, printed label, text, brand, logo or watermark. Horizontal landscape framing.",
+      "transparent": false,
+      "original": "exec-bc3b1d7e-da19-4f7a-a413-9522240a9d60.png",
+      "file": "assets-src/references/egypt/models/water-studio-v1.png",
+      "sha256": "9c659b0ebae9bbda80a426358dda2f76cbe14d5dd6a95d2a5b63535d4789bf90",
+      "kind": "ai-generated",
+      "notPhotograph": true,
+      "version": 1,
+      "foodGuideFile": "public/assets/travel/field-guide/food/egypt-water-v1.webp"
+    }
+  ],
+  "environmentTargets": [
+    {
+      "id": "giza",
+      "prompt": "Create a production target for a realistic 3D educational travel game at the Giza plateau, Egypt. Wide 16:9 image, eye-level 1.6m camera looking northwest from a sandy visitor riding area southeast of the pyramids. Follow the real photograph's limestone block texture, dry exposed plateau and muted sand colour. Preserve the actual relative layout: Khufu north-east, Khafre south-west with surviving pale casing at its summit, Menkaure farther southwest and smaller. Foreground: discreet canvas shade canopy, simple wooden preparation counter, a bare one-humped tan camel with a modest draped woven saddle and reins. Modern visitor route, not an ancient fantasy city. Harsh June midday sun, clear dry air, realistic contact shadows. Babylon game-quality detailed architecture and physically based materials, restrained palette, no text, no UI, no labels. This is an authored target image, not a real photograph.",
+      "originalPath": "exec-de3a1055-f3d8-4daa-8658-193d00fca249.png",
+      "path": "assets-src/references/egypt/targets/giza-v1.png",
+      "sha256": "53ac25aa54b313124ef2f8cf86063723cf1d52202eef223c4c248973b5c06fe6",
+      "aiGenerated": true,
+      "version": 1,
+      "purpose": "Environment production target, not an actual photograph"
+    },
+    {
+      "id": "shelter",
+      "prompt": "Photorealistic target screenshot for a Babylon 3D educational travel game. Eye-level 1.6m camera inside a modest modern Giza visitor shelter built from pale limestone, looking out through a broad open window at the actual Khufu pyramid 250m away. Dust blowing sideways outside, thick ochre haze outside but calm shaded interior. Wooden bench, drinking-water station, draped cloth canopy outside and a tan dromedary parked well away from the doorway. Limestone courses, dry sand, restrained natural materials, no fantasy temples. 16:9 landscape, no text, no UI. Authored target, not an actual photo.",
+      "originalPath": "exec-6f13706a-6190-4f3e-ab5b-e6d76280a1e6.png",
+      "path": "assets-src/references/egypt/targets/shelter-v1.png",
+      "sha256": "bd7d2af95e737a756e36ae44e8eeb7e4e6302eaee4eb1897ead918caa360340b",
+      "aiGenerated": true,
+      "version": 1,
+      "purpose": "Environment production target, not an actual photograph"
+    },
+    {
+      "id": "siwa-source",
+      "prompt": "Realistic 3D game production target, Siwa oasis Egypt, afternoon dry light, eye-level camera at a stone agricultural well with a simple iron handwheel controlling a low narrow stone irrigation channel. Water flows from the well toward irrigated rectangular beds, tall Phoenix dactylifera date palms and lower olive trees, leafy crops underneath. Dry beige desert soil outside the irrigated beds, mudbrick and palm-wood farm walls. Use the real reference for oasis density and land colours, no lush tropical jungle, no abundant rain. 16:9, no text, no UI. Authored target.",
+      "originalPath": "exec-ceb46c30-9d02-4a94-bf2b-a8701afc4b69.png",
+      "path": "assets-src/references/egypt/targets/siwa-source-v1.png",
+      "sha256": "d5322d02afc2f9e4af811329b997b9c3c404545b9caaa240b57da3dabb50fb5e",
+      "aiGenerated": true,
+      "version": 1,
+      "purpose": "Environment production target, not an actual photograph"
+    },
+    {
+      "id": "siwa-farm",
+      "prompt": "Realistic 3D educational game target of a Siwa oasis farm from a walking path at 1.6m eye level. Date palms with featherlike Phoenix dactylifera fronds cast shade on lower olive trees and modest green crop rows, a narrow stone-lined flowing irrigation channel crosses the foreground via a wooden footbridge. Sandy dry soil outside irrigated patches, ochre mudbrick wall, desert limestone ridge in distance. Afternoon light. A small basket of ripe dates at a wooden tasting table. Follow real reference vegetation type, not tropical forest. 16:9, no labels or UI. Authored target.",
+      "originalPath": "exec-2446bde1-11e9-4ccb-84a6-8167b9cf21a9.png",
+      "path": "assets-src/references/egypt/targets/siwa-farm-v1.png",
+      "sha256": "ef8898c82b9693791df9d9c1bf4216ceefc2c3ff67544286fb0a4142cd99dd70",
+      "aiGenerated": true,
+      "version": 1,
+      "purpose": "Environment production target, not an actual photograph"
+    },
+    {
+      "id": "cairo-street",
+      "prompt": "Realistic 3D educational game production target of a present-day Cairo neighbourhood pedestrian street, not a specific real building reconstruction. Eye-level camera down a walkable corridor. Refer to the real Al-Muizz photograph for warm pale plaster and stone facades, modest balconies, shuttered windows, street scale, shade and ordinary modern daily life. Small shops, striped canvas awnings, crates of vegetables, few casually dressed residents, a small neighbourhood breakfast shop. June morning, soft slightly cloudy light. 16:9, no legible text, no UI. Authored interpretation, not an actual photograph.",
+      "originalPath": "exec-f16dbf47-3ba8-4773-9b64-460255a23ad1.png",
+      "path": "assets-src/references/egypt/targets/cairo-street-v1.png",
+      "sha256": "70c2fbf677e9addee77edad69e498ec935d73b99ef20e828010ce7b923323636",
+      "aiGenerated": true,
+      "version": 1,
+      "purpose": "Environment production target, not an actual photograph"
+    },
+    {
+      "id": "cairo-meal",
+      "prompt": "Realistic 3D educational travel game target inside a modest Cairo neighbourhood breakfast restaurant, eye-level 1.6m camera near a wooden chair and table. A ceramic bowl of ful medames (whole stewed fava beans with a little olive oil) and round rustic whole-wheat baladi flatbread on a plain table, spoon, drinking water, lime wedges. Pale plaster walls, stone tiled floor, open shaded shopfront looking onto an everyday Cairo street, simple cooking counter with a large pot, few ordinary residents. Warm soft morning light. 16:9, no text, no UI. Authored target.",
+      "originalPath": "exec-e639f7cf-163a-4b54-bc55-ca0623b93ac1.png",
+      "path": "assets-src/references/egypt/targets/cairo-meal-v1.png",
+      "sha256": "fd82e0d98af74247845dc44e0e5cc7eead070c8969af4c8e5c1358f9690b0c6c",
+      "aiGenerated": true,
+      "version": 1,
+      "purpose": "Environment production target, not an actual photograph"
+    }
+  ],
+  "bookCover": {
+    "id": "book-cover",
+    "prompt": "Portrait 2:3 illustrated travel book cover art, Egypt, matching an elegant realistic educational world travel library. A tan one-humped dromedary with modest woven saddle in the lower foreground on dry pale sand, Giza limestone pyramids in the top half under a clear blue sky, small date-palm oasis vignette near lower right and a warm plaster Cairo street vignette near lower left. Quiet documentary style, warm limestone, muted ochre, natural green, no fantasy pharaohs. Continuous composition, no panels. Absolutely no text, no letters, no labels or UI. The game adds localized titles separately. High-quality raster art with realistic details.",
+    "originalPath": "exec-3418e31e-51bf-41d0-b641-815ce61327f2.png",
+    "path": "assets-src/references/egypt/targets/book-cover-v1.png",
+    "runtimePath": "public/assets/travel/egypt-book.webp",
+    "version": 1,
+    "aiGenerated": true,
+    "sha256": "598df5a5c0c761d94e3b1ff38c85a5c1cfaf3af9c24693e466db02a6cc8ffbce"
+  }
+}

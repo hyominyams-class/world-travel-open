@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "date": "2026-10-02",
+  "authorization": "User approved generating one large-pyramid candidate after a 30-credit proposal",
+  "authorizedCredits": 30,
+  "projectCap": 240,
+  "priorEgyptSpent": 180,
+  "reference": {
+    "aiGenerated": true,
+    "generator": "built-in imagegen",
+    "nativePath": "exec-8bc7ac8b-9ef8-4a7f-acf6-52c8ec387136.png",
+    "file": "assets-src/references/egypt/khufu-meshy-v1/reference-v1.png",
+    "sha256": "29ae43c7429f9a0815c7dee0ade27550ffa7e4c3f5db705bcda6e901d9b1eba6",
+    "transparentBackground": true,
+    "prompt": "Use case: product-mockup. Asset: one clean reference image for Meshy image-to-3D, of the present-day Great Pyramid of Khufu at Giza, not Khafre. The two attached real photographs inform ancient limestone masonry, weathering, stone color and scale, not their scene composition. Show ONE complete four-sided square-base pyramid only, in a clean three-quarter studio view with two adjacent sloping faces visible, seen from modestly above its base so the square footprint reads clearly. Present-day proportions: base roughly 230 m on each side, height roughly 139 m, height-to-base ratio 0.60. Broad, very gently truncated apex, NOT a needle point. All original smooth exterior casing is gone from this pyramid; no white cap. Hundreds of thin uneven horizontal courses of large aged limestone blocks, realistic shallow step relief and broken rounded stone edges, subtle broad weathering, irregular cream/sandy ochre/beige tones. Dense credible individual masonry with gaps, erosion, layered base courses, and fine stone roughness; avoid a perfectly smooth triangle, repetitive checkerboard texture, symmetric toy bricks, fantasy ruin or tiny low-poly miniature. Symmetric principal four faces and straight square footprint, with natural small-scale masonry irregularity. Flat base with no protruding ground plane or pedestal. The whole pyramid and all base corners must fit in frame with 8 percent clear margin. Neutral, soft even studio illumination from all sides, no strong cast shadows, no baked dramatic sun, no blue tint, no horizon. Transparent alpha background. No extra pyramid, Sphinx, buildings, landscape, scattered debris, sand platform, people, animals, roads, plants, text, labels, border or watermark. This is a generated isolated game-asset reference, not a measured archaeological scan.",
+    "inputs": [
+      "assets-src/references/egypt/scenery-v3/photos/giza-01.jpg",
+      "assets-src/references/egypt/scenery-v3/photos/giza-04.jpg"
+    ],
+    "photoLedger": "data/sources/egypt-scenery-photos-v3.json"
+  },
+  "generation": {
+    "taskLedger": "assets-src/meshy/giza-khufu-v1/task.json",
+    "requestLedger": "assets-src/meshy/giza-khufu-v1/request.json",
+    "resultLedger": "assets-src/meshy/giza-khufu-v1/result.json",
+    "status": "SUCCEEDED",
+    "task": "01a0f9ce-251b-71f0-b9ab-a006fe11e5d9",
+    "consumedCredits": 30
+  },
+  "status": "adopted after matching actual game views",
+  "projectSpentCredits": 210,
+  "projectRemainingCredits": 30,
+  "normalization": "reports/KHUFU_MESHY_NORMALIZATION.json",
+  "adoption": "assets-src/meshy/giza-khufu-v1/adoption.json",
+  "beforeViews": "output/playwright/egypt-upgrade-v3/khufu-meshy-before/",
+  "candidateViews": "output/playwright/egypt-upgrade-v3/khufu-meshy-candidate/",
+  "appliedViews": "output/playwright/egypt-upgrade-v3/khufu-meshy-applied/",
+  "assets": [
+    {
+      "file": "public/assets/egypt/giza.glb",
+      "bytes": 14422668,
+      "sha256": "f9b5b57a0782e74f7510a49f6019b7496ea95e4bb8d29283577de85f80858348"
+    },
+    {
+      "file": "public/assets/egypt/giza.json",
+      "bytes": 132744,
+      "sha256": "de0a3e04ae4b7701579e32ccbf134c1b5125dec794b250ee20956364f4304dd0"
+    },
+    {
+      "file": "public/assets/egypt/landmarks/khufu-meshy-v1.glb",
+      "bytes": 3859996,
+      "sha256": "74d6ef661c6854bfb867eb26743f98eaf09db2979d7629da42b87f14bf848f99"
+    }
+  ],
+  "comparison": "output/playwright/khufu-meshy-v1/comparison.html",
+  "verification": {
+    "testFiles": 78,
+    "tests": 523,
+    "build": "passed",
+    "glbErrors": 0,
+    "glbWarnings": 0,
+    "deployedSceneHashMatches": true,
+    "physicalTablet": "not measured",
+    "controls": "passed; native keyboard/touch/language/pause/reload",
+    "qaReport": "reports/KHUFU_MESHY_QA.json",
+    "performance": {
+      "meanFps": 29.989736845608864,
+      "p95FrameMs": 38.6,
+      "over100ms": 0,
+      "measurement": "Desktop Chromium standard 1440x900, 10s warmup + 45s native keyboard movement; physical tablet not measured",
+      "p95GoalPassed": false
+    }
+  }
+}

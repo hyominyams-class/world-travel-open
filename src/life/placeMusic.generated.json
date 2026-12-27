@@ -1,0 +1,107 @@
+{
+ "apartment": {
+  "id": "apartment",
+  "loopEnd": 39.4616,
+  "gain": 0.9
+ },
+ "cityhall": {
+  "id": "cityhall",
+  "loopEnd": 48.0008,
+  "gain": 1
+ },
+ "library": {
+  "id": "library",
+  "loopEnd": 45.0001,
+  "gain": 0.8
+ },
+ "convenience": {
+  "id": "convenience",
+  "loopEnd": 64.6059,
+  "gain": 1
+ },
+ "myeongdong": {
+  "id": "myeongdong",
+  "loopEnd": 62.0315,
+  "gain": 1
+ },
+ "cafe": {
+  "id": "cafe",
+  "loopEnd": 48.2734,
+  "gain": 0.9
+ },
+ "namsan": {
+  "id": "namsan",
+  "loopEnd": 71.0713,
+  "gain": 1
+ },
+ "observatory": {
+  "id": "observatory",
+  "loopEnd": 50.5168,
+  "gain": 1
+ },
+ "gangnam": {
+  "id": "gangnam",
+  "loopEnd": 48.0393,
+  "gain": 1
+ },
+ "sg_marina": {
+  "id": "sg_marina",
+  "loopEnd": 61.203,
+  "gain": 1
+ },
+ "sg_kampong": {
+  "id": "sg_kampong",
+  "loopEnd": 63.9998,
+  "gain": 1
+ },
+ "sg_rainforest": {
+  "id": "sg_rainforest",
+  "loopEnd": 74.2346,
+  "gain": 1
+ },
+ "eg_giza": {
+  "id": "eg_giza",
+  "loopEnd": 61.5385,
+  "gain": 1
+ },
+ "eg_siwa": {
+  "id": "eg_siwa",
+  "loopEnd": 66.6668,
+  "gain": 1
+ },
+ "eg_cairo": {
+  "id": "eg_cairo",
+  "loopEnd": 51.7672,
+  "gain": 1
+ },
+ "rw_kigali": {
+  "id": "rw_kigali",
+  "loopEnd": 42.0009,
+  "gain": 1
+ },
+ "rw_musanze": {
+  "id": "rw_musanze",
+  "loopEnd": 66.9686,
+  "gain": 1
+ },
+ "rw_kinigi": {
+  "id": "rw_kinigi",
+  "loopEnd": 52.5993,
+  "gain": 1
+ },
+ "ru_tiksi_town": {
+  "id": "ru_tiksi_town",
+  "loopEnd": 69.055,
+  "gain": 1
+ },
+ "ru_tiksi_station": {
+  "id": "ru_tiksi_station",
+  "loopEnd": 73.3406,
+  "gain": 0.9
+ },
+ "ru_tiksi_tundra": {
+  "id": "ru_tiksi_tundra",
+  "loopEnd": 65.7674,
+  "gain": 1
+ }
+}

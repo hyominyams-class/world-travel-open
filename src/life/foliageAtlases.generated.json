@@ -1,0 +1,34 @@
+{
+  "/assets/life/namsan-backdrop-v1/forest-wood.webp": {
+    "width": 2048,
+    "height": 2048,
+    "sourceSha256": "df16df64ec2cdae9b5d62a6f9938e717e0cf3bf63043a5e397592279af8bf311",
+    "ktx2": "/assets/map-render-v1/83ed25888f017026d3704b56176830cf32d862f02ce8d767630be345dbf731cf.ktx2",
+    "ktx2Sha256": "83ed25888f017026d3704b56176830cf32d862f02ce8d767630be345dbf731cf"
+  },
+  "/assets/life/namsan-backdrop-v1/forest-leaves.webp": {
+    "width": 2048,
+    "height": 2048,
+    "sourceSha256": "ecaacdc863c702c0dd05f5172c3f7f9ff882f5adf8f872a58f83fc8edc1117c7",
+    "ktx2": "/assets/map-render-v1/2f59d553b2fd6a81ecac26fdb0c7d725ed868afb1736eca11fd69a0fc5834e68.ktx2",
+    "ktx2Sha256": "2f59d553b2fd6a81ecac26fdb0c7d725ed868afb1736eca11fd69a0fc5834e68"
+  },
+  "/assets/new-map-nature-v1/rwanda-foliage.png": {
+    "width": 1254,
+    "height": 1254,
+    "sourceSha256": "b2ed5fa2fdce205948a92b858bbfd36725036a2301b3f8b526732b5f134a8b63",
+    "ktx2": "/assets/map-render-v1/0263dee0b0986c4db3a5df1310f73b60ea84b0cc869ce71983c6b121f2593c30.ktx2",
+    "ktx2Sha256": "0263dee0b0986c4db3a5df1310f73b60ea84b0cc869ce71983c6b121f2593c30",
+    "webp": "/assets/map-render-v1/713895a93854119bd2ddab1e971c147cd1752c04c99a5f42bb087c15bf8a0a4d.webp",
+    "webpSha256": "713895a93854119bd2ddab1e971c147cd1752c04c99a5f42bb087c15bf8a0a4d"
+  },
+  "/assets/new-map-nature-v1/tundra-foliage.png": {
+    "width": 1254,
+    "height": 1254,
+    "sourceSha256": "3d4342239bd6682c5f1f2f48be18486055133c942facf7c7dc43731564addb8c",
+    "ktx2": "/assets/map-render-v1/5e2b21c2fd56ec33a403d871d6886c1031e897c6db22846cb7c1f04b181d891c.ktx2",
+    "ktx2Sha256": "5e2b21c2fd56ec33a403d871d6886c1031e897c6db22846cb7c1f04b181d891c",
+    "webp": "/assets/map-render-v1/67001a46e0f1f3c7d5adf89f128e7a0836882b4551d28626f1753c6a6b942efd.webp",
+    "webpSha256": "67001a46e0f1f3c7d5adf89f128e7a0836882b4551d28626f1753c6a6b942efd"
+  }
+}

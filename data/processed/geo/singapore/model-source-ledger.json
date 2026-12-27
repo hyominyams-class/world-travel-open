@@ -1,0 +1,3546 @@
+{
+  "features": [
+    {
+      "id": "osm-way-44414530",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-46594815",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-46594816",
+      "heightSource": "type-default",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-46594819",
+      "heightSource": "building-levels",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-46594820",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-46594821",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-46594825",
+      "heightSource": "building-levels",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-46594826",
+      "heightSource": "type-default",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-46594832",
+      "heightSource": "type-default",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-46595384",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-46595385",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-46595390",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-46595394",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-46595395",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-46595418",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-46595597",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-47345002",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-47345003",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-47345004",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-47345005",
+      "heightSource": "building-levels",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-47345006",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-47345007",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-47345013",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-48178719",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-97582570",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-99348745",
+      "heightSource": "type-default",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-106193385",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-106193386",
+      "heightSource": "type-default",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-106193387",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-106193388",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-106193390",
+      "heightSource": "type-default",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-106193391",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-116800998",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-116801004",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-116801907",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-116905040",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-116905045",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-116905047",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-126012528",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-126012530",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-126012534",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-126012535",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-126012537",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-126012545",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-126012549",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-126012557",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-126012558",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-126012559",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-126012562",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-126012563",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-126012564",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-126012565",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-126012569",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-126012571",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-126012575",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-126012577",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-126012578",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-126012585",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-126012589",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-126012591",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-126012592",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-126012594",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-126012595",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-126012597",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-126012600",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-126012601",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-126012604",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-126015021",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-126015024",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-126015030",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-126015034",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-126015038",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-126015040",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-126015045",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-126015048",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-126015053",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-126015056",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-126015062",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-126514909",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-126514910",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-126514911",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-126514922",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-126514923",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-126514931",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-126514952",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-146335667",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-155980025",
+      "heightSource": "type-default",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-155987124",
+      "heightSource": "type-default",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-164881347",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-166311281",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-166311282",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-166311389",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-166311391",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-170960936",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-171999278",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-171999282",
+      "heightSource": "type-default",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-171999283",
+      "heightSource": "type-default",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-171999284",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-171999290",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-171999291",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-171999293",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-171999297",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-171999299",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-171999300",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-171999304",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-171999306",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-171999314",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-171999325",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-171999336",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-171999340",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-171999341",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-171999342",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172000299",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172000303",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172000305",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172000306",
+      "heightSource": "building-levels",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172000308",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172002558",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172002559",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172002560",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172002561",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172002784",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172013197",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172014438",
+      "heightSource": "type-default",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172014440",
+      "heightSource": "type-default",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172014442",
+      "heightSource": "type-default",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172263145",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172307471",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172307472",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172368145",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172373823",
+      "heightSource": "building-levels",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172471575",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172471576",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172482919",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775151",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775164",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775170",
+      "heightSource": "type-default",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775176",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775184",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775188",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775192",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775194",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775197",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775202",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775203",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775207",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775208",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775213",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775215",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775219",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775221",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775226",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775230",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775232",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775233",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775235",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775237",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775241",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775242",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775244",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775245",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775246",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775247",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775248",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775249",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775250",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775251",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775252",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775253",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775254",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775255",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775257",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775258",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775259",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775260",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775261",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775262",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775263",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775264",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775265",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775266",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775267",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775268",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775269",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775270",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775271",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775272",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775275",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775278",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775283",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775284",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775285",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775286",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775289",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775294",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775295",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775296",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775298",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775305",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775306",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775307",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775310",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775317",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775318",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775319",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775320",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775322",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775328",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775330",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775331",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775332",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775333",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775340",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775342",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775343",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775345",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775365",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775367",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775369",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172775372",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172915345",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172915346",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172915347",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172915350",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-172916311",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-173224132",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-182819156",
+      "heightSource": "type-default",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-182819162",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-184297025",
+      "heightSource": "type-default",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-188366224",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-188366225",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-188366227",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-188366233",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-188366237",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-188366238",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-191650145",
+      "heightSource": "building-levels",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-231917948",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-231917957",
+      "heightSource": "type-default",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-243427705",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-243427888",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-243430457",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-243430507",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-243430556",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-251796138",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-256153714",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-256163011",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-256163012",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-256275064",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-256275069",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-303311927",
+      "heightSource": "type-default",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-314352312",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-325793747",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-325793771",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-325895782",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-334127049",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-335167827",
+      "heightSource": "type-default",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-335574380",
+      "heightSource": "type-default",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-393090492",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-393092728",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-393100853",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-395113920",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-395907258",
+      "heightSource": "type-default",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-406900756",
+      "heightSource": "type-default",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-407705505",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-407705559",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-407926380",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-407926393",
+      "heightSource": "type-default",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-407951337",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-424896147",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-432515092",
+      "heightSource": "type-default",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-463857986",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-463857989",
+      "heightSource": "building-levels",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-466885625",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-474991675",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-474991676",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-474991677",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-474991678",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-515143394",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-560203760",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-620580651",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-679027932",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-679027933",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-679032154",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-679034072",
+      "heightSource": "type-default",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-679034073",
+      "heightSource": "type-default",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-679034074",
+      "heightSource": "type-default",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-692103122",
+      "heightSource": "type-default",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-694047464",
+      "heightSource": "type-default",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-699168479",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-699183715",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-739513983",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-742205653",
+      "heightSource": "type-default",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-743564832",
+      "heightSource": "type-default",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-764327106",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-821764692",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-827847308",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-827847309",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-827855854",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-852006883",
+      "heightSource": "type-default",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-939684168",
+      "heightSource": "building-levels",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-980460879",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-986973995",
+      "heightSource": "building-levels",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-986973996",
+      "heightSource": "type-default",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-987031386",
+      "heightSource": "building-levels",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-1035284763",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-1035318641",
+      "heightSource": "type-default",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-1075230984",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-1097416995",
+      "heightSource": "type-default",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-1149827304",
+      "heightSource": "type-default",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-1186148618",
+      "heightSource": "type-default",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-1201220123",
+      "heightSource": "type-default",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-1492514975",
+      "heightSource": "type-default",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-1511182439",
+      "heightSource": "type-default",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-relation-2298319",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-relation-3899820",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-relation-4039936",
+      "heightSource": "type-default",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-relation-6730642",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-relation-9964358",
+      "heightSource": "tag-height",
+      "zone": "marina"
+    },
+    {
+      "id": "osm-way-47134068",
+      "heightSource": "building-levels",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-47134077",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-47134210",
+      "heightSource": "building-levels",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-47134224",
+      "heightSource": "building-levels",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-155990073",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-155990585",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-164164897",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-164164901",
+      "heightSource": "building-levels",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-164882623",
+      "heightSource": "building-levels",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-172364977",
+      "heightSource": "building-levels",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-173394787",
+      "heightSource": "building-levels",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-174281670",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-174281676",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-174281681",
+      "heightSource": "building-levels",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190944908",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190944909",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190944919",
+      "heightSource": "building-levels",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190944927",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190944930",
+      "heightSource": "building-levels",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190944932",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190944933",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190944934",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190944935",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190944936",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190944939",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190944940",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190944941",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190944947",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190944971",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190944972",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190944973",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190944974",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190944981",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190944983",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190944984",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190944988",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190944989",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190944990",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190944991",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190944993",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190944994",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190944996",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190944997",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190944998",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190944999",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945000",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945001",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945002",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945005",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945006",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945007",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945008",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945009",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945010",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945011",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945012",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945013",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945014",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945018",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945019",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945020",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945021",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945022",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945023",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945024",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945025",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945029",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945030",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945031",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945035",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945036",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945041",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945042",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945043",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945044",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945047",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945049",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945053",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945054",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945055",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945056",
+      "heightSource": "tag-height",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945057",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945058",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945059",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945063",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945064",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945069",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945073",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945078",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945079",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945083",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945084",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945085",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945086",
+      "heightSource": "building-levels",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945087",
+      "heightSource": "building-levels",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945088",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945093",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945094",
+      "heightSource": "building-levels",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945095",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945100",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945101",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945102",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945103",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945104",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945105",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945109",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945110",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945111",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945112",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945113",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945118",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945119",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945120",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945125",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945126",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945127",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945128",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945129",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945130",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945131",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945132",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945133",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945142",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945143",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945144",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945152",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945155",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945157",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945162",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945175",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945178",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945181",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945183",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945186",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945187",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945188",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945190",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945198",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945206",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945208",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945214",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945224",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945227",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945230",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945232",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945235",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945237",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945240",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945243",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945255",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945257",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945260",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945266",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945268",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945279",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945282",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945284",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945336",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945341",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945343",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945345",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945347",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945349",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945351",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945353",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945368",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945370",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945372",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945390",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945393",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945395",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945409",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945410",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945418",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945419",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945427",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945428",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945429",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945430",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945431",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945432",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945433",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945442",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945448",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945452",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945458",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945462",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945468",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945471",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945486",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945490",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945491",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945492",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945493",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945494",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945495",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945500",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945504",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945508",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945511",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945514",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945517",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945521",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945522",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945523",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945524",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945526",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945529",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945537",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945541",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945542",
+      "heightSource": "building-levels",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945543",
+      "heightSource": "building-levels",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945544",
+      "heightSource": "building-levels",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945545",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945547",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945548",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945549",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945550",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945551",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945555",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945556",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945557",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945558",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945559",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945560",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945564",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945565",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945566",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945567",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945571",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945572",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945573",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945574",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945575",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945576",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945577",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945578",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945579",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945580",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945581",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945585",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945586",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945587",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945588",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945589",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945590",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945591",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945592",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945593",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945594",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945595",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945599",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945600",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945601",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945602",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945603",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945604",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945605",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945606",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945607",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945608",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945611",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945612",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945613",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945614",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945615",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945616",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945617",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945618",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945619",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945620",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945621",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945624",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945625",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945626",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945627",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945628",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945629",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945630",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945631",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945633",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945634",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945635",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945636",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945638",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945639",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945640",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945641",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945642",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945643",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945644",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945647",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945648",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945650",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945652",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945653",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945654",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945656",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945657",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945658",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945659",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945661",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945662",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945663",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945664",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945665",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945666",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945667",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945668",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945669",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945670",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945671",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945672",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945673",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945674",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945675",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945678",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945679",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945680",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945681",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945682",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945683",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945684",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945685",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945686",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945687",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945689",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945690",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945691",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945692",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945696",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945700",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945703",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945707",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945710",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945711",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945712",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945713",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945714",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945717",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945720",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945723",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945726",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945731",
+      "heightSource": "building-levels",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945737",
+      "heightSource": "building-levels",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945740",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945742",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945743",
+      "heightSource": "tag-height",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945744",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945745",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945746",
+      "heightSource": "building-levels",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945747",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945748",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945749",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945751",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945752",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945755",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945757",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945759",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-190945760",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-191009812",
+      "heightSource": "building-levels",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-191009813",
+      "heightSource": "building-levels",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-191010555",
+      "heightSource": "building-levels",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-191010556",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-191010560",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-254815861",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-425037846",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-427139378",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-441384916",
+      "heightSource": "building-levels",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-531916524",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-541915473",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-560240322",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-560240330",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-560274700",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-672231342",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-688890778",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-736992406",
+      "heightSource": "building-levels",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-1077992827",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-1077992845",
+      "heightSource": "building-levels",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-1077992846",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-1078243382",
+      "heightSource": "building-levels",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-1078243385",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-1082307414",
+      "heightSource": "building-levels",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-1165450372",
+      "heightSource": "tag-height",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-1260685432",
+      "heightSource": "building-levels",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-1260685433",
+      "heightSource": "building-levels",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-way-1260685436",
+      "heightSource": "building-levels",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-relation-2576324",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-relation-2576325",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    },
+    {
+      "id": "osm-relation-17333823",
+      "heightSource": "type-default",
+      "zone": "kampong"
+    }
+  ],
+  "foreground": "authored compressed interpretation; not a measured copy",
+  "sources": "OSM cached raw data plus photo ledger"
+}

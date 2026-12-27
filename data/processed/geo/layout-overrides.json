@@ -1,0 +1,5 @@
+{
+  "schemaVersion": 1,
+  "status": "no-data-pipeline layout overrides",
+  "note": "This pipeline preserves source geometry. Gameplay edits, exclusions, shelters, and accessible route changes are owned by the world/layout pass and must be recorded here as separate source-to-game mappings."
+}

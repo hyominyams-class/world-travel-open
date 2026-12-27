@@ -1,0 +1,29 @@
+{
+  "osmId": "osm-way-4420397",
+  "centre": [
+    -90.01249694824219,
+    0,
+    -308.46148681640625
+  ],
+  "dimensions": [
+    228.0570068359375,
+    138.8000030517578,
+    231.33900451660156
+  ],
+  "baseAlignedAngle": 3.140442418484284,
+  "minimumBlender": [
+    -204.04202270507812,
+    192.7908477783203,
+    0.0
+  ],
+  "maximumBlender": [
+    24.01703643798828,
+    424.1321105957031,
+    138.79998779296875
+  ],
+  "triangles": 62155,
+  "source": "assets-src/meshy/giza-khufu-v1/model.glb",
+  "normalized": "assets-src/blender/egypt/khufu-meshy-v1/khufu-meshy-v1.glb",
+  "mainCharacterOrRoutesChanged": false,
+  "sourceTextureResolution": "4k"
+}

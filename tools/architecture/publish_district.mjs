@@ -1,0 +1,12 @@
+import fs from 'node:fs/promises';import crypto from 'node:crypto';import assert from 'node:assert/strict';import validator from 'gltf-validator';
+const root='output/architecture-b4',list=JSON.parse(await fs.readFile(root+'/buildings.json')).buildings,records=[];
+const files=[...['cityhall','apartment','myeongdong'].map(p=>`${root}/${p}-context.glb`),...['civic-curve','residential-prototype','myeongdong-three-shops'].map(p=>`${root}/${p}.glb`),...list.map(b=>`output/architecture-quality-v1/candidates/${b.id}-office.glb`)];
+for(const source of files){const bytes=await fs.readFile(source),v=await validator.validateBytes(bytes,{maxIssues:100});assert.equal(v.issues.numErrors,0,source+JSON.stringify(v.issues.messages.filter(m=>m.severity===0)));const sha=crypto.createHash('sha256').update(bytes).digest('hex'),name=source.split('/').pop().replace('.glb','')+'-'+sha.slice(0,12)+'.glb';records.push({source,url:'/assets/life/architecture/'+name,bytes:bytes.length,sha256:sha,validation:v.issues});}
+for(const b of list){const j=JSON.parse(await fs.readFile(`output/architecture-quality-v1/candidates/${b.id}-office.json`)),base=j.windows.filter(w=>w.lod===0).map(({lod,...w})=>w);for(const level of [1,2])assert.deepEqual(j.windows.filter(w=>w.lod===level).map(({lod,...w})=>w),base);b.verifiedWindowCount=base.length;}
+for(const r of records)await fs.copyFile(r.source,'public'+r.url);
+const lookup=s=>records.find(r=>r.source.endsWith('/'+s+'.glb')).url;
+for(const place of ['cityhall','apartment','myeongdong']){const path=`public/assets/life/${place}.json`,meta=JSON.parse(await fs.readFile(`${root}/restore/${path}`));meta.glb=lookup(place+'-context');meta.architectureAssets??=[];
+ if(place==='cityhall')meta.architectureAssets.push(...list.map(b=>({id:b.id,url:lookup(b.id+'-office'),bounds:b.boundsXZ,lodDistances:[25,140]})),{id:'new-hall-curve',static:true,url:lookup('civic-curve'),bounds:[-4,90,-68,-10],lodDistances:[25,140]});
+ else meta.architectureAssets.push({id:place==='apartment'?'authored-residence-0':'east-shop-5-7',static:true,url:lookup(place==='apartment'?'residential-prototype':'myeongdong-three-shops'),bounds:place==='apartment'?[-14.5,-5.5,-26,-18]:[4.5,6,6,22],lodDistances:[25,140]});
+ await fs.writeFile(path,JSON.stringify(meta,null,2)+'\n');}
+await fs.writeFile(root+'/deployed.json',JSON.stringify({records,buildings:list},null,2)+'\n');console.log(records.map(r=>({source:r.source,errors:r.validation.numErrors,warnings:r.validation.numWarnings,mb:(r.bytes/1e6).toFixed(1)})));

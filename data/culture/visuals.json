@@ -1,0 +1,12 @@
+{
+ "food": {
+  "kr_bun":"bungeoppang", "kr_broth":"broth", "kr_hotteok":"kr_hotteok", "kr_roll":"kr_gimbap", "kr_omija":"kr_omija",
+  "sg_milk":"bandung", "sg_puff":"curry", "sg_kaya":"sg_kaya", "sg_chicken":"sg_chicken", "sg_laksa":"sg_laksa",
+  "eg_dates":"eg_dates", "eg_ful":"eg_ful", "eg_bread":"eg_baladi", "eg_fritter":"eg_taameya", "eg_koshary":"eg_koshary",
+  "rw_tuber":"rw_potato_beans", "rw_leaves":"rw_isombe", "rw_ugali":"rw_ugali", "rw_coffee":"rw_coffee","rw_tea":"rw_tea",
+  "ru_soup":"ru_fish_soup", "ru_cream":"ru_cream", "ru_pancake":"ru_oladi", "ru_salamaat":"ru_salamaat", "ru_berries":"ru_berries"
+ },
+ "diagrams":["ondol","hangang","ridges","barrage","water","nile","roof","pattern","basket","stilts","season","ground"],
+ "exhibits":{"rw_harvest":"basket","ru_shelter":"stilts"},
+ "reading":["rw_memory"]
+}

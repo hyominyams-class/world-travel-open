@@ -1,0 +1,27 @@
+{
+  "assetId": "Rock024",
+  "provider": "ambientCG",
+  "sourcePage": "https://ambientcg.com/view?id=Rock024",
+  "sourceArchive": "https://ambientcg.com/get?file=Rock024_1K-JPG.zip",
+  "license": "CC0-1.0",
+  "licensePage": "https://docs.ambientcg.com/license/",
+  "retrievedAt": "2026-09-12T06:00:14.602994+00:00",
+  "maps": [
+    {
+      "path": "assets-src/textures/cc0/scenery-kit-v1/Rock024_1K-JPG_Color.jpg",
+      "sha256": "e07e1d804c6851cc84d5e74e0ad3f46bd68f087e1676a2b1cbdaf7882f8148b1",
+      "bytes": 1418625
+    },
+    {
+      "path": "assets-src/textures/cc0/scenery-kit-v1/Rock024_1K-JPG_NormalGL.jpg",
+      "sha256": "b6d664ca3c1ca9dee103659d7410f9483d2db90414c28e66029945cddb3a5e92",
+      "bytes": 2145050
+    },
+    {
+      "path": "assets-src/textures/cc0/scenery-kit-v1/Rock024_1K-JPG_Roughness.jpg",
+      "sha256": "2d1294af9e95608d285c35ff2fbd05d9e114532fc2bc05e98443d579aebcb169",
+      "bytes": 521151
+    }
+  ],
+  "usage": "Surface maps on project-authored landscape rocks; not a scan of the delivered shapes"
+}

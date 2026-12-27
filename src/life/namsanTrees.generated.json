@@ -1,0 +1,366 @@
+[
+  {
+    "asset": "fan-leaf-tree",
+    "x": 8.8264,
+    "z": 111,
+    "scale": 1.6953,
+    "yaw": 0.0,
+    "radius": 140,
+    "collider": {
+      "width": 0.5,
+      "depth": 0.5
+    },
+    "y": 37.3109
+  },
+  {
+    "asset": "multi-stem-tree",
+    "x": 7.3275,
+    "z": 123,
+    "scale": 1.5115,
+    "yaw": 2.399,
+    "radius": 140,
+    "collider": {
+      "width": 0.5,
+      "depth": 0.5
+    },
+    "y": 38.455
+  },
+  {
+    "asset": "fan-leaf-tree",
+    "x": 6.4208,
+    "z": 136,
+    "scale": 1.3891,
+    "yaw": 4.798,
+    "radius": 140,
+    "collider": {
+      "width": 0.5,
+      "depth": 0.5
+    },
+    "y": 39.69
+  },
+  {
+    "asset": "fan-leaf-tree",
+    "x": 5.5838,
+    "z": 150,
+    "scale": 1.4791,
+    "yaw": 0.9138,
+    "radius": 140,
+    "collider": {
+      "width": 0.5,
+      "depth": 0.5
+    },
+    "y": 41.02
+  },
+  {
+    "asset": "multi-stem-tree",
+    "x": 4.0933,
+    "z": 166,
+    "scale": 1.5293,
+    "yaw": 3.3128,
+    "radius": 140,
+    "collider": {
+      "width": 0.5,
+      "depth": 0.5
+    },
+    "y": 42.54
+  },
+  {
+    "asset": "fan-leaf-tree",
+    "x": 3.9571,
+    "z": 183,
+    "scale": 1.4257,
+    "yaw": 5.7118,
+    "radius": 140,
+    "collider": {
+      "width": 0.5,
+      "depth": 0.5
+    },
+    "y": 44.155
+  },
+  {
+    "asset": "fan-leaf-tree",
+    "x": 5.7466,
+    "z": 201,
+    "scale": 1.3648,
+    "yaw": 1.8276,
+    "radius": 140,
+    "collider": {
+      "width": 0.5,
+      "depth": 0.5
+    },
+    "y": 45.865
+  },
+  {
+    "asset": "multi-stem-tree",
+    "x": 5.2539,
+    "z": 216,
+    "scale": 1.9462,
+    "yaw": 4.2266,
+    "radius": 140,
+    "collider": {
+      "width": 0.5,
+      "depth": 0.5
+    },
+    "y": 47.29
+  },
+  {
+    "asset": "fan-leaf-tree",
+    "x": 24.7385,
+    "z": 111,
+    "scale": 1.6572,
+    "yaw": 0.3424,
+    "radius": 140,
+    "collider": {
+      "width": 0.5,
+      "depth": 0.5
+    },
+    "y": 37.3085
+  },
+  {
+    "asset": "fan-leaf-tree",
+    "x": 21.85,
+    "z": 123,
+    "scale": 1.4663,
+    "yaw": 2.7414,
+    "radius": 140,
+    "collider": {
+      "width": 0.5,
+      "depth": 0.5
+    },
+    "y": 38.455
+  },
+  {
+    "asset": "multi-stem-tree",
+    "x": 20.9072,
+    "z": 136,
+    "scale": 1.4438,
+    "yaw": 5.1404,
+    "radius": 140,
+    "collider": {
+      "width": 0.5,
+      "depth": 0.5
+    },
+    "y": 39.69
+  },
+  {
+    "asset": "fan-leaf-tree",
+    "x": 19.7527,
+    "z": 150,
+    "scale": 1.5413,
+    "yaw": 1.2563,
+    "radius": 140,
+    "collider": {
+      "width": 0.5,
+      "depth": 0.5
+    },
+    "y": 41.02
+  },
+  {
+    "asset": "fan-leaf-tree",
+    "x": 19.5577,
+    "z": 166,
+    "scale": 1.666,
+    "yaw": 3.6553,
+    "radius": 140,
+    "collider": {
+      "width": 0.5,
+      "depth": 0.5
+    },
+    "y": 42.54
+  },
+  {
+    "asset": "multi-stem-tree",
+    "x": 20.2129,
+    "z": 183,
+    "scale": 1.7591,
+    "yaw": 6.0543,
+    "radius": 140,
+    "collider": {
+      "width": 0.5,
+      "depth": 0.5
+    },
+    "y": 44.155
+  },
+  {
+    "asset": "fan-leaf-tree",
+    "x": 18.5482,
+    "z": 201,
+    "scale": 1.5897,
+    "yaw": 2.1701,
+    "radius": 140,
+    "collider": {
+      "width": 0.5,
+      "depth": 0.5
+    },
+    "y": 45.865
+  },
+  {
+    "asset": "fan-leaf-tree",
+    "x": 18.6238,
+    "z": 216,
+    "scale": 1.4215,
+    "yaw": 4.5691,
+    "radius": 140,
+    "collider": {
+      "width": 0.5,
+      "depth": 0.5
+    },
+    "y": 47.29
+  },
+  {
+    "asset": "multi-stem-tree",
+    "x": -18,
+    "z": 157,
+    "scale": 1.7039,
+    "yaw": 0.6849,
+    "radius": 140,
+    "collider": {
+      "width": 0.5,
+      "depth": 0.5
+    },
+    "y": 41.685
+  },
+  {
+    "asset": "fan-leaf-tree",
+    "x": 31,
+    "z": 158,
+    "scale": 1.5044,
+    "yaw": 3.0839,
+    "radius": 140,
+    "collider": {
+      "width": 0.5,
+      "depth": 0.5
+    },
+    "y": 41.78
+  },
+  {
+    "asset": "fan-leaf-tree",
+    "x": -27,
+    "z": 179,
+    "scale": 1.9115,
+    "yaw": 5.4829,
+    "radius": 140,
+    "collider": {
+      "width": 0.5,
+      "depth": 0.5
+    },
+    "y": 43.775
+  },
+  {
+    "asset": "multi-stem-tree",
+    "x": 34,
+    "z": 190,
+    "scale": 2.1278,
+    "yaw": 1.5987,
+    "radius": 140,
+    "collider": {
+      "width": 0.5,
+      "depth": 0.5
+    },
+    "y": 44.82
+  },
+  {
+    "asset": "fan-leaf-tree",
+    "x": -24,
+    "z": 210,
+    "scale": 1.8092,
+    "yaw": 3.9977,
+    "radius": 140,
+    "collider": {
+      "width": 0.5,
+      "depth": 0.5
+    },
+    "y": 46.72
+  },
+  {
+    "asset": "fan-leaf-tree",
+    "x": 33,
+    "z": 215,
+    "scale": 1.8076,
+    "yaw": 0.1135,
+    "radius": 140,
+    "collider": {
+      "width": 0.5,
+      "depth": 0.5
+    },
+    "y": 47.195
+  },
+  {
+    "asset": "multi-stem-tree",
+    "x": -38,
+    "z": 136,
+    "scale": 1.8787,
+    "yaw": 2.5125,
+    "radius": 140,
+    "collider": {
+      "width": 0.5,
+      "depth": 0.5
+    },
+    "y": 39.69
+  },
+  {
+    "asset": "fan-leaf-tree",
+    "x": 42,
+    "z": 144,
+    "scale": 1.782,
+    "yaw": 4.9115,
+    "radius": 140,
+    "collider": {
+      "width": 0.5,
+      "depth": 0.5
+    },
+    "y": 40.4493
+  },
+  {
+    "asset": "fan-leaf-tree",
+    "x": -40,
+    "z": 181,
+    "scale": 1.9337,
+    "yaw": 1.0273,
+    "radius": 140,
+    "collider": {
+      "width": 0.5,
+      "depth": 0.5
+    },
+    "y": 43.9609
+  },
+  {
+    "asset": "multi-stem-tree",
+    "x": 45,
+    "z": 208,
+    "scale": 1.9723,
+    "yaw": 3.4263,
+    "radius": 140,
+    "collider": {
+      "width": 0.5,
+      "depth": 0.5
+    },
+    "y": 46.5482
+  },
+  {
+    "asset": "fan-leaf-tree",
+    "x": -22,
+    "z": 232,
+    "scale": 1.6219,
+    "yaw": 5.8253,
+    "radius": 140,
+    "collider": {
+      "width": 0.5,
+      "depth": 0.5
+    },
+    "y": 49.1059
+  },
+  {
+    "asset": "fan-leaf-tree",
+    "x": 25,
+    "z": 235,
+    "scale": 1.994,
+    "yaw": 1.9411,
+    "radius": 140,
+    "collider": {
+      "width": 0.5,
+      "depth": 0.5
+    },
+    "y": 48.7373
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "generated": "2026-12-15",
+  "mode": "Built-in ImageGen",
+  "source": "atlas.png",
+  "prompt": "prompt.txt",
+  "layout": [
+    "coat",
+    "ru_coat",
+    "eg_prepare",
+    "rw_layer"
+  ],
+  "modeling": "Blender 5.2.1 LTS",
+  "script": "tools/blender/build_wardrobe.py",
+  "hand": "CC0 MakeHuman. See public/assets/travel/hands/ATTRIBUTION.md",
+  "sha256": {
+    "data/sources/wardrobe-v1/atlas.png": "a690a3d7350c7b94f27862944e7923be3ecaba63778d0537989b90d6c8a5c88e",
+    "public/assets/travel/hands/open-hand-r-v1.glb": "1ba89a2d2d61a803c88e3d713befc52efe41bee29aaae5839ef2722618c654d8",
+    "public/assets/travel/wardrobe/grip-v1.glb": "fa71d64269953c182a776a59b4d8018a38848caa3291639dc6d687fdf9924191",
+    "public/assets/travel/wardrobe/layers-v1.glb": "51fc3c0083d274ba154280098b712d8f05e877bc7ac2b2eb09a9f3f2ef42bd09"
+  }
+}

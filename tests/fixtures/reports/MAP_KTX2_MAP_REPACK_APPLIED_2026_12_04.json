@@ -1,0 +1,201 @@
+{
+  "scope": "Applied lossless repacks verified against the local production R2 package and native browser loads.",
+  "buildId": {
+    "assets": "3baf0abad0fe532abb859cb1ca79c234a3d6224da9104a24e9273d340530c06a",
+    "index": "5a9dc3b2462cc76dba2b6ca3adef08372e4eaef5b273abd851a2024ea278322d"
+  },
+  "maps": [
+    {
+      "place": "myeongdong",
+      "sourceModel": "/assets/map-render-v1/life-myeongdong-ktx2-8d4aaa2dafb1.glb",
+      "newModel": "/assets/map-render-v1/life-myeongdong-ktx2-025722be8722.glb",
+      "modelSha256": "025722be87227afdeb1155f4ecfbc265628d59bf93b5c485548e36f9c605b42a",
+      "textures": [
+        {
+          "oldTexture": "/assets/map-render-v1/914da61ae24f9be17b4b643c70c44edb6bda599ba5d17b52d14b2c60a687f611.ktx2",
+          "newTexture": "/assets/map-render-v1/811696e8275ba3a381baf368ee77ab92fcb124692364b262876662cf968bec1b.ktx2",
+          "sha256": "811696e8275ba3a381baf368ee77ab92fcb124692364b262876662cf968bec1b",
+          "savedBytes": 53431
+        },
+        {
+          "oldTexture": "/assets/map-render-v1/4024e4b16ead9348437222fea6f2ced693e05103def0323604e4153bcd1bdfbc.ktx2",
+          "newTexture": "/assets/map-render-v1/56c6265a088117aa53ec2e6e97a72162516d04788b309260ede2a402b87df42d.ktx2",
+          "sha256": "56c6265a088117aa53ec2e6e97a72162516d04788b309260ede2a402b87df42d",
+          "savedBytes": 57948
+        },
+        {
+          "oldTexture": "/assets/map-render-v1/2a836af6c8af5ff91a651d1b9dcbc981d864f2bcd38a1d2dccb0f1d91146c79b.ktx2",
+          "newTexture": "/assets/map-render-v1/3dc08dd933457da3ddee30bdff1ad8915d6626ecb6d4e3b29a8516afff693b72.ktx2",
+          "sha256": "3dc08dd933457da3ddee30bdff1ad8915d6626ecb6d4e3b29a8516afff693b72",
+          "savedBytes": 47734
+        },
+        {
+          "oldTexture": "/assets/map-render-v1/af06ac80db69b016914ef4584cd39c1ef1721a4ad52d53bfb3273b95197f03aa.ktx2",
+          "newTexture": "/assets/map-render-v1/33ca42b79a5bfbb536c0a718f89741fc018a01e15583b640d6b089f18ba20ede.ktx2",
+          "sha256": "33ca42b79a5bfbb536c0a718f89741fc018a01e15583b640d6b089f18ba20ede",
+          "savedBytes": 67145
+        },
+        {
+          "oldTexture": "/assets/map-render-v1/8dffa53bb3966711b03c37c1a0c24a87a7acef5e5ab6b5a08121f65da834aeda.ktx2",
+          "newTexture": "/assets/map-render-v1/325f30815e384f3631b3552d65601c306f46a0b0cddbc063c62bf371699b57d0.ktx2",
+          "sha256": "325f30815e384f3631b3552d65601c306f46a0b0cddbc063c62bf371699b57d0",
+          "savedBytes": 38068
+        },
+        {
+          "oldTexture": "/assets/map-render-v1/220e44bc494ced5a4e1f26a1606169e33b3c6d9b9b4d8e5be995e7f109377de5.ktx2",
+          "newTexture": "/assets/map-render-v1/46278b01665d38c6c1ee762d4b4933d13442b32a91f1c5206322bdb55f858565.ktx2",
+          "sha256": "46278b01665d38c6c1ee762d4b4933d13442b32a91f1c5206322bdb55f858565",
+          "savedBytes": 62503
+        }
+      ]
+    },
+    {
+      "place": "sg_rainforest",
+      "sourceModel": "/assets/map-render-v1/singapore-rainforest-ktx2-ce6844b1f1b2.glb",
+      "newModel": "/assets/map-render-v1/singapore-rainforest-ktx2-ca17f9844d99.glb",
+      "modelSha256": "ca17f9844d992a5d4283715186ccef40d6bb067136931cabbaf6131e0fc3b0cf",
+      "textures": [
+        {
+          "oldTexture": "/assets/map-render-v1/7d91ebbdd0c8da718c18681b7a571547e60ea69245ab4c2bc3004d75d988e1fc.ktx2",
+          "newTexture": "/assets/map-render-v1/89871465431e8fe07556283330680f91f84386f9a9eefd8c1d88619b52a2580c.ktx2",
+          "sha256": "89871465431e8fe07556283330680f91f84386f9a9eefd8c1d88619b52a2580c",
+          "savedBytes": 83874
+        },
+        {
+          "oldTexture": "/assets/map-render-v1/0d1c89293134eff89cf1983290c8c245dc04de82bba8b6f03551104f4a275a15.ktx2",
+          "newTexture": "/assets/map-render-v1/dcde0ab649f0ce9f871f33266cf11b54f7ed98519a32ca9ee29ee0e2817bb324.ktx2",
+          "sha256": "dcde0ab649f0ce9f871f33266cf11b54f7ed98519a32ca9ee29ee0e2817bb324",
+          "savedBytes": 62386
+        },
+        {
+          "oldTexture": "/assets/map-render-v1/5e94bf83454e80c24e5a42d550377c15391deec684ac814a3dc826eabe0bfaaf.ktx2",
+          "newTexture": "/assets/map-render-v1/030f52ad4197ec58925ba9c518e16014a5823942732c2b6462f416ae7c5d2ba5.ktx2",
+          "sha256": "030f52ad4197ec58925ba9c518e16014a5823942732c2b6462f416ae7c5d2ba5",
+          "savedBytes": 64725
+        },
+        {
+          "oldTexture": "/assets/map-render-v1/5bbcdedee06388b1a207ea27c1f59c13ca75e4b42274b140078ed5535c703546.ktx2",
+          "newTexture": "/assets/map-render-v1/f0db87cca1efd00d4296a941119ec27a56e2161ad5ed28edc2378063c5cbaa67.ktx2",
+          "sha256": "f0db87cca1efd00d4296a941119ec27a56e2161ad5ed28edc2378063c5cbaa67",
+          "savedBytes": 58309
+        },
+        {
+          "oldTexture": "/assets/map-render-v1/97a309e161b5ab3f1ee395a5cb7d0a1aa5e4a9c6a54972f594f9fab346053e19.ktx2",
+          "newTexture": "/assets/map-render-v1/d6a7d33d8f867662c541a5b8922da4d99221c7568a43586e5194b0e18266c542.ktx2",
+          "sha256": "d6a7d33d8f867662c541a5b8922da4d99221c7568a43586e5194b0e18266c542",
+          "savedBytes": 63781
+        }
+      ]
+    },
+    {
+      "place": "eg_giza",
+      "sourceModel": "/assets/map-render-v1/egypt-giza-ktx2-6dd05b662ac6.glb",
+      "newModel": "/assets/map-render-v1/egypt-giza-ktx2-c310881a603f.glb",
+      "modelSha256": "c310881a603fc7a1d3cdf39d3ae3444dfccf0970aa0b7556f3ae77160728383b",
+      "textures": [
+        {
+          "oldTexture": "/assets/map-render-v1/526124a6f6cb907192d81058b414f3423121510133d6b8c2b3d467bf781525cf.ktx2",
+          "newTexture": "/assets/map-render-v1/d7df09b2ef9a7c76e78cecf770c33c24d0f93a298ff672c8ad5a4808b0bd3b71.ktx2",
+          "sha256": "d7df09b2ef9a7c76e78cecf770c33c24d0f93a298ff672c8ad5a4808b0bd3b71",
+          "savedBytes": 33356
+        },
+        {
+          "oldTexture": "/assets/map-render-v1/e796d41673ec6abb529f7455615b7811ce5ae0780b7c54a9eb28997eb3cd0dd0.ktx2",
+          "newTexture": "/assets/map-render-v1/fefbe04ac8cd610d0f7f9ba1744c68689e289f9df4e994b720f012a5402315ea.ktx2",
+          "sha256": "fefbe04ac8cd610d0f7f9ba1744c68689e289f9df4e994b720f012a5402315ea",
+          "savedBytes": 31730
+        },
+        {
+          "oldTexture": "/assets/map-render-v1/99e8f00aec522c885035e683705a641a1e1fd99e19add5b915981d8a7f987631.ktx2",
+          "newTexture": "/assets/map-render-v1/8820ff95e2375d79422081e2c966d1a1c2acd9064f86ab9a8acd7db4dd2e9843.ktx2",
+          "sha256": "8820ff95e2375d79422081e2c966d1a1c2acd9064f86ab9a8acd7db4dd2e9843",
+          "savedBytes": 79355
+        },
+        {
+          "oldTexture": "/assets/map-render-v1/00eadf45a1dc9b10501a8c24565d3508b62f71983dc06202ffa34a9a106c755e.ktx2",
+          "newTexture": "/assets/map-render-v1/82ff9c9741811ca6c8018b7609e51217e9be6bd2c92490119fb1928adc2bacef.ktx2",
+          "sha256": "82ff9c9741811ca6c8018b7609e51217e9be6bd2c92490119fb1928adc2bacef",
+          "savedBytes": 50215
+        },
+        {
+          "oldTexture": "/assets/map-render-v1/5f29ead6fa080a18b8bfba633d72f0c8ebdbc8c9978244776c1654818a2685c7.ktx2",
+          "newTexture": "/assets/map-render-v1/07d60a47cadf0ec3f5f3528191c1350e8daf0e1ad9e1a7e414f6da6356328398.ktx2",
+          "sha256": "07d60a47cadf0ec3f5f3528191c1350e8daf0e1ad9e1a7e414f6da6356328398",
+          "savedBytes": 56632
+        },
+        {
+          "oldTexture": "/assets/map-render-v1/cdd14a470c8aa7afcdfb23b648205b2c2adccec830e3036318425db5e166279a.ktx2",
+          "newTexture": "/assets/map-render-v1/0068ac4a6036b15ffe5865840f63c99266bb78553022da55e296129371c4e623.ktx2",
+          "sha256": "0068ac4a6036b15ffe5865840f63c99266bb78553022da55e296129371c4e623",
+          "savedBytes": 31031
+        },
+        {
+          "oldTexture": "/assets/map-render-v1/3f3c14523ad855a749a51aaa49010a1fc676470b4cdca2b11391bb91b02f385c.ktx2",
+          "newTexture": "/assets/map-render-v1/c924d5fbc22508f6cf522f15ab74fa8aa5f47c7eede65258b961ed28ac4f5ebe.ktx2",
+          "sha256": "c924d5fbc22508f6cf522f15ab74fa8aa5f47c7eede65258b961ed28ac4f5ebe",
+          "savedBytes": 42230
+        },
+        {
+          "oldTexture": "/assets/map-render-v1/028b342198c735b46283decea8ac7eb1a9dff0b242ce11633d82b0a0ce19cb9b.ktx2",
+          "newTexture": "/assets/map-render-v1/179dd942452ace78184e0cdc98db46507925b01a1192345ea8faa5ce4790c34d.ktx2",
+          "sha256": "179dd942452ace78184e0cdc98db46507925b01a1192345ea8faa5ce4790c34d",
+          "savedBytes": 53353
+        },
+        {
+          "oldTexture": "/assets/map-render-v1/6d47a03a3a59eceefc835943b69bbdf3622f0be7a77fdee65e5e54a2e501152a.ktx2",
+          "newTexture": "/assets/map-render-v1/dcb1596c84969f93f325557f390c78fd4392bc5c76236f30567b247bda81947a.ktx2",
+          "sha256": "dcb1596c84969f93f325557f390c78fd4392bc5c76236f30567b247bda81947a",
+          "savedBytes": 37676
+        },
+        {
+          "oldTexture": "/assets/map-render-v1/51d36a7b0c4a8e4e2e1c6b047136f46799cfc883e1d5230cbb7ba77c1410416a.ktx2",
+          "newTexture": "/assets/map-render-v1/9d2342e2cbb9bfd73b7d79b19c82c384aae089147bfb7b611265201653c6da04.ktx2",
+          "sha256": "9d2342e2cbb9bfd73b7d79b19c82c384aae089147bfb7b611265201653c6da04",
+          "savedBytes": 203852
+        },
+        {
+          "oldTexture": "/assets/map-render-v1/5653bbab34ef2a20c13d086c0b7535a0bd0151b6fb3a4623976f11ad8421f74a.ktx2",
+          "newTexture": "/assets/map-render-v1/58110408b28c8a3af4be3bebc06b60a46ea209b7795046289c6886f8a173b650.ktx2",
+          "sha256": "58110408b28c8a3af4be3bebc06b60a46ea209b7795046289c6886f8a173b650",
+          "savedBytes": 1240987
+        },
+        {
+          "oldTexture": "/assets/map-render-v1/9138baaf930f7ccabf574f027ee9a588b089cc0e7cf48cf14b638fbbe9b7e759.ktx2",
+          "newTexture": "/assets/map-render-v1/22082a22dbf69e73ab6150f1c78b832dfe3139ee27cdeefb521aee56060ced0e.ktx2",
+          "sha256": "22082a22dbf69e73ab6150f1c78b832dfe3139ee27cdeefb521aee56060ced0e",
+          "savedBytes": 62792
+        },
+        {
+          "oldTexture": "/assets/map-render-v1/519345cdb1ed92f4b22f8d748c17c011ff146fb30f825bf8df1c794f2541254d.ktx2",
+          "newTexture": "/assets/map-render-v1/4053e707c881887312a6efe8263def7baf77c42be0c2ef1ce07001b3a8513a3b.ktx2",
+          "sha256": "4053e707c881887312a6efe8263def7baf77c42be0c2ef1ce07001b3a8513a3b",
+          "savedBytes": 25352
+        },
+        {
+          "oldTexture": "/assets/map-render-v1/b4afd359896d89abc0dccb7d76ebdd282bf8caf87ce52a7ebfd5b34b7b0e17f0.ktx2",
+          "newTexture": "/assets/map-render-v1/26b2ea4d8644c9e819bcbb6ae160dad5f2256e21f2df9131ad61435189999a02.ktx2",
+          "sha256": "26b2ea4d8644c9e819bcbb6ae160dad5f2256e21f2df9131ad61435189999a02",
+          "savedBytes": 39419
+        },
+        {
+          "oldTexture": "/assets/map-render-v1/a4f869eb92123f89178fe1b590b85c9cdfe80368f15d88f2919eb21ebace99a2.ktx2",
+          "newTexture": "/assets/map-render-v1/45bfbd1b6599724ef657ee2460ea66fa1d45c3b8856240e1fd378a02cf4d60fe.ktx2",
+          "sha256": "45bfbd1b6599724ef657ee2460ea66fa1d45c3b8856240e1fd378a02cf4d60fe",
+          "savedBytes": 35885
+        },
+        {
+          "oldTexture": "/assets/map-render-v1/229509d45d95922be9b4e0c272464eab17034cac5147a3c6e544382422cb58c0.ktx2",
+          "newTexture": "/assets/map-render-v1/f0163055404f57fac0daea427f7c3fa3ef86204200c9a464af60a7de9f0db81c.ktx2",
+          "sha256": "f0163055404f57fac0daea427f7c3fa3ef86204200c9a464af60a7de9f0db81c",
+          "savedBytes": 62291
+        },
+        {
+          "oldTexture": "/assets/map-render-v1/ebd050a5884fa1d0c7ccab495aec7bda916ad6fc7501ec6de63c914a0f1444ea.ktx2",
+          "newTexture": "/assets/map-render-v1/a4a2061d06134c4ccad82eebc6e3da4fb1178488ab7e59db254c5b8685aaf793.ktx2",
+          "sha256": "a4a2061d06134c4ccad82eebc6e3da4fb1178488ab7e59db254c5b8685aaf793",
+          "savedBytes": 37646
+        }
+      ]
+    }
+  ]
+}

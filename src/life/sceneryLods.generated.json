@@ -1,0 +1,219 @@
+{
+  "version": 1,
+  "families": {
+    "round-planter": {
+      "sourceUrl": "/assets/scenery-kit-v1/round-planter.glb",
+      "sha256": "e1cc52bfd291197ae954da37ee3230d17e97efc65c01995414e138b104d1a09b",
+      "levels": [
+        {
+          "url": "/assets/scenery-kit-v1/lods/round-planter-lod1-5ad44bc3565d.glb",
+          "sha256": "5ad44bc3565d9528cbcb52231844a37d56e4a0c885bf1e29a861cb1188fbf968",
+          "bytes": 1320200,
+          "parts": [
+            {
+              "id": "/meshes/0/primitives/0",
+              "sourceVertices": 51038,
+              "sourceIndices": 130770,
+              "indices": 77058,
+              "vertices": 35810,
+              "localError": 0.0006534419990102056,
+              "material": "Dry seed"
+            },
+            {
+              "id": "/meshes/1/primitives/0",
+              "sourceVertices": 1168,
+              "sourceIndices": 2292,
+              "indices": 2292,
+              "vertices": 1168,
+              "localError": 0,
+              "material": "Graphite powder coat"
+            },
+            {
+              "id": "/meshes/2/primitives/0",
+              "sourceVertices": 6186,
+              "sourceIndices": 15180,
+              "indices": 15180,
+              "vertices": 6186,
+              "localError": 0,
+              "material": "Grass"
+            },
+            {
+              "id": "/meshes/3/primitives/0",
+              "sourceVertices": 1168,
+              "sourceIndices": 2292,
+              "indices": 2292,
+              "vertices": 1168,
+              "localError": 0,
+              "material": "Soil"
+            },
+            {
+              "id": "/meshes/4/primitives/0",
+              "sourceVertices": 584,
+              "sourceIndices": 2688,
+              "indices": 2688,
+              "vertices": 584,
+              "localError": 0,
+              "material": "Warm ceramic"
+            }
+          ]
+        },
+        {
+          "url": "/assets/scenery-kit-v1/lods/round-planter-lod2-51adbf2a8d79.glb",
+          "sha256": "51adbf2a8d7935d190bf1f38fbaed4e7bce0dd96230daf0c220adc48d4173726",
+          "bytes": 1091104,
+          "parts": [
+            {
+              "id": "/meshes/0/primitives/0",
+              "sourceVertices": 51038,
+              "sourceIndices": 130770,
+              "indices": 54330,
+              "vertices": 28920,
+              "localError": 0.0026352054086455357,
+              "material": "Dry seed"
+            },
+            {
+              "id": "/meshes/1/primitives/0",
+              "sourceVertices": 1168,
+              "sourceIndices": 2292,
+              "indices": 1524,
+              "vertices": 1032,
+              "localError": 0.0010370650723477426,
+              "material": "Graphite powder coat"
+            },
+            {
+              "id": "/meshes/2/primitives/0",
+              "sourceVertices": 6186,
+              "sourceIndices": 15180,
+              "indices": 15180,
+              "vertices": 6186,
+              "localError": 0,
+              "material": "Grass"
+            },
+            {
+              "id": "/meshes/3/primitives/0",
+              "sourceVertices": 1168,
+              "sourceIndices": 2292,
+              "indices": 1524,
+              "vertices": 1032,
+              "localError": 0.0009675855654834586,
+              "material": "Soil"
+            },
+            {
+              "id": "/meshes/4/primitives/0",
+              "sourceVertices": 584,
+              "sourceIndices": 2688,
+              "indices": 1482,
+              "vertices": 350,
+              "localError": 0.002523095909378853,
+              "material": "Warm ceramic"
+            }
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "/meshes/0/primitives/0",
+          "sourceVertices": 51038,
+          "sourceIndices": 130770,
+          "material": "Dry seed"
+        },
+        {
+          "id": "/meshes/1/primitives/0",
+          "sourceVertices": 1168,
+          "sourceIndices": 2292,
+          "material": "Graphite powder coat"
+        },
+        {
+          "id": "/meshes/2/primitives/0",
+          "sourceVertices": 6186,
+          "sourceIndices": 15180,
+          "material": "Grass"
+        },
+        {
+          "id": "/meshes/3/primitives/0",
+          "sourceVertices": 1168,
+          "sourceIndices": 2292,
+          "material": "Soil"
+        },
+        {
+          "id": "/meshes/4/primitives/0",
+          "sourceVertices": 584,
+          "sourceIndices": 2688,
+          "material": "Warm ceramic"
+        }
+      ],
+      "eligible": true
+    },
+    "ornamental-grass": {
+      "sourceUrl": "/assets/scenery-kit-v1/ornamental-grass.glb",
+      "sha256": "f8fc27ba87565b0da192aa94e8d51635cdb3d28c2f0ff16c9abb70e23c4f9171",
+      "levels": [
+        {
+          "url": "/assets/scenery-kit-v1/lods/ornamental-grass-lod1-76c62130d1f2.glb",
+          "sha256": "76c62130d1f23b3383231f032ff47f19110e2e68d99a8b53f5eda155c6ac3e0c",
+          "bytes": 1248524,
+          "parts": [
+            {
+              "id": "/meshes/0/primitives/0",
+              "sourceVertices": 51038,
+              "sourceIndices": 130770,
+              "indices": 77070,
+              "vertices": 35814,
+              "localError": 0.0009882334107448251,
+              "material": "Dry seed"
+            },
+            {
+              "id": "/meshes/1/primitives/0",
+              "sourceVertices": 6184,
+              "sourceIndices": 15180,
+              "indices": 15180,
+              "vertices": 6184,
+              "localError": 0,
+              "material": "Grass"
+            }
+          ]
+        },
+        {
+          "url": "/assets/scenery-kit-v1/lods/ornamental-grass-lod2-21b4176e4bf5.glb",
+          "sha256": "21b4176e4bf5f3939e6802c282698ac89e8689884f176a3e389f52a71cbee29b",
+          "bytes": 1040136,
+          "parts": [
+            {
+              "id": "/meshes/0/primitives/0",
+              "sourceVertices": 51038,
+              "sourceIndices": 130770,
+              "indices": 54324,
+              "vertices": 28920,
+              "localError": 0.003917575380714966,
+              "material": "Dry seed"
+            },
+            {
+              "id": "/meshes/1/primitives/0",
+              "sourceVertices": 6184,
+              "sourceIndices": 15180,
+              "indices": 15180,
+              "vertices": 6184,
+              "localError": 0,
+              "material": "Grass"
+            }
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "/meshes/0/primitives/0",
+          "sourceVertices": 51038,
+          "sourceIndices": 130770,
+          "material": "Dry seed"
+        },
+        {
+          "id": "/meshes/1/primitives/0",
+          "sourceVertices": 6184,
+          "sourceIndices": 15180,
+          "material": "Grass"
+        }
+      ],
+      "eligible": true
+    }
+  }
+}

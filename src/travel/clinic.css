@@ -1,0 +1,30 @@
+.travel-game .highland-fade {
+ position:absolute; inset:0; z-index:999; background:#000; opacity:0; pointer-events:none;
+}
+dialog.kinigi-clinic {
+ box-sizing:border-box; width:100vw; height:100dvh; max-width:none; max-height:none;
+ margin:0; padding:0; border:0; border-radius:0; overflow:hidden; background:transparent; color:#fffdf3;
+}
+.kinigi-clinic::backdrop {background:transparent}
+.kinigi-clinic .clinic-shade {display:block;width:100%;height:100%;touch-action:none;cursor:grab;background:#000;opacity:1}
+.kinigi-clinic .clinic-shade.awake {opacity:0;transition:opacity 1.1s ease-out}
+.kinigi-clinic header {
+ position:absolute;top:3%;left:3%;display:grid;gap:4px;background:#102e2ade;
+ color:#fff9e7;border-radius:10px;padding:12px 17px;pointer-events:none;
+}
+.kinigi-clinic header span {font-size:13px;color:#def1de}
+.kinigi-clinic .clinic-story {position:absolute;inset:0;pointer-events:none}
+.kinigi-clinic .travel-guide-copy {pointer-events:auto}
+@media (prefers-reduced-motion:no-preference){
+ .kinigi-clinic[data-reduced=false] header {animation:clinic-wake 1.1s ease-out}
+ @keyframes clinic-wake {from{opacity:0}to{opacity:1}}
+}
+@media(max-height:550px),(max-width:720px){
+ .kinigi-clinic header{top:2%;padding:6px 10px;font-size:14px}
+}
+.kinigi-clinic[data-reduced=true] .clinic-shade.awake {transition-duration:.15s}
+@media(prefers-reduced-motion:reduce){.kinigi-clinic .clinic-shade.awake{transition:none}}
+
+/* Keep the shared scene canvas visible, but not the paused travel HUD. */
+.travel-game:has(> .kinigi-clinic[open]) > :not(.life-canvas-wrap,.kinigi-clinic),
+.travel-game:has(> .kinigi-clinic[open]) > .life-canvas-wrap > :not(canvas){visibility:hidden}

@@ -1,0 +1,15 @@
+{
+  "retrievedAt": "2026-10-25T05:43:58.954970+00:00",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "bbox": [
+    71.574,
+    128.9,
+    71.588,
+    128.94
+  ],
+  "sha256": "805ccf96bd78689190920cfeae90f3b7dfb8ee0a4a3ff72fe40c29ad6964b164",
+  "attribution": "\u00a9 OpenStreetMap contributors, ODbL 1.0",
+  "failures": [
+    "HTTP Error 504: Gateway Timeout"
+  ]
+}

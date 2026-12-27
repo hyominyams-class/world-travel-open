@@ -1,0 +1,174 @@
+.travel-game .travel-game-dialog.travel-purchase-dialog {
+  --checkout-pad: 24px;
+  --checkout-accent: #abe0df;
+  width: min(464px, calc(100vw - 24px));
+  background: #20292d;
+  color: #edf3f2;
+  font-family: Pretendard, SUIT, system-ui, sans-serif;
+}
+
+.travel-game .travel-game-dialog.travel-purchase-dialog > header {
+  min-height: 64px;
+  padding: 10px var(--checkout-pad);
+}
+
+.travel-game .travel-purchase-dialog > header h2 {
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.travel-game .travel-purchase-dialog .travel-dialog-body {
+  padding: 20px var(--checkout-pad);
+}
+
+.travel-purchase-items {
+  display: grid;
+  gap: 12px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.travel-purchase-items.has-multiple {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.travel-purchase-items li {
+  display: grid;
+  grid-template-columns: 80px minmax(0, 1fr);
+  align-items: center;
+  gap: 16px;
+}
+
+.travel-purchase-items.has-multiple li {
+  grid-template-columns: 58px minmax(0, 1fr);
+  gap: 10px;
+}
+
+.travel-purchase-items img {
+  display: block;
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 7px;
+  background: #3e4949;
+}
+
+.travel-purchase-items.has-multiple img {
+  width: 58px;
+  height: 58px;
+}
+
+.travel-purchase-name,
+.travel-purchase-amount,
+.travel-purchase-summary small {
+  display: block;
+}
+
+.travel-game .travel-purchase-dialog .travel-purchase-name {
+  color: #f2f8f7;
+  font-size: 17px;
+  font-weight: 650;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.travel-game .travel-purchase-dialog .travel-purchase-amount {
+  color: #f2f8f7;
+  margin-top: 4px;
+  font-size: 23px;
+  font-variant-numeric: tabular-nums;
+  font-weight: 720;
+  line-height: 1.18;
+}
+
+.travel-purchase-summary small {
+  margin-top: 5px;
+  color: #bbc7c8;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.travel-purchase-items.has-multiple + .travel-purchase-summary {
+  margin-top: 12px;
+}
+
+.travel-purchase-colors {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.travel-game .travel-purchase-dialog .travel-purchase-colors button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 10px;
+}
+
+.travel-game .travel-game-dialog.travel-purchase-dialog .travel-purchase-colors button[aria-pressed='true'] {
+  border-color: var(--checkout-accent);
+  background: #304348;
+  font-weight: 650;
+}
+
+.travel-purchase-colors span {
+  width: 13px;
+  height: 13px;
+  flex: none;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+}
+
+.travel-game .travel-purchase-dialog .travel-dialog-footer {
+  grid-template-columns: minmax(0, 1fr);
+  padding: 12px var(--checkout-pad);
+  background: #20292d;
+}
+
+.travel-game .travel-purchase-dialog .travel-purchase-confirm {
+  justify-content: center;
+  gap: 9px;
+  min-height: 48px;
+  border-radius: 7px;
+  background: var(--checkout-accent);
+  color: #19282a;
+  font: 700 16px/1.3 Pretendard, SUIT, system-ui, sans-serif;
+  white-space: normal;
+}
+
+.travel-game .travel-purchase-dialog .travel-purchase-confirm:focus-visible {
+  outline-color: #294649;
+}
+
+@media (max-height: 420px), (max-width: 400px) {
+  .travel-game .travel-game-dialog.travel-purchase-dialog {
+    --checkout-pad: 16px;
+  }
+
+  .travel-game .travel-game-dialog.travel-purchase-dialog > header {
+    min-height: 54px;
+    padding-block: 5px;
+  }
+
+  .travel-game .travel-purchase-dialog .travel-dialog-body {
+    padding-block: 12px;
+  }
+
+  .travel-purchase-items li {
+    grid-template-columns: 66px minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .travel-purchase-items img {
+    width: 66px;
+    height: 66px;
+  }
+}
+
+@media (max-width: 385px) {
+  .travel-purchase-items.has-multiple {
+    grid-template-columns: 1fr;
+  }
+}

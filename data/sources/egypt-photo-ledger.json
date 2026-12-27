@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "photos": [
+    {
+      "id": "egypt-giza-pyramids",
+      "sourcePath": "assets-src/references/egypt/places/egypt-giza-pyramids.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids.jpg",
+      "creator": "Ricardo Liberato",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "19 June 2006, 14:01 (according to Exif data)",
+      "location": "Giza pyramid complex",
+      "url": "/assets/travel/field-guide/places/egypt-giza-pyramids.webp",
+      "runtimePath": "public/assets/travel/field-guide/places/egypt-giza-pyramids.webp",
+      "change": "Resized and converted to WebP; full composition preserved.",
+      "sha256": "beeadae944dc914fc883746889007e775f3ceafd0ed6da623198eaa6efa0d8fe",
+      "retrievedAt": "2026-10-01",
+      "aiGenerated": false
+    },
+    {
+      "id": "egypt-siwa-palms",
+      "sourcePath": "assets-src/references/egypt/places/egypt-siwa-palms.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:SIWA_PALMS.jpg",
+      "creator": "Hesham Farouk Ragab",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2022-10-20",
+      "location": "Siwa oasis date-palm plantations",
+      "url": "/assets/travel/field-guide/places/egypt-siwa-palms.webp",
+      "runtimePath": "public/assets/travel/field-guide/places/egypt-siwa-palms.webp",
+      "change": "Resized and converted to WebP; full composition preserved.",
+      "sha256": "812987e2386a3e7846b36d683be1fde3d69c2b841b01a616251425f6935db522",
+      "retrievedAt": "2026-10-01",
+      "aiGenerated": false
+    },
+    {
+      "id": "egypt-cairo-street",
+      "sourcePath": "assets-src/references/egypt/places/egypt-cairo-street.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Muizz_Street_Cairo_(1).jpg",
+      "creator": "Radosław Botev",
+      "license": "CC BY 3.0 pl",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/pl/deed.en",
+      "date": "2019-07-15 11:31:13",
+      "location": "Al-Muizz Street, Cairo",
+      "url": "/assets/travel/field-guide/places/egypt-cairo-street.webp",
+      "runtimePath": "public/assets/travel/field-guide/places/egypt-cairo-street.webp",
+      "change": "Resized and converted to WebP; full composition preserved.",
+      "sha256": "39c3b6f2bdee38a9826c9c81288377a81d661ec825c5d5a36b39093bd836e275",
+      "retrievedAt": "2026-10-01",
+      "aiGenerated": false
+    },
+    {
+      "id": "egypt-sphinx-front",
+      "sourcePath": "assets-src/references/egypt/sphinx-v1/daniel-mayer-sphinx-front-2008.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Giza_Plateau_-_Great_Sphinx_-_front_view.JPG",
+      "creator": "Daniel Mayer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "date": "2008-07",
+      "location": "Great Sphinx, Giza Plateau, Egypt",
+      "retrievedAt": "2026-10-03",
+      "creditVerifiedAt": "2026-10-03",
+      "runtimePath": "public/assets/travel/field-guide/places/egypt-sphinx-front.webp",
+      "url": "/assets/travel/field-guide/places/egypt-sphinx-front.webp",
+      "change": "Resized and converted to WebP; full composition preserved.",
+      "sha256": "b20d4ed52cbfca186163329dbaef9e8507ee08f9e42ce21d915f604c4441b570",
+      "bytes": 324498,
+      "aiGenerated": false
+    }
+  ]
+}

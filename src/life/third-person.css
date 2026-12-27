@@ -1,0 +1,105 @@
+.third-person{--tp-pane:#172c27eb;--tp-line:#d6e9dc30;--tp-ink:#edf4ee;--tp-muted:#b1c4b8;--tp-accent:#e3c583;color:var(--tp-ink);font-family:Arial,"Noto Sans KR",sans-serif}
+.third-person.life-page{position:relative;max-width:none;margin:0;padding:0}
+.third-person .life-heading{padding:20px 0;color:#254739}.third-person .life-heading h1{margin:5px 0;font-size:28px}.third-person .life-heading p{font-size:12px}
+.third-person .life-stage{position:relative;height:82dvh;min-height:560px;overflow:hidden;background:#253c36;border-radius:10px}
+.third-person.life-game-mode .life-stage{height:100dvh;min-height:0;border-radius:0}
+.third-person .life-canvas-wrap,.third-person canvas{width:100%;height:100%;display:block;touch-action:none;outline:none}
+.third-person button,.third-person select,.third-person a{font:inherit}.third-person button{cursor:pointer;color:inherit}.third-person button:disabled{opacity:.42;cursor:default}
+.third-person :is(button,a,select):focus-visible{outline:2px solid var(--tp-accent);outline-offset:3px}
+.third-person :is(.life-icon,.third-camera-controls button){display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;min-width:42px;border:1px solid var(--tp-line);border-radius:9px;background:var(--tp-pane);color:var(--tp-ink);flex-shrink:0}
+.third-person.life-page .game-menu-trigger{position:absolute;left:20px;top:20px;z-index:5}
+.third-person.life-page .life-location{position:absolute;top:20px;left:76px;right:auto;z-index:3;display:flex;align-items:center;gap:10px;min-height:42px;padding:0 14px;background:var(--tp-pane);border:1px solid var(--tp-line);border-radius:9px;font-size:13px;max-width:45%;color:var(--tp-ink)}
+.third-person .life-location strong{font-weight:600}.third-person .life-location time{font:11px ui-monospace,monospace;color:var(--tp-muted);border-left:1px solid var(--tp-line);padding-left:10px}
+.third-person.life-studio-mode .life-location{left:20px}
+.third-person .life-top-tools{position:absolute;right:20px;top:20px;display:flex;gap:8px;z-index:4}
+.third-person .life-quest-launcher{display:flex;align-items:center;gap:8px;padding:0 13px;min-height:42px;background:var(--tp-pane);color:var(--tp-ink);border:1px solid var(--tp-line);border-radius:9px;font-size:12px}
+.third-person .third-weather{position:absolute;top:22px;right:218px;z-index:3;display:flex;align-items:center;gap:12px;min-height:38px;padding:0 14px;border-radius:30px;background:#edf3e9e8;color:#2f493d;font:600 14px ui-monospace,monospace}.third-person .third-weather small{font-size:11px;color:#66796d;border-left:1px solid #71867555;padding-left:12px}
+.third-person.life-studio-mode .third-weather{right:285px}
+.third-person .life-stage .life-map-wrap{position:absolute;right:20px;top:84px;width:124px;height:124px;border:3px solid #f0f3e2bf;border-radius:50%;background:#253e34e8;box-shadow:0 3px 15px #0002;z-index:3}
+.third-person .life-minimap{width:100%;height:100%;border-radius:50%;overflow:hidden}
+.third-person .life-map-grid{stroke:#cbe0c213;stroke-width:.6}.third-person .life-map-building{fill:#a7b6a642;stroke:#bcc6b85c;stroke-width:.4}.third-person .life-map-land{fill:#68866b70;stroke:#aac09966;stroke-width:.6}
+.third-person .life-map-route{stroke:var(--tp-accent);stroke-width:2;stroke-linejoin:round;fill:none}.third-person .life-map-destination{fill:var(--tp-accent);stroke:#fcf5d6;stroke-width:1.5}
+.third-person .life-map-wrap>button{position:absolute;bottom:-14px;right:-7px;width:34px;height:34px;border:1px solid var(--tp-line);border-radius:50%;background:var(--tp-pane);display:grid;place-items:center;color:var(--tp-accent)}
+.third-person #life-guide{position:absolute;left:20px;top:85px;bottom:auto;z-index:4;width:280px;max-width:calc(100% - 40px);max-height:calc(100% - 170px);overflow:auto;padding:18px;border:1px solid var(--tp-line);border-radius:11px;background:var(--tp-pane);box-shadow:0 5px 24px #0002;scrollbar-width:thin;scrollbar-color:#708376 transparent}
+.third-person .life-quest-header{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}.third-person .life-quest-header .life-icon{width:28px;height:28px;min-width:28px;min-height:28px;border:0;background:transparent}
+.third-person .life-guide-identity,.third-person .life-panel-kicker{display:flex;align-items:center;gap:8px;color:var(--tp-accent);font-size:11px;font-weight:600;letter-spacing:.03em}
+.third-person #life-guide h2{font-size:17px;font-weight:500;line-height:1.65;letter-spacing:-.015em;margin:0 0 16px;color:var(--tp-ink)}
+.third-person .life-primary,.third-person .life-secondary{display:flex;align-items:center;justify-content:space-between;gap:9px;width:100%;min-height:44px;border-radius:7px;border:1px solid var(--tp-line);padding:11px 13px;font-size:12px;line-height:1.5;text-decoration:none}
+.third-person .life-primary{background:#dfc68e;color:#243b30;font-weight:600;border-color:#ead8b0;margin:10px 0}.third-person .life-primary:hover{background:#eddbb5}
+.third-person .life-secondary{background:transparent;color:var(--tp-muted);margin:8px 0}.third-person .life-secondary:hover{background:#ffffff0a;color:#fff}
+.third-person .life-destination{display:flex;align-items:center;gap:8px;background:none;border:0;padding:8px 0;font-size:12px;color:var(--tp-accent)}
+.third-person .life-weather-meter{display:flex;gap:24px;margin:12px 0}.third-person .life-weather-meter>div{flex:1}.third-person .life-weather-meter dt{font-size:10px;color:var(--tp-muted);margin-bottom:5px}.third-person .life-weather-meter dd{display:flex;align-items:baseline;gap:5px;margin:0;font:26px ui-monospace,monospace}.third-person .life-weather-meter dd small{font-size:12px;color:var(--tp-muted)}
+.third-person .life-forecast-reading>p{font-size:12px;color:var(--tp-muted)}.third-person .life-forecast-reading>small,.third-person .life-weather-provenance{font-size:10px;color:var(--tp-muted)}
+.third-person :is(.life-current-weather,.life-weather-notes){border-top:1px solid var(--tp-line);margin-top:14px;padding-top:12px;font-size:11px;line-height:1.8;color:var(--tp-muted)}
+.third-person details summary{cursor:pointer}.third-person .life-weather-notes ol{padding-left:17px}.third-person .life-weather-notes li{margin:14px 0}.third-person .life-weather-notes header{display:flex;justify-content:space-between;gap:8px}.third-person .life-weather-notes p{margin:8px 0}.third-person .life-climate-source a{display:block;color:#b9d6c5}
+.third-person .life-unread-dot{display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--tp-accent);margin-left:6px}
+.third-person .life-replay{padding:10px 0 0;background:none;border:0;color:var(--tp-muted);font-size:10px;text-decoration:underline;text-underline-offset:3px}
+.third-person .life-books{display:grid;grid-template-columns:1fr 1fr;gap:6px}.third-person .life-books button{display:flex;align-items:center;gap:7px;min-height:48px;padding:7px;border:1px solid var(--tp-line);border-radius:6px;background:#ffffff06;text-align:left;font-size:10px;line-height:1.4}.third-person .life-books button[aria-pressed=true]{border-color:var(--tp-accent);background:#dfc68e18}.third-person .life-book-spine{width:8px;height:29px;flex-shrink:0;border-radius:1px}
+.third-person .life-book-choice{display:flex;align-items:center;gap:10px;padding:13px 0;font-size:12px}.third-person .life-borrowed{font-size:12px;line-height:1.8}
+.third-person .life-field{display:block;margin:12px 0;font-size:11px;color:var(--tp-muted)}.third-person .life-field>span{display:block;margin-bottom:6px}.third-person .life-field select{width:100%;padding:9px;color:var(--tp-ink);background:#243e32;border:1px solid var(--tp-line);border-radius:6px;font-size:12px}
+.third-person .life-chips{display:flex;gap:5px;flex-wrap:wrap;margin:9px 0}.third-person .life-chips button{flex:1;min-height:36px;padding:7px;border:1px solid var(--tp-line);border-radius:6px;background:transparent;font-size:10px}.third-person .life-chips button[aria-pressed=true]{background:#dfc68e20;border-color:var(--tp-accent)}
+.third-person .life-stage .life-camera{position:absolute;left:auto;right:20px;top:auto;bottom:78px;z-index:3;display:flex;align-items:center;gap:9px;padding:11px 13px;min-height:42px;background:var(--tp-pane);border:1px solid var(--tp-line);border-radius:9px;font-size:12px;color:var(--tp-ink)}.third-person .life-camera small{font:10px ui-monospace,monospace;color:var(--tp-muted)}
+.third-person .third-camera-controls{position:absolute;bottom:20px;right:20px;z-index:3;display:flex;gap:6px}.third-person .third-camera-controls button{font-size:23px}
+.third-person .third-controls-hint{position:absolute;bottom:25px;left:50%;transform:translateX(-50%);max-width:calc(100% - 420px);padding:8px 13px;background:#13271de0;border-radius:24px;color:#d5e3d7;font-size:10px;line-height:1.6;text-align:center;pointer-events:none}
+.third-person .life-stage .life-pad{position:absolute;left:20px;right:auto;bottom:20px;top:auto;z-index:4;display:none;grid-template-columns:repeat(3,44px);grid-template-rows:repeat(3,44px);gap:5px}
+.third-person .life-pad button{display:grid;place-items:center;min-width:44px;min-height:44px;background:var(--tp-pane);color:var(--tp-ink);border:1px solid var(--tp-line);border-radius:8px;touch-action:none;padding:0}
+.third-person .life-pad [data-direction=w]{grid-area:1/2}.third-person .life-pad [data-direction=a]{grid-area:2/1}.third-person .life-pad [data-direction=s]{grid-area:2/2}.third-person .life-pad [data-direction=d]{grid-area:2/3}.third-person .life-pad .life-run-toggle{grid-area:3/1/4/4;font-size:11px}.third-person .life-pad .life-run-toggle[aria-pressed=true]{border-color:var(--tp-accent);color:var(--tp-accent)}
+.third-person .life-object-hint{position:absolute;bottom:80px;left:50%;transform:translateX(-50%);z-index:3;display:flex;gap:14px;align-items:center;padding:10px 15px;background:var(--tp-pane);border:1px solid var(--tp-line);border-radius:8px;font-size:13px;pointer-events:none}.third-person .life-object-hint small{font-size:10px;color:var(--tp-accent)}
+.third-person .life-loading,.third-person .life-scene-error,.third-person .life-paused{position:absolute;inset:0;z-index:7;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#203c33e8;font-size:13px}.third-person .life-loading button{background:#dfc68e;color:#243b30;border:0;border-radius:7px;padding:13px 23px}.third-person .life-paused>.life-primary{width:180px}
+.third-person .life-meter-anchor{position:absolute;z-index:3;transform:translate(-50%,-50%);width:44px;height:44px;border-radius:50%;border:1px solid #efdcab;background:#192e27cc;color:#efdcab;font-size:20px}
+.third-person.life-page .life-notice{position:absolute;bottom:172px;left:20px;top:auto;z-index:8;width:max-content;max-width:calc(100% - 40px);padding:11px 14px;border:1px solid var(--tp-line);border-radius:8px;color:#fff;background:var(--tp-pane);font-size:12px}.third-person .life-notice:empty{display:none}
+.third-person .life-footer{display:flex;justify-content:space-between;padding:14px 0;color:#6a7d70;font-size:11px;line-height:1.7}.third-person .life-footer a{color:inherit}
+.third-person :is(.life-introduction,.life-album){position:fixed;width:min(460px,calc(100vw - 32px));max-height:calc(100dvh - 40px);padding:28px;color:var(--tp-ink);background:#1b332b;border:1px solid #aec6aa66;border-radius:15px;overflow:auto;box-shadow:0 25px 90px #0005}
+.third-person :is(.life-introduction,.life-album)::backdrop{background:#071a13aa;backdrop-filter:blur(4px)}
+.third-person :is(.life-introduction,.life-album)>header{display:flex;align-items:center;justify-content:space-between;gap:14px}.third-person .life-introduction h2{font-size:25px;line-height:1.4;margin:15px 0}.third-person .life-introduction>p{font-size:13px;line-height:1.9;color:var(--tp-muted)}.third-person .life-intro-eyebrow{margin-top:25px}.third-person .life-introduction>.life-primary{margin-top:22px}.third-person .language-switcher{display:flex;gap:5px;flex-wrap:wrap;margin-top:18px}.third-person .language-switcher button{padding:8px 10px;font-size:11px}
+.third-person .life-album{width:min(900px,calc(100vw - 32px))}.third-person .life-album h2{font-size:25px;margin:6px 0}.third-person .life-album small{color:var(--tp-muted);font-size:11px}.third-person .life-photo-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:20px}.third-person .life-photo-card img{width:100%;border-radius:7px;display:block}.third-person .life-photo-card header{display:flex;justify-content:space-between;font-size:11px;padding:8px 0}.third-person .life-photo-card a{font-size:11px;color:var(--tp-accent)}.third-person .life-photo-placeholder{padding:35px;text-align:center;background:#405449}.third-person .life-album-empty{padding:30px 0;font-size:13px}
+@media(pointer:coarse){.third-person .life-stage .life-pad{display:grid}.third-person .third-controls-hint{display:none}}
+@media(max-width:700px){
+ .third-person.life-page .game-menu-trigger{left:14px;top:14px}.third-person.life-page .life-location{left:68px;top:14px;right:120px;max-width:none;min-height:42px;padding:7px 10px;font-size:11px;gap:6px;flex-wrap:wrap}.third-person .life-location time{display:none}.third-person.life-studio-mode .life-location{left:14px}
+ .third-person .life-top-tools{top:14px;right:14px;gap:6px}.third-person .life-quest-launcher{width:44px;padding:0;justify-content:center}.third-person .life-quest-launcher>span{display:none}.third-person .third-weather,.third-person.life-studio-mode .third-weather{top:72px;right:14px;min-height:31px;padding:0 10px;font-size:12px;gap:6px}.third-person .third-weather small{font-size:9px;padding-left:6px}
+ .third-person .life-stage .life-map-wrap{top:115px;right:14px;width:80px;height:80px;border-width:2px}.third-person .life-map-wrap>button{width:30px;height:30px;bottom:-10px}
+ .third-person #life-guide{left:14px;top:76px;bottom:auto;width:min(240px,calc(100% - 123px));max-height:35dvh;padding:12px;border-radius:9px}.third-person #life-guide h2{font-size:14px;line-height:1.55;margin-bottom:11px}.third-person .life-quest-header{margin-bottom:8px}.third-person .life-quest-header .life-icon{min-width:28px;min-height:28px}
+ .third-person .life-primary,.third-person .life-secondary{font-size:11px;padding:10px;min-height:44px}.third-person .life-weather-meter{gap:12px}.third-person .life-weather-meter dd{font-size:21px}.third-person .life-weather-meter dt{font-size:9px}.third-person .life-books{grid-template-columns:1fr}.third-person .life-books button{min-height:40px}.third-person .life-field select{font-size:11px}
+ .third-person .life-stage .life-pad{display:grid;left:14px;right:auto;bottom:16px;top:auto}.third-person .third-controls-hint{display:none}.third-person .third-camera-controls{right:14px;bottom:16px;gap:5px}.third-person .third-camera-controls button{width:40px;min-width:40px;height:44px}
+ .third-person .life-stage .life-camera{right:14px;left:auto;top:auto;bottom:73px;min-height:44px;padding:10px;font-size:11px}.third-person .life-camera small{display:none}.third-person .life-object-hint{bottom:168px;max-width:calc(100% - 30px);font-size:11px;gap:8px}.third-person .life-object-hint small{font-size:9px}
+ .third-person .life-stage{min-height:610px}.third-person.life-game-mode .life-stage{min-height:0}.third-person .life-footer{display:none}.third-person .life-photo-grid{grid-template-columns:1fr}.third-person .life-introduction{padding:22px}.third-person .life-introduction h2{font-size:22px}.third-person .life-introduction>p{font-size:12px}
+}
+@media(max-height:550px){.third-person #life-guide{max-height:calc(100dvh - 150px);width:240px}.third-person .life-stage .life-map-wrap{display:none}.third-person .third-weather{display:none}.third-person .life-object-hint{bottom:24px}}
+@media(prefers-reduced-motion:reduce){.third-person *{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+@media(forced-colors:active){.third-person :is(button,select,#life-guide,.life-location,.life-introduction,.life-album){background:Canvas;color:CanvasText;border:1px solid CanvasText}.third-person .life-map-route{stroke:Highlight}}
+
+/* Shared navigation colour, independent of lighting and weather. */
+.third-person .life-map-route{stroke:#18dcff;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.third-person .life-map-destination{fill:#ffca38;stroke:#073548;stroke-width:2}
+.third-person .life-interact{position:absolute;right:22px;bottom:142px;z-index:5;display:flex;align-items:center;gap:12px;max-width:240px;min-height:56px;padding:12px 18px;border:2px solid #18dcff;border-radius:14px;background:#073548;color:#fff;text-align:left;font-size:14px;box-shadow:0 4px 16px #00182355}
+.third-person .life-interact:disabled{opacity:.58;border-color:#7b9aa3}
+.life-interact-key{display:grid;place-items:center;min-width:28px;height:28px;border:1px solid #6feaff;border-radius:6px;font:600 15px ui-monospace,monospace}
+.life-touch-movement{display:none;position:absolute;left:24px;bottom:38px;z-index:5;text-align:center;color:white;touch-action:none;user-select:none}
+.life-touch-movement>span{font-size:11px;background:#073548;padding:3px 9px;border-radius:6px}
+.life-touch-movement[data-disabled=true]{opacity:.3;pointer-events:none}
+.life-joystick{width:132px;height:132px;display:grid;place-items:center;position:relative;border:2px solid #b3ecfa99;border-radius:50%;background:#07354899;touch-action:none;margin-bottom:8px}
+.life-joystick-cross{position:absolute;font-size:65px;color:#a9eeff44;pointer-events:none}
+.life-joystick-thumb{width:52px;height:52px;border:2px solid #b7f5ff;border-radius:50%;background:#087b98;box-shadow:0 3px 10px #00182355;pointer-events:none}
+.third-touch-hint{display:none;position:absolute;bottom:12px;left:50%;transform:translateX(-50%);width:45%;text-align:center;font-size:11px;color:#fff;text-shadow:0 1px 4px #000;pointer-events:none}
+.third-person .life-cinematic{position:absolute;inset:0;z-index:9;pointer-events:auto;border-top:46px solid #081118;border-bottom:64px solid #081118;color:#fff}
+.life-cinematic-caption{position:absolute;bottom:24px;left:6%;right:6%;text-shadow:0 2px 6px #000}
+.life-cinematic-caption small{font-size:12px;letter-spacing:.12em}
+.life-cinematic-caption h2{font-size:clamp(20px,3vw,34px);line-height:1.4;margin:10px 0}
+.life-cinematic-actions{position:absolute;right:20px;top:-40px;display:flex;gap:10px}
+.life-cinematic-actions button{min-height:36px;border:1px solid #8c9da7;border-radius:5px;background:#081118;color:white;padding:6px 14px;font-size:12px}
+.is-cinematic :is(.life-top-tools,.life-location,.life-map-wrap,#life-guide,.life-touch-movement,.life-pad,.third-camera-controls,.third-controls-hint,.third-touch-hint,.life-camera,.life-arrival-card,.life-object-hint){visibility:hidden;pointer-events:none}
+.is-cinematic .hud-languages{z-index:11!important}
+.journey-start{width:100%;margin:0 0 24px;justify-content:space-between!important}
+.journey-start>span{flex:1;text-align:left}.journey-start strong,.journey-start small{display:block}.journey-start small{margin-top:8px;font-weight:400;font-size:12px}
+@media(any-pointer:coarse),(max-width:700px){
+ .third-person .life-stage .life-pad{display:none}.life-touch-movement,.third-touch-hint{display:block}
+ .third-person .third-controls-hint,.life-interact-key{display:none}
+ .third-person .life-interact{right:16px;bottom:140px;max-width:calc(100% - 190px);font-size:12px;min-height:56px}
+}
+@media(max-width:440px){.life-touch-movement{left:15px;bottom:48px}.life-joystick{width:116px;height:116px}.third-touch-hint{bottom:15px;width:70%;font-size:10px}.life-cinematic-caption{bottom:36px}}
+
+.life-touch-run{display:none;position:absolute;left:42px;bottom:208px;z-index:5;min-width:96px;min-height:44px;border:1px solid #8bcbdc;border-radius:8px;background:#073548;color:white;font-size:11px}
+.life-touch-run[aria-pressed=true]{background:#087b98;border-color:#b7f5ff}
+.is-cinematic .life-touch-run{visibility:hidden;pointer-events:none}
+@media(any-pointer:coarse),(max-width:700px){.life-touch-run{display:block}}
+@media(max-width:700px){.third-touch-hint{bottom:218px;left:auto;right:16px;transform:none;width:170px;text-align:right;background:#073548c9;padding:7px;border-radius:6px}.life-touch-run{left:26px}}

@@ -1,0 +1,143 @@
+{
+  "source": "High-resolution (1 km) Köppen-Geiger maps for 1901–2099 based on constrained CMIP6 projections",
+  "doi": "10.6084/m9.figshare.21789074.v2",
+  "release": 2,
+  "period": "1991–2020",
+  "license": {
+    "value": 1,
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "downloadUrl": "https://ndownloader.figshare.com/files/61012822",
+  "archiveSha256": "bb84453d4541f1a0bc5a804ead83f483c19ce70f16a5197f6d3a7b6a63e65562",
+  "rasterPath": "1991_2020/koppen_geiger_0p00833333.tif",
+  "rasterSha256": "2130f0071dfb2904947d8ec3a0d807fac71004df76e769262004f1602e4d6a13",
+  "crs": "EPSG:4326",
+  "resolutionDegrees": [
+    0.008333333333333333,
+    0.008333333333333333
+  ],
+  "nodata": 0.0,
+  "cells": [
+    {
+      "zone": "tiksi_town",
+      "originWgs84": [
+        128.867,
+        71.637
+      ],
+      "row": 2203,
+      "column": 37064,
+      "cellCenterWgs84": [
+        128.87083333333334,
+        71.6375
+      ],
+      "classValue": 29,
+      "verifiedKoppenCode": "ET",
+      "neighborhood3x3NorthToSouth": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          29,
+          29,
+          29
+        ],
+        [
+          29,
+          29,
+          29
+        ]
+      ],
+      "boundary": true,
+      "neighborLandCodes": [
+        "ET"
+      ],
+      "includesNoData": true,
+      "confidence": null
+    },
+    {
+      "zone": "tiksi_station",
+      "originWgs84": [
+        128.92,
+        71.58
+      ],
+      "row": 2210,
+      "column": 37070,
+      "cellCenterWgs84": [
+        128.92083333333335,
+        71.57916666666667
+      ],
+      "classValue": 29,
+      "verifiedKoppenCode": "ET",
+      "neighborhood3x3NorthToSouth": [
+        [
+          29,
+          29,
+          0
+        ],
+        [
+          29,
+          29,
+          29
+        ],
+        [
+          29,
+          29,
+          29
+        ]
+      ],
+      "boundary": true,
+      "neighborLandCodes": [
+        "ET"
+      ],
+      "includesNoData": true,
+      "confidence": null
+    },
+    {
+      "zone": "tiksi_tundra",
+      "originWgs84": [
+        128.92,
+        71.58
+      ],
+      "row": 2210,
+      "column": 37070,
+      "cellCenterWgs84": [
+        128.92083333333335,
+        71.57916666666667
+      ],
+      "classValue": 29,
+      "verifiedKoppenCode": "ET",
+      "neighborhood3x3NorthToSouth": [
+        [
+          29,
+          29,
+          0
+        ],
+        [
+          29,
+          29,
+          29
+        ],
+        [
+          29,
+          29,
+          29
+        ]
+      ],
+      "boundary": true,
+      "neighborLandCodes": [
+        "ET"
+      ],
+      "includesNoData": true,
+      "confidence": null
+    }
+  ],
+  "legendSha256": "2ede2ad270a036cc11c31705a2c1dbf0314a8cf011fc972cd4a9665e3339e5e5",
+  "limitations": [
+    "Raster cell classification is not a local weather observation.",
+    "The version 2 TIFF archive contains no confidence raster. Confidence is not invented.",
+    "Authored walking paths and room floors are not surveyed elevations."
+  ]
+}

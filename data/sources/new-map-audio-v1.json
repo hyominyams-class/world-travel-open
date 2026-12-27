@@ -1,0 +1,46 @@
+{
+  "effects": [
+    {
+      "id": "tray-pick",
+      "url": "/audio/new-maps/tray-pick-v1.wav",
+      "sha256": "22838a6899bbf69bf47ad069d83e8b4125ee81a2fa7754aea855b2c1675fd2a8",
+      "sampleRate": 24000,
+      "channels": 1,
+      "durationSeconds": 0.22,
+      "peakDbFS": -13.151546383555875,
+      "rmsDbFS": -29.572336517873936,
+      "source": "Project-authored deterministic resonant impacts and filtered noise; no external samples or voices",
+      "builder": "tools/audio/build_new_map_contacts.py",
+      "version": 1
+    },
+    {
+      "id": "tray-place",
+      "url": "/audio/new-maps/tray-place-v1.wav",
+      "sha256": "94e9a3f658ee23ee078cf0b5c3dee955d7ff1b49aed36de156556b93940fe32e",
+      "sampleRate": 24000,
+      "channels": 1,
+      "durationSeconds": 0.32,
+      "peakDbFS": -13.151546383555875,
+      "rmsDbFS": -31.16606933232034,
+      "source": "Project-authored deterministic resonant impacts and filtered noise; no external samples or voices",
+      "builder": "tools/audio/build_new_map_contacts.py",
+      "version": 1
+    },
+    {
+      "id": "warm-cup-pick",
+      "url": "/audio/new-maps/warm-cup-pick-v1.wav",
+      "sha256": "2ab997d020d37dda3b6819a809fc7d8efb222a22bf7e9f589266b5118304d4a9",
+      "sampleRate": 24000,
+      "channels": 1,
+      "durationSeconds": 0.18,
+      "peakDbFS": -13.151546383555875,
+      "rmsDbFS": -29.558381732996565,
+      "source": "Project-authored deterministic resonant impacts and filtered noise; no external samples or voices",
+      "builder": "tools/audio/build_new_map_contacts.py",
+      "version": 1
+    }
+  ],
+  "loop": false,
+  "language": "nonverbal",
+  "externalMediaCredits": 0
+}

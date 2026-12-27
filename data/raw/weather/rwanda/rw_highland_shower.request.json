@@ -1,0 +1,40 @@
+{
+  "retrievedAt": "2026-10-25T05:39:09.117107+00:00",
+  "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-1.4333&longitude=29.5925&start_date=2025-07-16&end_date=2025-07-16&models=era5&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation%2Crain%2Csnowfall%2Ccloud_cover%2Cwind_speed_10m%2Cwind_direction_10m&temperature_unit=celsius&wind_speed_unit=ms&precipitation_unit=mm&timezone=GMT&timeformat=unixtime",
+  "parameters": {
+    "latitude": -1.4333,
+    "longitude": 29.5925,
+    "start_date": "2025-07-16",
+    "end_date": "2025-07-16",
+    "models": "era5",
+    "hourly": "temperature_2m,relative_humidity_2m,precipitation,rain,snowfall,cloud_cover,wind_speed_10m,wind_direction_10m",
+    "temperature_unit": "celsius",
+    "wind_speed_unit": "ms",
+    "precipitation_unit": "mm",
+    "timezone": "GMT",
+    "timeformat": "unixtime"
+  },
+  "sha256": "4363a41fa95ee215b57e6359ada47cc4dee3dcc0c4c46a37320c662d91a18c52",
+  "kind": "ERA5 reanalysis, not station observations",
+  "license": "CC BY 4.0",
+  "attribution": "Open-Meteo; Copernicus Climate Change Service / ECMWF ERA5",
+  "displayTimezone": "Africa/Kigali",
+  "grid": {
+    "latitude": -1.5,
+    "longitude": 29.5,
+    "elevation": 2320.0,
+    "timezone": "GMT"
+  },
+  "units": {
+    "time": "unixtime",
+    "temperature_2m": "°C",
+    "relative_humidity_2m": "%",
+    "precipitation": "mm",
+    "rain": "mm",
+    "snowfall": "cm",
+    "cloud_cover": "%",
+    "wind_speed_10m": "m/s",
+    "wind_direction_10m": "°"
+  },
+  "correction": "None; authored gameplay events are stored separately."
+}

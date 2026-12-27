@@ -1,0 +1,59 @@
+{
+  "date": "2026-10-03",
+  "reference": "assets-src/meshy/giza-sphinx-v1/reference.png",
+  "generator": "native image_gen",
+  "referenceSha256": "b6ef20d6aa1f7aa23da5cf5aeffc3a55fd13d2341fc5d7c31aa1edab844e53b1",
+  "authorization": "User requested Meshy Sphinx; separate additional 120-credit landmark cap, one 30-credit candidate",
+  "prompt": "Create one photorealistic 3D asset reference, isolated on a perfectly plain neutral light gray studio background: the present-day Great Sphinx of Giza, complete full length horizontal reclining lion body with its two VERY LONG parallel forelegs stretched forward, hindquarters crouched at back, tall HUMAN pharaoh head wearing the broad striped nemes headdress. Correct specific Great Sphinx proportions: length approximately 73 m, height 20 m, width 19 m; long elongated massive horizontal limestone body, head relatively small compared to body. Recognizable severely weathered Egyptian human face with missing nose, surviving calm eyes and lips, missing ceremonial beard. Layered sandy beige pale limestone with ancient erosion bands along body, weathered paw restoration stone blocks and broken surface, no intact nose. 3/4 front-right perspective at head-height, see human face and BOTH long forepaws and entire body length behind. Complete free-standing sculpture down to flat bottom, only a very thin integral stone foot slab, no enclosure walls, pyramid, tourists, terrain, text, pedestal, logos or other objects. Soft even neutral illumination, no dramatic sun shadows, no baked ambient shadows, no illustration style. High detail matte stone sculptural realism. Single object occupies 90% of wide image, all anatomy uncropped, clear clean outline suitable for Meshy image-to-3D. Do not invent wings, jewels, a lion head, extra legs, metal or colored paint.",
+  "notPhotograph": true,
+  "status": "adopted",
+  "task": "01a0ffeb-15be-73c0-a96d-e028c4c0ee3f",
+  "consumedCredits": 30,
+  "remainingAdditionalCredits": 90,
+  "original": "assets-src/meshy/giza-sphinx-v1/model.glb",
+  "request": "assets-src/meshy/giza-sphinx-v1/request.json",
+  "result": "assets-src/meshy/giza-sphinx-v1/result.json",
+  "blender": "assets-src/blender/egypt/giza-sphinx-v1/sphinx-v1.blend",
+  "geometryReport": "reports/GIZA_SPHINX_GEOMETRY.json",
+  "packagingReport": "reports/GIZA_SPHINX_PACKAGING.json",
+  "dimensionsM": [
+    73,
+    20,
+    19
+  ],
+  "position": [
+    229.1065,
+    0,
+    127.425
+  ],
+  "direction": "East, +X; original footprint center retained. Shape is an authored reconstruction, not a surveyed scan.",
+  "tactileReplica": {
+    "position": [
+      143,
+      0.86,
+      76.2
+    ],
+    "scale": 0.0167
+  },
+  "lodDistancesM": {
+    "landmark": [
+      140,
+      280
+    ],
+    "replica": [
+      10,
+      28
+    ]
+  },
+  "referencePhotographs": [
+    "https://commons.wikimedia.org/wiki/File:Giza_Plateau_-_Great_Sphinx_-_front_view.JPG"
+  ],
+  "sphinxBackground": "https://egymonuments.gov.eg/en/monuments/the-great-sphinx/",
+  "limestoneBackground": "https://pubs.usgs.gov/gip/acidrain/4.html",
+  "sourceGenerationTextureResolution": "4k",
+  "runtimeTextureResolution": {
+    "color": 2048,
+    "normal": 1024,
+    "packed": 512
+  }
+}

@@ -1,0 +1,1199 @@
+{
+  "buildings": [
+    {
+      "id": "way/301605795",
+      "name": "GT타워",
+      "status": "present_generic_facade",
+      "height": 130.0,
+      "heightSource": "OSM height",
+      "centroid": [
+        -148.19,
+        1.26
+      ],
+      "rings": [
+        [
+          [
+            -156.376,
+            -22.996
+          ],
+          [
+            -126.618,
+            -12.664
+          ],
+          [
+            -140.004,
+            25.515
+          ],
+          [
+            -169.752,
+            15.172
+          ],
+          [
+            -156.376,
+            -22.996
+          ]
+        ]
+      ],
+      "tags": {
+        "addr:city": "서울특별시",
+        "addr:district": "서초구",
+        "addr:housenumber": "411",
+        "addr:postcode": "06615",
+        "addr:street": "서초대로",
+        "addr:subdistrict": "서초동",
+        "building": "yes",
+        "building:levels": "24",
+        "height": "130",
+        "name": "GT타워",
+        "name:en": "GT Tower",
+        "name:ja": "GTタワー",
+        "name:ko": "GT타워",
+        "office": "yes",
+        "source": "survey",
+        "start_date": "2011",
+        "wikidata": "Q17063396"
+      },
+      "style": "wave_glass",
+      "geometryBasis": "cached OSM footprint; photo-guided authored facade",
+      "heightStatus": "cached OSM retained",
+      "polygons": [
+        {
+          "outer": [
+            [
+              -156.376,
+              -22.996
+            ],
+            [
+              -126.618,
+              -12.664
+            ],
+            [
+              -140.004,
+              25.515
+            ],
+            [
+              -169.752,
+              15.172
+            ],
+            [
+              -156.376,
+              -22.996
+            ]
+          ],
+          "holes": []
+        }
+      ]
+    },
+    {
+      "id": "way/504506979",
+      "name": "몬테소리빌딩",
+      "status": "present_generic_facade",
+      "height": 43.125,
+      "heightSource": "OSM levels × 3.45m",
+      "centroid": [
+        -67.15892428361343,
+        20.37013993843563
+      ],
+      "rings": [
+        [
+          [
+            -63.723,
+            10.172
+          ],
+          [
+            -64.62,
+            8.315
+          ],
+          [
+            -71.144,
+            5.976
+          ],
+          [
+            -78.326,
+            25.776
+          ],
+          [
+            -58.952,
+            32.751
+          ],
+          [
+            -56.529,
+            26.395
+          ],
+          [
+            -57.258,
+            24.934
+          ],
+          [
+            -63.723,
+            10.172
+          ]
+        ]
+      ],
+      "tags": {
+        "building": "yes",
+        "building:levels": "12.5",
+        "name": "몬테소리빌딩"
+      },
+      "style": "corner_media",
+      "geometryBasis": "399 Gangnam-daero address footprint plus adjacent named upper/front strip; union of cached OSM outlines",
+      "heightStatus": "cached OSM retained",
+      "sourceIds": [
+        "way/504506976",
+        "way/504506979"
+      ],
+      "bodyHeight": 35,
+      "polygons": [
+        {
+          "outer": [
+            [
+              -63.723,
+              10.172
+            ],
+            [
+              -64.62,
+              8.315
+            ],
+            [
+              -71.144,
+              5.976
+            ],
+            [
+              -78.326,
+              25.776
+            ],
+            [
+              -58.952,
+              32.751
+            ],
+            [
+              -56.529,
+              26.395
+            ],
+            [
+              -57.258,
+              24.934
+            ],
+            [
+              -63.723,
+              10.172
+            ]
+          ],
+          "holes": []
+        }
+      ]
+    },
+    {
+      "id": "way/194455125",
+      "name": "미진프라자",
+      "status": "present_generic_facade",
+      "height": 98.0,
+      "heightSource": "OSM height",
+      "centroid": [
+        84.52,
+        -30.42
+      ],
+      "rings": [
+        [
+          [
+            94.573,
+            -8.498
+          ],
+          [
+            86.543,
+            -11.416
+          ],
+          [
+            81.535,
+            -21.646
+          ],
+          [
+            79.313,
+            -22.166
+          ],
+          [
+            69.366,
+            -43.526
+          ],
+          [
+            67.337,
+            -47.913
+          ],
+          [
+            67.741,
+            -50.996
+          ],
+          [
+            87.329,
+            -44.791
+          ],
+          [
+            99.622,
+            -19.117
+          ],
+          [
+            94.573,
+            -8.498
+          ]
+        ]
+      ],
+      "tags": {
+        "addr:city": "서울특별시",
+        "addr:district": "강남구",
+        "addr:subdistrict": "역삼동",
+        "building": "yes",
+        "building:levels": "22",
+        "height": "98",
+        "name": "미진프라자",
+        "source": "Bing",
+        "start_date": "1996"
+      },
+      "style": "horizontal_glass",
+      "geometryBasis": "cached OSM footprint; photo-guided authored facade",
+      "heightStatus": "cached OSM retained",
+      "polygons": [
+        {
+          "outer": [
+            [
+              94.573,
+              -8.498
+            ],
+            [
+              86.543,
+              -11.416
+            ],
+            [
+              81.535,
+              -21.646
+            ],
+            [
+              79.313,
+              -22.166
+            ],
+            [
+              69.366,
+              -43.526
+            ],
+            [
+              67.337,
+              -47.913
+            ],
+            [
+              67.741,
+              -50.996
+            ],
+            [
+              87.329,
+              -44.791
+            ],
+            [
+              99.622,
+              -19.117
+            ],
+            [
+              94.573,
+              -8.498
+            ]
+          ],
+          "holes": []
+        }
+      ]
+    },
+    {
+      "id": "way/194455161",
+      "name": "아라타워",
+      "status": "present_generic_facade",
+      "height": 67.0,
+      "heightSource": "OSM height",
+      "centroid": [
+        -103.45,
+        -3.74
+      ],
+      "rings": [
+        [
+          [
+            -95.447,
+            17.831
+          ],
+          [
+            -85.474,
+            -10.163
+          ],
+          [
+            -92.463,
+            -12.792
+          ],
+          [
+            -91.466,
+            -15.422
+          ],
+          [
+            -92.545,
+            -15.821
+          ],
+          [
+            -91.603,
+            -18.161
+          ],
+          [
+            -90.614,
+            -17.793
+          ],
+          [
+            -90.052,
+            -19.281
+          ],
+          [
+            -109.799,
+            -26.726
+          ],
+          [
+            -122.089,
+            8.466
+          ],
+          [
+            -95.447,
+            17.831
+          ]
+        ]
+      ],
+      "tags": {
+        "addr:city": "서울특별시",
+        "addr:district": "서초구",
+        "addr:housenumber": "3",
+        "addr:postcode": "06615",
+        "addr:street": "서초대로77길",
+        "addr:subdistrict": "서초동",
+        "building": "office",
+        "building:levels": "14",
+        "height": "67",
+        "name": "아라타워",
+        "name:ko": "아라타워",
+        "source": "Bing",
+        "start_date": "2005"
+      },
+      "style": "stone_frame",
+      "geometryBasis": "cached OSM footprint; photo-guided authored facade",
+      "heightStatus": "cached OSM retained",
+      "polygons": [
+        {
+          "outer": [
+            [
+              -95.447,
+              17.831
+            ],
+            [
+              -85.474,
+              -10.163
+            ],
+            [
+              -92.463,
+              -12.792
+            ],
+            [
+              -91.466,
+              -15.422
+            ],
+            [
+              -92.545,
+              -15.821
+            ],
+            [
+              -91.603,
+              -18.161
+            ],
+            [
+              -90.614,
+              -17.793
+            ],
+            [
+              -90.052,
+              -19.281
+            ],
+            [
+              -109.799,
+              -26.726
+            ],
+            [
+              -122.089,
+              8.466
+            ],
+            [
+              -95.447,
+              17.831
+            ]
+          ],
+          "holes": []
+        }
+      ]
+    },
+    {
+      "id": "relation/8311183",
+      "name": "삼성생명 서초타워",
+      "status": "missing_from_active_scene",
+      "height": 136.0,
+      "heightSource": "cached OSM relation height; compare architecture source before production",
+      "centroid": [
+        -156.85,
+        -142.17
+      ],
+      "rings": [
+        [
+          [
+            -146.005,
+            -168.191
+          ],
+          [
+            -164.389,
+            -116.597
+          ],
+          [
+            -155.943,
+            -113.644
+          ],
+          [
+            -136.409,
+            -169.092
+          ],
+          [
+            -144.66,
+            -171.993
+          ],
+          [
+            -146.005,
+            -168.191
+          ]
+        ],
+        [
+          [
+            -181.049,
+            -156.066
+          ],
+          [
+            -192.43,
+            -124.767
+          ],
+          [
+            -189.044,
+            -123.55
+          ],
+          [
+            -177.707,
+            -154.86
+          ],
+          [
+            -181.049,
+            -156.066
+          ]
+        ]
+      ],
+      "holes": [],
+      "members": [
+        "way/504227058",
+        "way/504227060"
+      ],
+      "activeMembers": [],
+      "tags": {
+        "addr:city": "서울특별시",
+        "addr:district": "서초구",
+        "addr:housenumber": "4",
+        "addr:postcode": "06620",
+        "addr:street": "서초대로74길",
+        "addr:subdistrict": "서초동",
+        "building": "commercial",
+        "building:levels": "31;5;34;20",
+        "building:material": "glass",
+        "height": "136",
+        "name": "삼성생명 서초타워",
+        "name:en": "Samsung Life Insurance Seocho Tower",
+        "name:ja": "三星生命 瑞草タワー",
+        "name:ko": "삼성생명 서초타워",
+        "office": "insurance",
+        "type": "multipolygon"
+      },
+      "existingOverlapCandidates": [],
+      "style": "interlocking_horizontal",
+      "geometryBasis": "cached OSM footprint; photo-guided authored facade",
+      "heightStatus": "cached OSM retained; Samsung Life height discrepancy remains",
+      "polygons": [
+        {
+          "outer": [
+            [
+              -146.005,
+              -168.191
+            ],
+            [
+              -164.389,
+              -116.597
+            ],
+            [
+              -155.943,
+              -113.644
+            ],
+            [
+              -136.409,
+              -169.092
+            ],
+            [
+              -144.66,
+              -171.993
+            ],
+            [
+              -146.005,
+              -168.191
+            ]
+          ],
+          "holes": []
+        },
+        {
+          "outer": [
+            [
+              -181.049,
+              -156.066
+            ],
+            [
+              -192.43,
+              -124.767
+            ],
+            [
+              -189.044,
+              -123.55
+            ],
+            [
+              -177.707,
+              -154.86
+            ],
+            [
+              -181.049,
+              -156.066
+            ]
+          ],
+          "holes": []
+        }
+      ]
+    },
+    {
+      "id": "relation/8311184",
+      "name": "삼성물산 서초사옥",
+      "status": "missing_from_active_scene",
+      "height": 150.0,
+      "heightSource": "cached OSM relation height; compare architecture source before production",
+      "centroid": [
+        -133.54,
+        -236.84
+      ],
+      "rings": [
+        [
+          [
+            -131.094,
+            -256.789
+          ],
+          [
+            -150.292,
+            -263.335
+          ],
+          [
+            -151.55,
+            -259.679
+          ],
+          [
+            -157.091,
+            -243.433
+          ],
+          [
+            -162.164,
+            -228.463
+          ],
+          [
+            -112.854,
+            -212.024
+          ],
+          [
+            -107.826,
+            -226.983
+          ],
+          [
+            -111.079,
+            -228.169
+          ],
+          [
+            -105.661,
+            -244.346
+          ],
+          [
+            -132.353,
+            -253.133
+          ],
+          [
+            -131.094,
+            -256.789
+          ]
+        ]
+      ],
+      "holes": [],
+      "members": [
+        "way/504227063"
+      ],
+      "activeMembers": [],
+      "tags": {
+        "addr:city": "서울특별시",
+        "addr:district": "서초구",
+        "addr:housenumber": "14",
+        "addr:postcode": "06620",
+        "addr:street": "서초대로74길",
+        "addr:subdistrict": "서초동",
+        "building": "yes",
+        "building:levels": "32",
+        "building:material": "glass",
+        "height": "150",
+        "name": "삼성물산 서초사옥",
+        "name:en": "Samsung C&T Seocho Office",
+        "name:ja": "サムスン物産 瑞草社屋",
+        "name:ko": "삼성물산 서초사옥",
+        "office": "company",
+        "start_date": "2007",
+        "type": "multipolygon"
+      },
+      "existingOverlapCandidates": [],
+      "style": "interlocking_vertical",
+      "geometryBasis": "cached OSM footprint; photo-guided authored facade",
+      "heightStatus": "cached OSM retained",
+      "polygons": [
+        {
+          "outer": [
+            [
+              -131.094,
+              -256.789
+            ],
+            [
+              -150.292,
+              -263.335
+            ],
+            [
+              -151.55,
+              -259.679
+            ],
+            [
+              -157.091,
+              -243.433
+            ],
+            [
+              -162.164,
+              -228.463
+            ],
+            [
+              -112.854,
+              -212.024
+            ],
+            [
+              -107.826,
+              -226.983
+            ],
+            [
+              -111.079,
+              -228.169
+            ],
+            [
+              -105.661,
+              -244.346
+            ],
+            [
+              -132.353,
+              -253.133
+            ],
+            [
+              -131.094,
+              -256.789
+            ]
+          ],
+          "holes": []
+        }
+      ]
+    },
+    {
+      "id": "relation/8311185",
+      "name": "삼성전자 서초사옥",
+      "status": "missing_from_active_scene",
+      "height": 203.0,
+      "heightSource": "cached OSM relation height; compare architecture source before production",
+      "centroid": [
+        -67.01,
+        -166.7
+      ],
+      "rings": [
+        [
+          [
+            -80.411,
+            -204.801
+          ],
+          [
+            -78.388,
+            -204.066
+          ],
+          [
+            -109.495,
+            -116.383
+          ],
+          [
+            -67.088,
+            -101.776
+          ],
+          [
+            -53.991,
+            -140.237
+          ],
+          [
+            -50.929,
+            -139.314
+          ],
+          [
+            -24.185,
+            -215.349
+          ],
+          [
+            -68.357,
+            -230.164
+          ],
+          [
+            -73.934,
+            -214.373
+          ],
+          [
+            -76.563,
+            -215.316
+          ],
+          [
+            -80.411,
+            -204.801
+          ]
+        ]
+      ],
+      "holes": [],
+      "members": [
+        "way/504227057",
+        "way/504227056",
+        "way/504227055",
+        "way/504227054"
+      ],
+      "activeMembers": [],
+      "tags": {
+        "addr:city": "서울특별시",
+        "addr:district": "서초구",
+        "addr:housenumber": "11",
+        "addr:postcode": "06620",
+        "addr:street": "서초대로74길",
+        "addr:subdistrict": "서초동",
+        "building": "commercial",
+        "building:levels": "44",
+        "building:material": "glass",
+        "height": "203",
+        "name": "삼성전자 서초사옥",
+        "name:en": "Samsung Electronics Seocho Office",
+        "name:ja": "三星電子 瑞草社屋",
+        "name:ko": "삼성전자 서초사옥",
+        "office": "company",
+        "start_date": "2008",
+        "type": "multipolygon"
+      },
+      "existingOverlapCandidates": [],
+      "style": "interlocking_tall",
+      "geometryBasis": "cached OSM footprint; photo-guided authored facade",
+      "heightStatus": "cached OSM retained",
+      "polygons": [
+        {
+          "outer": [
+            [
+              -80.411,
+              -204.801
+            ],
+            [
+              -78.388,
+              -204.066
+            ],
+            [
+              -109.495,
+              -116.383
+            ],
+            [
+              -67.088,
+              -101.776
+            ],
+            [
+              -53.991,
+              -140.237
+            ],
+            [
+              -50.929,
+              -139.314
+            ],
+            [
+              -24.185,
+              -215.349
+            ],
+            [
+              -68.357,
+              -230.164
+            ],
+            [
+              -73.934,
+              -214.373
+            ],
+            [
+              -76.563,
+              -215.316
+            ],
+            [
+              -80.411,
+              -204.801
+            ]
+          ],
+          "holes": []
+        }
+      ]
+    },
+    {
+      "id": "relation/19640833",
+      "name": "부띠크모나코",
+      "status": "missing_from_active_scene",
+      "height": 117.0,
+      "heightSource": "cached OSM relation height; compare architecture source before production",
+      "centroid": [
+        -270.21,
+        -63.41
+      ],
+      "rings": [
+        [
+          [
+            -253.435,
+            -38.132
+          ],
+          [
+            -250.345,
+            -46.833
+          ],
+          [
+            -252.491,
+            -47.532
+          ],
+          [
+            -250.621,
+            -53.222
+          ],
+          [
+            -248.234,
+            -52.45
+          ],
+          [
+            -248.932,
+            -50.315
+          ],
+          [
+            -244.72,
+            -48.95
+          ],
+          [
+            -238.403,
+            -66.988
+          ],
+          [
+            -243.09,
+            -68.632
+          ],
+          [
+            -244.434,
+            -64.819
+          ],
+          [
+            -251.099,
+            -67.143
+          ],
+          [
+            -249.671,
+            -71.203
+          ],
+          [
+            -246.626,
+            -70.223
+          ],
+          [
+            -245.177,
+            -74.505
+          ],
+          [
+            -261.682,
+            -80.464
+          ],
+          [
+            -263.345,
+            -75.822
+          ],
+          [
+            -270.554,
+            -78.38
+          ],
+          [
+            -268.891,
+            -83.021
+          ],
+          [
+            -285.134,
+            -89.097
+          ],
+          [
+            -288.385,
+            -80.081
+          ],
+          [
+            -285.631,
+            -79.095
+          ],
+          [
+            -287.554,
+            -73.782
+          ],
+          [
+            -289.8,
+            -74.59
+          ],
+          [
+            -289.256,
+            -76.1
+          ],
+          [
+            -293.739,
+            -77.704
+          ],
+          [
+            -300.057,
+            -59.754
+          ],
+          [
+            -294.098,
+            -57.715
+          ],
+          [
+            -295.156,
+            -54.651
+          ],
+          [
+            -297.241,
+            -55.362
+          ],
+          [
+            -299.0,
+            -50.274
+          ],
+          [
+            -287.574,
+            -46.085
+          ],
+          [
+            -284.846,
+            -53.913
+          ],
+          [
+            -264.789,
+            -46.863
+          ],
+          [
+            -266.336,
+            -42.601
+          ],
+          [
+            -253.435,
+            -38.132
+          ]
+        ]
+      ],
+      "holes": [],
+      "members": [
+        "way/504791072",
+        "way/504791073"
+      ],
+      "activeMembers": [],
+      "tags": {
+        "addr:city": "서울특별시",
+        "addr:district": "서초구",
+        "addr:housenumber": "397",
+        "addr:postcode": "06616",
+        "addr:street": "서초대로",
+        "addr:subdistrict": "서초동",
+        "building": "apartments",
+        "building:flats": "172",
+        "building:levels": "27",
+        "height": "117",
+        "name": "부띠크모나코",
+        "name:en": "Boutique Monaco",
+        "name:ja": "ブティック モナコ",
+        "name:ko": "부띠크모나코",
+        "start_date": "2008",
+        "type": "multipolygon",
+        "wikidata": "Q4950454"
+      },
+      "existingOverlapCandidates": [],
+      "style": "carved_residential",
+      "geometryBasis": "cached OSM footprint; photo-guided authored facade",
+      "heightStatus": "cached OSM retained",
+      "polygons": [
+        {
+          "outer": [
+            [
+              -253.435,
+              -38.132
+            ],
+            [
+              -250.345,
+              -46.833
+            ],
+            [
+              -252.491,
+              -47.532
+            ],
+            [
+              -250.621,
+              -53.222
+            ],
+            [
+              -248.234,
+              -52.45
+            ],
+            [
+              -248.932,
+              -50.315
+            ],
+            [
+              -244.72,
+              -48.95
+            ],
+            [
+              -238.403,
+              -66.988
+            ],
+            [
+              -243.09,
+              -68.632
+            ],
+            [
+              -244.434,
+              -64.819
+            ],
+            [
+              -251.099,
+              -67.143
+            ],
+            [
+              -249.671,
+              -71.203
+            ],
+            [
+              -246.626,
+              -70.223
+            ],
+            [
+              -245.177,
+              -74.505
+            ],
+            [
+              -261.682,
+              -80.464
+            ],
+            [
+              -263.345,
+              -75.822
+            ],
+            [
+              -270.554,
+              -78.38
+            ],
+            [
+              -268.891,
+              -83.021
+            ],
+            [
+              -285.134,
+              -89.097
+            ],
+            [
+              -288.385,
+              -80.081
+            ],
+            [
+              -285.631,
+              -79.095
+            ],
+            [
+              -287.554,
+              -73.782
+            ],
+            [
+              -289.8,
+              -74.59
+            ],
+            [
+              -289.256,
+              -76.1
+            ],
+            [
+              -293.739,
+              -77.704
+            ],
+            [
+              -300.057,
+              -59.754
+            ],
+            [
+              -294.098,
+              -57.715
+            ],
+            [
+              -295.156,
+              -54.651
+            ],
+            [
+              -297.241,
+              -55.362
+            ],
+            [
+              -299.0,
+              -50.274
+            ],
+            [
+              -287.574,
+              -46.085
+            ],
+            [
+              -284.846,
+              -53.913
+            ],
+            [
+              -264.789,
+              -46.863
+            ],
+            [
+              -266.336,
+              -42.601
+            ],
+            [
+              -253.435,
+              -38.132
+            ]
+          ],
+          "holes": []
+        }
+      ]
+    }
+  ],
+  "projection": {
+    "crs": "EPSG:32652",
+    "originENM": [
+      325647.72002259735,
+      4151955.5545114866
+    ],
+    "originWgs84": [
+      127.02762,
+      37.49808
+    ]
+  },
+  "collisionAdditions": 5,
+  "routeIntersections": []
+}

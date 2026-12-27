@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "purpose": "A restrained pale wood PBR source for small indoor furniture. The source map is retained as an authored material input, never as a photo reference or place-specific texture.",
+  "usageRule": "Use the three listed maps together in a PBR material: Color as sRGB; Roughness and NormalGL as Non-Color. Keep the 1 m scale, then visually validate small furniture for repeat visibility before export.",
+  "provider": "Poly Haven",
+  "asset": {
+    "id": "white_maple_veneer",
+    "name": "White Maple Veneer",
+    "author": "Jenelle van Heerden",
+    "assetPage": "https://polyhaven.com/a/white_maple_veneer",
+    "apiUrl": "https://api.polyhaven.com/assets?t=textures&c=wood",
+    "filesApiUrl": "https://api.polyhaven.com/files/white_maple_veneer",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://polyhaven.com/license",
+    "declaredDimensionsCm": [100, 100],
+    "resolution": "1K JPG (1024 × 1024)",
+    "selection": "Visually checked against Wood049: pale maple color, fine low-contrast grain, smooth satin appearance, no large knots, boards, or rustic wear. Intended for compact indoor furniture surfaces.",
+    "maps": [
+      {
+        "kind": "baseColor",
+        "path": "assets-src/textures/cc0/life-wood/white-maple-veneer/white_maple_veneer_1K_Color.jpg",
+        "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_maple_veneer/white_maple_veneer_diff_1k.jpg",
+        "sha256": "0cdcb6d726ca7e6039ab0eeb2b1828a0ef188b43c2370972cf6eebeaff76aaa0",
+        "bytes": 443279
+      },
+      {
+        "kind": "roughness",
+        "path": "assets-src/textures/cc0/life-wood/white-maple-veneer/white_maple_veneer_1K_Roughness.jpg",
+        "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_maple_veneer/white_maple_veneer_rough_1k.jpg",
+        "sha256": "6bacc0bae40c52759e91d77555baad27f9e8cb2bec471d755726262539e6df02",
+        "bytes": 721797
+      },
+      {
+        "kind": "normalGL",
+        "path": "assets-src/textures/cc0/life-wood/white-maple-veneer/white_maple_veneer_1K_NormalGL.jpg",
+        "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_maple_veneer/white_maple_veneer_nor_gl_1k.jpg",
+        "sha256": "fb63ac49ab9a8f1e650a7886e570bfb46a1970d73b9a943c29015f3f111078fc",
+        "bytes": 275968
+      }
+    ],
+    "retrievedAt": "2026-09-10"
+  },
+  "totalBytes": 1441044
+}

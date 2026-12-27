@@ -1,0 +1,275 @@
+/* Main-game visual system. Title and legacy outings keep their own theme. */
+.travel-game {
+ --hud-surface:rgba(32,40,45,.88);--hud-sheet:rgba(32,40,45,.98);--hud-text:#f3f2ed;--hud-muted:#b5bec1;--hud-accent:#8cc7cf;--hud-line:rgba(243,242,237,.18);
+ --holo-surface:var(--hud-surface);--holo-text:var(--hud-text);--holo-edge:var(--hud-accent);--travel-ink:#20282d;--travel-paper:var(--hud-text);--travel-gold:var(--hud-accent);--travel-brass:var(--hud-accent);--travel-muted:var(--hud-muted);
+ --hud-blur:0px;--hud-backdrop:none;font-family:SUIT,sans-serif;color:var(--hud-text);max-width:none;padding:0;
+}
+/* 1-3 (`hudFlat`): the HUD surface is already 88% opaque, so Quality can drop the blur over the 3D view. */
+.travel-game[data-quality=high]:not([data-hud-flat]){--hud-blur:6px;--hud-backdrop:blur(6px)}
+.travel-game button,.travel-game select {font:inherit;font-size:14px;line-height:1.4;min-height:44px;border-radius:8px;max-width:100%;}
+.travel-game button{color:var(--hud-text);cursor:pointer}
+.travel-game button:disabled{opacity:.5;cursor:default}
+.travel-game :focus-visible{outline:2px solid var(--hud-accent);outline-offset:3px}
+.travel-game :is(.travel-location,.travel-objective,.travel-weather,.travel-action-dock,.travel-hud-tools,.travel-guide-copy,.travel-look-hint,.travel-notice,.travel-save-warning,.travel-photo-recent){color:var(--hud-text);background:var(--hud-surface);border:1px solid var(--hud-line);border-radius:10px;box-shadow:0 4px 16px #0002;outline:0;backdrop-filter:var(--hud-backdrop);-webkit-backdrop-filter:var(--hud-backdrop);}
+.travel-game .travel-primary{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:48px;padding:12px 16px;background:var(--hud-accent);color:#20282d;border:1px solid transparent;border-radius:8px;font-weight:650;text-align:center;white-space:normal}
+.travel-game .travel-primary:hover:not(:disabled){background:#a3d6dc}
+.travel-game .travel-icon{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;flex:none;color:var(--hud-text);background:var(--hud-surface);border:1px solid var(--hud-line);border-radius:8px;box-shadow:none}
+.travel-game .travel-icon:hover{border-color:var(--hud-accent)}
+.travel-game .language-switcher{display:flex;flex-wrap:nowrap;gap:4px;padding:4px;background:var(--hud-surface);border:1px solid var(--hud-line);border-radius:8px}
+.travel-game .language-switcher button{padding:8px 10px;min-width:44px;background:none;color:var(--hud-text);border:1px solid transparent;font-size:13px;white-space:nowrap}
+.travel-game .language-switcher button[aria-pressed=true]{background:var(--hud-accent);color:#20282d;border-color:transparent}
+.travel-game .travel-language{position:absolute;top:var(--hud-top);right:var(--hud-right);bottom:auto;z-index:12}
+.travel-game .travel-hud{top:var(--hud-top);left:var(--hud-edge);right:calc(var(--hud-right) + 56px);gap:16px;align-items:flex-start;pointer-events:none}
+.travel-game .travel-location{min-height:44px;padding:10px 14px;max-width:340px;gap:8px;font-size:16px;font-weight:650;line-height:1.5}
+.travel-game .travel-location svg{color:var(--hud-accent);flex:none}
+.travel-game .travel-top-actions{display:flex;gap:8px;margin-top:60px;padding:0;background:none!important;border:0;box-shadow:none;backdrop-filter:none}
+.travel-game.is-language-hidden .travel-top-actions{margin-top:0}
+.travel-game .travel-weather{padding:10px 14px;min-height:44px;display:flex;align-items:center;font:14px/1.4 SUIT,sans-serif;letter-spacing:0;font-variant-numeric:tabular-nums;color:var(--hud-text)}
+.travel-game .travel-weather.is-tutorial{outline:2px solid var(--hud-accent);outline-offset:2px;animation:none}
+.travel-game .travel-floating-settings{position:absolute;right:var(--hud-right);top:calc(var(--hud-top) + 60px);z-index:13}
+.travel-game.is-language-hidden .travel-floating-settings{top:var(--hud-top)}
+.travel-game .travel-objective{top:calc(var(--hud-top) + 56px);left:var(--hud-edge);width:min(310px,calc(100% - 48px));max-width:none;padding:14px 16px;border:1px solid var(--hud-line)}
+.travel-game .travel-objective h1{font:650 18px/1.45 SUIT,sans-serif;margin:4px 0 0;color:var(--hud-text);letter-spacing:0;overflow-wrap:anywhere}
+.travel-game .travel-objective-heading>div>span{font:12px/1.5 SUIT,sans-serif;color:var(--hud-muted)}
+.travel-game .travel-objective-heading{display:flex;gap:8px;align-items:center}
+.travel-game .travel-objective-heading>div{min-width:0;flex:1}
+.travel-game .travel-objective-toggle,.travel-game .travel-more{display:none}
+.travel-game .travel-objective-detail{display:block}
+.travel-game .travel-objective-detail>button{display:none}
+.travel-game .travel-lap{display:block;color:var(--hud-muted);font-size:13px;line-height:1.5;margin-top:8px}
+.travel-game .travel-stamina{padding-top:12px;margin-top:12px;border-top:1px solid var(--hud-line)}
+.travel-game .travel-stamina-head{display:flex;align-items:center;justify-content:space-between;gap:12px;font:13px/1.5 SUIT,sans-serif;font-variant-numeric:tabular-nums}
+.travel-game .travel-stamina-head span{display:flex;align-items:center;gap:8px;color:var(--hud-muted)}
+.travel-game .travel-stamina-head strong{color:var(--hud-text);font-size:14px;font-weight:600}
+.travel-game .travel-stamina-track{height:5px;margin:8px 0;background:#f3f2ed22;border:0;border-radius:4px;overflow:hidden}
+.travel-game .travel-stamina-track i{display:block;height:100%;background:var(--hud-accent);transition:width 160ms linear}
+.travel-game .travel-stamina small{font-size:12px;color:var(--hud-muted);line-height:1.5}
+.travel-game .travel-stamina.is-low .travel-stamina-track i{background:#d7caa7}
+.travel-game .travel-stamina.is-low small{color:#e7d9b8}
+.travel-game .travel-stamina.is-empty .travel-stamina-track i{background:#ddb5a5}
+.travel-game .travel-action-dock{bottom:calc(var(--hud-bottom) + 8px);left:50%;right:auto;transform:translateX(-50%);width:max-content;max-width:min(580px,calc(100% - 48px));padding:8px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;z-index:9;animation:hud-appear 160ms ease-out}
+.travel-game .travel-action-dock:empty{display:none}
+.travel-game .travel-interact.travel-primary{background:none;color:var(--hud-text);border:0;min-height:56px;padding:8px 12px;font-size:16px;gap:12px}
+.travel-game .travel-interact>span{border:0;padding:0;line-height:1.4;font-size:16px;max-width:360px;overflow-wrap:anywhere}
+.travel-game .travel-interact kbd{display:grid;place-items:center;flex:none;min-width:36px;height:36px;background:var(--hud-text);color:#20282d;border:0;border-radius:6px;font:650 17px/1 SUIT,sans-serif}
+.travel-game .travel-secondary{position:relative;flex:none}
+.travel-game .travel-action-dock button:not(.travel-primary){display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:8px 12px;color:var(--hud-text);background:none;border:1px solid var(--hud-line);border-radius:8px;white-space:normal}
+.travel-game .travel-secondary-actions{position:absolute;bottom:calc(100% + 12px);right:0;width:240px;max-height:40dvh;overflow:auto;display:flex;flex-direction:column;gap:4px;padding:8px;background:var(--hud-sheet);border:1px solid var(--hud-line);border-radius:10px;box-shadow:0 6px 24px #0004}
+.travel-game .travel-secondary-actions button{width:100%;justify-content:flex-start!important;text-align:left}
+.travel-game .travel-action-dock>small{flex-basis:100%;text-align:center;color:var(--hud-muted);font-size:13px;line-height:1.5}
+.travel-game .travel-action-strip{width:min(640px,calc(100% - 48px));max-width:none;flex-wrap:nowrap;padding:12px 16px;gap:16px}
+.travel-game .travel-action-status{flex:1;min-width:0;display:grid;gap:7px}
+.travel-game .travel-action-status>span{font:650 16px/1.4 Pretendard,SUIT,sans-serif;overflow-wrap:anywhere}
+.travel-game .travel-action-progress{width:100%;height:4px;background:#f3f2ed22;border:0;border-radius:4px;overflow:hidden}
+.travel-game .travel-action-progress span{display:block;height:100%;background:var(--hud-accent)}
+.travel-game .travel-action-strip-buttons{display:flex;align-items:center;gap:8px;flex:none}
+.travel-game .travel-action-strip-buttons .travel-finish-view{min-height:44px;padding:8px 12px}
+.travel-game .travel-photo{position:absolute;right:var(--hud-right);bottom:calc(var(--hud-bottom) + 8px);z-index:8}
+.travel-game .travel-waypoint{position:absolute;z-index:4;transform:translate(-50%,-100%);padding:0;border:0;background:none;display:flex;align-items:center;flex-direction:column;gap:4px;min-width:44px;min-height:44px;max-width:100px;filter:none;transition:none}
+.travel-game .travel-waypoint-label{display:flex;flex-direction:column;align-items:center;gap:4px;padding:4px 8px;border:0;border-radius:8px;background:var(--hud-surface);color:var(--hud-text);width:max-content;max-width:100%;font-variant-numeric:tabular-nums}
+.travel-game .travel-waypoint-label>svg{color:var(--hud-accent);width:18px;height:18px}
+.travel-game .travel-waypoint small{font:14px/1.2 SUIT,sans-serif;color:var(--hud-text);border:0;padding:0;white-space:nowrap}
+.travel-game .travel-waypoint-arrow{color:var(--hud-text);width:18px;height:18px}
+.travel-game .travel-waypoint.is-near{display:none}
+.travel-game .travel-hud-tools{display:none}
+.travel-game .travel-look-hint{position:absolute;left:var(--hud-edge);bottom:calc(var(--hud-bottom) + 8px);transform:none;max-width:360px;padding:8px 12px;z-index:4;display:flex;flex-wrap:wrap;gap:4px 12px;pointer-events:none;text-align:left;font-size:12px;line-height:1.5}
+.travel-game .travel-look-hint>span{display:flex;align-items:center;gap:8px}
+.travel-game .travel-look-hint kbd{padding:2px 5px;border:1px solid var(--hud-line);border-radius:4px;font:inherit;color:var(--hud-text)}
+.travel-game .life-pad{display:none}
+.travel-game[data-input=keyboard] :is(.life-touch-movement,.life-touch-run){display:none}
+.travel-game[data-input=touch] :is(.life-touch-movement,.life-touch-run){display:block}
+.travel-game .life-touch-run{background:var(--hud-surface);color:var(--hud-text);border:1px solid var(--hud-line);border-radius:8px;min-width:76px;min-height:44px;left:calc(var(--hud-edge) + 8px);bottom:calc(var(--hud-bottom) + 154px)}
+.travel-game .life-touch-run[aria-pressed=true]{border-color:var(--hud-accent);background:#35484d}
+.travel-game .life-touch-movement{left:var(--hud-edge);bottom:var(--hud-bottom)}
+.travel-game .life-touch-movement>span{display:none}
+.travel-game .life-joystick{width:112px;height:112px;background:var(--hud-surface);border:1px solid var(--hud-line);box-shadow:none}
+.travel-game .life-joystick-cross{color:#f3f2ed22}
+.travel-game .life-joystick-thumb{background:#45565b;border:1px solid var(--hud-accent);box-shadow:0 2px 6px #0002}
+.travel-game[data-hud-mode]:not([data-hud-mode=explore]) :is(.life-pad,.life-touch-movement,.life-touch-run,.travel-look-hint,.travel-waypoint){display:none}
+.travel-game[data-hud-mode=panel] :is(.travel-hud,.travel-objective){opacity:.2;pointer-events:none}
+.travel-game .travel-feedback{position:absolute;top:calc(var(--hud-top) + 112px);left:50%;transform:translateX(-50%);display:flex;align-items:center;flex-direction:column;gap:8px;z-index:14;width:min(440px,calc(100% - 24px));pointer-events:none}
+.travel-game .travel-feedback>:is(.travel-notice,.travel-save-warning,.travel-photo-recent){position:static;inset:auto;transform:none;margin:0;width:max-content;max-width:100%;padding:10px 14px;font-size:14px;line-height:1.5;overflow-wrap:anywhere;pointer-events:auto}
+.travel-game .travel-save-warning,.travel-game .travel-modal-notice{border-color:#ddb5a5;color:var(--hud-text)}
+.travel-game .travel-notice button,.travel-game .travel-modal-notice button{margin-left:8px;min-width:44px;background:none;border:0;color:var(--hud-text)}
+.travel-game .travel-photo-recent{display:flex;gap:10px;align-items:center}
+.travel-game .travel-photo-recent img{width:64px;height:48px;object-fit:cover;border:1px solid var(--hud-line);border-radius:6px}
+/* Keep the existing portrait sizes and art; only the surrounding dialogue changes. */
+.travel-game .travel-guide{--portrait:clamp(200px,22vw,320px);--guide-text-size:clamp(17px,1.35vw,19px);position:absolute;inset:auto 0 var(--hud-bottom);transform:none;width:min(1080px,100%);margin-inline:auto;padding:0 20px 24px clamp(190px,22vw,300px);display:flex;align-items:flex-end;min-height:0;filter:none;isolation:isolate;pointer-events:none;z-index:10}
+.travel-game .travel-guide-portrait{position:absolute;width:var(--portrait);height:calc(var(--portrait) * .8333);min-width:0;left:-8px;top:auto;bottom:0;margin:0;z-index:1;pointer-events:none;filter:drop-shadow(0 4px 8px #0002)}
+.travel-game .travel-guide-copy{position:relative;display:flex;flex-direction:column;align-items:stretch;gap:16px;width:100%;min-width:0;min-height:0;max-height:calc(100dvh - 96px);padding:22px 28px;overflow:auto;z-index:3;pointer-events:auto;border:1px solid var(--hud-line);background:var(--hud-sheet);border-radius:10px}
+.travel-game .travel-guide-copy>span{position:static;align-self:flex-start;max-width:100%;padding:0;border:0;background:none;color:var(--hud-muted);font-size:13px;font-weight:650;line-height:1.5}
+.travel-game .travel-guide-copy p{font:450 var(--guide-text-size)/1.75 SUIT,"Apple SD Gothic Neo",system-ui,sans-serif;color:var(--hud-text);margin:0;max-inline-size:62ch;word-break:normal;overflow-wrap:break-word;text-wrap:pretty;letter-spacing:0;flex-shrink:1}
+.travel-game .travel-guide-copy :is(p,button):lang(ko){word-break:keep-all}
+.travel-game .travel-guide[data-reading-mode=question] #travel-guide-text{text-wrap:balance}
+.travel-game .travel-guide-copy .travel-guide-reply{font-size:min(var(--guide-text-size),17px);color:#c6ced1}
+.travel-game .travel-guide-copy .travel-guide-options{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));width:100%;gap:8px;flex:none}
+.travel-game .travel-guide-options button{min-height:44px;padding:12px 14px;background:none;color:var(--hud-text);border:1px solid var(--hud-line);border-radius:8px;font-size:15px;font-weight:500;text-align:left;line-height:1.6;overflow-wrap:break-word;text-wrap:pretty}
+.travel-game .travel-guide-options button[aria-pressed=true]{border-color:var(--hud-accent);background:#35484d;box-shadow:none}
+/* An answer locks the choices; the correct one carries a check and its label, the rest step back. */
+.travel-game .travel-guide-copy .travel-guide-options{box-sizing:border-box;padding:4px;border-radius:12px}
+.travel-game .travel-guide-options:focus-visible{outline:2px solid var(--hud-accent);outline-offset:-2px}
+.travel-game .travel-guide-options button{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 10px}
+.travel-game .travel-guide-options button[aria-disabled=true]{cursor:default}
+.travel-game .travel-guide-options button[aria-disabled=true]:not([aria-pressed=true]):not(.is-correct){color:var(--hud-muted)}
+.travel-game .travel-guide-options button.is-correct{border-color:var(--hud-accent);box-shadow:inset 0 0 0 1px var(--hud-accent)}
+.travel-game .travel-guide-mark{display:inline-flex;align-items:center;gap:4px;color:var(--hud-accent);font-size:13px;font-weight:650;line-height:1.4;white-space:nowrap}
+.travel-game .travel-guide-copy .travel-guide-actions{display:flex;flex-direction:row;align-self:stretch;justify-content:flex-end;align-items:center;gap:8px;flex-wrap:wrap;flex:none}
+.travel-game .travel-guide-actions small{margin-right:auto;color:var(--hud-muted);font-variant-numeric:tabular-nums}
+.travel-game .travel-guide-actions button{font-size:15px;line-height:1.5;overflow-wrap:break-word;text-wrap:pretty}
+.travel-game .travel-guide-actions button:not(.travel-primary){background:none;border:0;color:var(--hud-muted);min-height:44px;padding:8px 12px;font-size:14px}
+/* Native modal behaviour remains intact; this skin is opt-in for the main game. */
+.travel-game .travel-game-dialog{box-sizing:border-box;display:none;width:min(640px,calc(100vw - 24px));max-height:calc(100dvh - 24px);padding:0;color:var(--hud-text);background:var(--hud-sheet);border:1px solid var(--hud-line);border-radius:10px;font:16px/1.6 SUIT,sans-serif;box-shadow:0 16px 48px #0004;overflow:hidden;scrollbar-color:var(--hud-muted) #20282d}
+.travel-game .travel-game-dialog[open]{display:flex;flex-direction:column}
+.travel-game .travel-game-dialog::backdrop{background:#10181d55}
+.travel-game .travel-game-dialog>header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px 16px;flex:none;border-bottom:1px solid var(--hud-line)}
+.travel-game .travel-game-dialog h2{font-size:24px;font-weight:650;color:var(--hud-text);margin:0}
+.travel-game .travel-dialog-body{padding:16px 24px 24px;min-height:0;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;flex:1}
+.travel-game .travel-dialog-language{margin:0 0 16px;flex:none}
+.travel-game .travel-game-dialog button:not(.travel-primary):not(.travel-icon){min-height:44px;padding:10px 12px;background:none;color:var(--hud-text);border:1px solid var(--hud-line);border-radius:8px;font-size:14px;white-space:normal;line-height:1.45}
+.travel-game .travel-game-dialog a{color:var(--hud-accent)}
+.travel-game .travel-game-dialog select{max-width:100%;min-height:44px;padding:10px 12px;border:1px solid var(--hud-line);border-radius:8px;color:var(--hud-text);background:#20282d;font:14px/1.4 SUIT,sans-serif}
+.travel-game .travel-game-dialog option{background:#20282d;color:var(--hud-text)}
+.travel-game .travel-game-dialog p{line-height:1.6;overflow-wrap:anywhere}
+.travel-game .travel-dialog-footer{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:16px 24px;border-top:1px solid var(--hud-line);background:#20282d;flex:none}
+.travel-game .travel-modal-notice{background:#3c3331;padding:8px 24px;border-bottom:1px solid #ddb5a544;flex:none;font-size:14px}
+.travel-game .travel-modal-notice p{margin:0}
+.travel-game .travel-settings-dialog{width:clamp(440px,38vw,640px);margin-right:var(--hud-right);margin-left:auto}
+.travel-game .travel-settings-content{display:flex;flex-direction:column;gap:0}
+.travel-game .travel-setting-row{display:flex;align-items:center;justify-content:space-between;gap:16px;min-width:0;min-height:64px;padding:12px 0;margin:0;border-bottom:1px solid var(--hud-line);font-size:16px}
+.travel-game .travel-setting-row>span{display:flex;align-items:center;gap:8px;flex:none}
+.travel-game .travel-setting-row select{width:min(220px,55%)}
+.travel-game .travel-volume-row{min-height:52px;justify-content:flex-start}
+.travel-game .travel-setting-row.travel-volume-row>span{flex:0 0 40%;max-width:40%;min-width:0;overflow-wrap:anywhere}
+.travel-game .travel-volume-row input[type=range]{flex:1 1 auto;min-width:0;accent-color:var(--hud-accent)}
+.travel-game .travel-volume-row output{flex:none;width:3.2em;text-align:right;font-variant-numeric:tabular-nums}
+.travel-game .travel-volume-row input:disabled,.travel-game .travel-volume-row input:disabled+output{opacity:.45}
+.travel-game .travel-setting-row .language-switcher{background:none;border:0;padding:0}
+.travel-game .travel-setting-row .language-switcher button{padding:8px;white-space:nowrap}
+.travel-game .travel-setting-row .language-switcher button[aria-pressed=true]{background:var(--hud-accent);color:#20282d;border-color:transparent}
+.travel-game .travel-game-dialog .travel-switch{width:60px;height:44px;min-height:44px;padding:10px!important;border:0!important;position:relative;background:none}
+.travel-game .travel-switch::before{content:'';position:absolute;inset:10px 0;background:#5a6468;border-radius:20px}
+.travel-game .travel-switch[aria-checked=true]::before{background:var(--hud-accent)}
+.travel-game .travel-switch span{position:absolute;top:12px;left:2px;width:20px;height:20px;border-radius:50%;background:var(--hud-text)}
+.travel-game .travel-switch[aria-checked=true] span{left:38px}
+.travel-game .travel-fullscreen{display:inline-flex;align-items:center;justify-content:center;gap:8px;max-width:60%}
+.travel-game .travel-settings-shortcuts{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:20px 0 12px}
+.travel-game .travel-settings-shortcuts button{display:flex;align-items:center;justify-content:center;gap:8px;text-align:center}
+.travel-game .travel-settings-shortcuts button svg{flex:none}
+.travel-game .travel-settings-content>small{color:var(--hud-muted);line-height:1.5}
+.travel-game .travel-settings-links{display:flex;justify-content:space-between;gap:8px;margin-top:8px}
+.travel-game .travel-settings-links>button{border:0!important;font-size:12px!important;color:var(--hud-muted)!important;flex:1;padding:8px!important}
+.travel-game .travel-country-dialog .travel-dialog-body{display:flex;flex-direction:column}
+.travel-game .travel-country-dialog .travel-country{flex:1;min-height:0}
+.travel-game .travel-country-actions{border-color:var(--hud-line)}
+.travel-game .travel-memories svg{color:var(--hud-accent)}
+.travel-game :is(.travel-record-tabs,.travel-field-tabs){border-color:var(--hud-line)}
+.travel-game :is(.travel-record-tabs,.travel-field-tabs) button[aria-selected=true]{color:var(--hud-accent);background:#35484d;border-color:var(--hud-accent)}
+.travel-game .travel-field-dialog{width:min(900px,calc(100vw - 24px))}
+.travel-game :is(.travel-food-photo,.travel-place-photo){border-color:var(--hud-line);background:#20282d}
+.travel-game :is(.travel-food-photo,.travel-place-photo) figcaption{color:var(--hud-text)}
+.travel-game :is(.travel-food-photo,.travel-place-photo) small{color:var(--hud-muted)}
+.travel-game .travel-place-photo img{background:#161e23}
+.travel-game .travel-swatches button[aria-pressed=true]{outline:2px solid var(--hud-accent)}
+/* Photography retains its existing framing and storage controls. */
+.travel-game .travel-photo-mode>header>div,.travel-game .travel-photo-mode>footer{background:var(--hud-surface);color:var(--hud-text);border:1px solid var(--hud-line);border-radius:10px;box-shadow:0 4px 16px #0002}
+.travel-game .travel-photo-mode button{background:var(--hud-surface);color:var(--hud-text);border:1px solid var(--hud-line);min-height:44px;font-size:14px;border-radius:8px}
+.travel-game .travel-photo-mode :is(.travel-shutter,.travel-primary){background:var(--hud-accent)!important;color:#20282d!important;border-color:transparent;min-height:56px}
+.travel-game .travel-photo-mode h1{font-size:18px;color:var(--hud-text);line-height:1.45}
+.travel-game .travel-photo-mode>header{left:var(--hud-edge);right:calc(var(--hud-right) + 56px);top:calc(var(--hud-top) + 60px)}
+.travel-game.is-language-hidden .travel-photo-mode>header{top:var(--hud-top)}
+.travel-game .travel-photo-mode>footer{bottom:var(--hud-bottom);width:min(640px,calc(100% - 24px));padding:12px 16px;max-height:45dvh;overflow:auto}
+.travel-game .travel-photo-mode .travel-photo-status{color:var(--hud-text);font-size:14px;line-height:1.5}
+.travel-game .travel-photo-mode .travel-photo-status.is-ready{color:var(--hud-accent)}
+.travel-game .travel-photo-mode .travel-subject-frame i{border-color:var(--hud-text)}
+.travel-game .travel-photo-mode .travel-subject-frame.is-ready i{border-color:var(--hud-accent)}
+.travel-game .travel-photo-mode.is-preview .travel-photo-preview{top:calc(var(--hud-top) + 128px);bottom:calc(var(--hud-bottom) + 128px);left:var(--hud-edge);right:var(--hud-right)}
+.travel-game .travel-photo-preview img{border:1px solid var(--hud-line)!important;background:#20282d!important;border-radius:8px;animation:hud-appear 160ms ease-out!important}
+.travel-game .travel-photo-mode.is-preview>footer{bottom:var(--hud-bottom)}
+.travel-game .travel-photo-mode .travel-photo-observe{color:var(--hud-muted);font-size:14px}
+@keyframes hud-appear{from{opacity:.6}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.travel-game *, .travel-game *::before,.travel-game *::after{animation:none!important;transition:none!important}}
+@media(prefers-reduced-transparency:reduce),(prefers-contrast:more){.travel-game{--hud-surface:#20282d;--hud-sheet:#20282d;--hud-blur:0px;--hud-backdrop:none;--hud-line:#b5bec1}}
+@media(forced-colors:active){.travel-game{--hud-surface:Canvas;--hud-sheet:Canvas;--hud-text:CanvasText;--hud-muted:CanvasText;--hud-accent:Highlight;--hud-line:CanvasText;--hud-blur:0px;--hud-backdrop:none}.travel-game button,.travel-game select{forced-color-adjust:auto}.travel-game .travel-primary,.travel-game .language-switcher button[aria-pressed=true]{color:HighlightText;background:Highlight}.travel-game .travel-interact kbd{background:CanvasText;color:Canvas}.travel-game .travel-thermal{display:none}}
+.travel-game .travel-photo-mode>footer{backdrop-filter:var(--hud-backdrop);-webkit-backdrop-filter:var(--hud-backdrop)}
+.travel-game .travel-photo-direction{background:var(--hud-surface);border-color:var(--hud-line);color:var(--hud-text);box-shadow:none}
+.travel-game .travel-album figure>p{background:#20282d;border-color:var(--hud-line)}
+@media(forced-colors:active){.travel-game .travel-photo-mode :is(.travel-shutter,.travel-primary){background:Highlight!important;color:HighlightText!important}}
+/* Keep conversation actions in view; only the conversation body scrolls. */
+.travel-game .travel-guide-copy{overflow:hidden}
+.travel-game .travel-guide-copy>span{flex:none}
+.travel-game .travel-guide-copy .travel-guide-body{display:flex;flex-direction:column;align-items:stretch;flex:1 1 auto;min-height:0;gap:16px;overflow:auto;overscroll-behavior:contain;scrollbar-gutter:stable;flex-wrap:nowrap}
+.travel-game .travel-guide-body p{max-height:none;overflow:visible;flex:none}
+.travel-game .travel-look-hint{max-width:min(360px,calc(50vw - 324px))}
+.travel-game .travel-game-dialog a{display:inline-flex;align-items:center;min-width:44px;min-height:44px;max-width:100%;overflow-wrap:anywhere}
+.travel-game .travel-cinematic-controls button,.travel-game .travel-cinematic-top>button{min-width:44px;min-height:44px;background:var(--hud-surface);color:var(--hud-text);border:1px solid var(--hud-line);border-radius:8px}
+.travel-game .travel-look-hint>small{width:100%;font-size:12px;line-height:1.5;color:var(--hud-muted);overflow-wrap:anywhere}
+
+/* Keep keyboard focus inside controls so scroll containers cannot clip it. */
+.travel-game.travel-game :is(button,a,input,select):focus-visible,
+.travel-game-dialog :is(button,a,input,select):focus-visible{outline:3px solid var(--hud-accent,#8cc7cf);outline-offset:-5px}
+@media(forced-colors:active){.travel-game.travel-game :is(button,a,input,select):focus-visible,.travel-game-dialog :is(button,a,input,select):focus-visible{outline-color:Highlight}}
+
+.travel-field-question {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  position: absolute;
+  inset-inline-end: 1rem;
+  inset-block-end: 5rem;
+  z-index: 7;
+  padding: .45rem .75rem;
+  color: #f3f5f7;
+  background: #202a31;
+  border: 1px solid #73818a;
+  border-radius: .5rem;
+}
+@media (max-height: 550px) {
+ .travel-field-question { inset-block: 4.25rem auto; }
+}
+
+/* Optional field choices stay beside the main action, including the touch HUD. */
+.travel-game .travel-action-dock .travel-quick-choice{background:#30383d;border-color:#68747b;max-width:260px;font-size:13px;line-height:1.4;overflow-wrap:anywhere}
+.travel-game .travel-action-dock .travel-quick-choice kbd,.travel-game .travel-field-question kbd{display:inline-grid;place-items:center;flex:none;min-width:24px;height:24px;background:var(--hud-text);color:#20282d;border:0;border-radius:4px;font:650 13px/1 SUIT,sans-serif;vertical-align:middle}
+.travel-game .travel-quick-actions{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.travel-game .travel-discovery-toast{display:flex;flex-direction:column;gap:5px;pointer-events:none!important}
+.travel-game .travel-discovery-toast p{margin:0;line-height:1.5}
+.travel-game .travel-discovery-toast small{color:var(--hud-muted)}
+.travel-discovery-records{display:flex;flex-direction:column;gap:12px;padding-inline-start:20px}
+.travel-discovery-records p{margin:4px 0;line-height:1.6;overflow-wrap:anywhere}
+.travel-quiz-complete{display:inline-block;margin-inline-start:10px;padding:2px 7px;border:1px solid #879b8c;border-radius:5px;color:#d6e9da;font-size:12px}
+
+/* The captured picture takes the remaining space between its title and controls. */
+.travel-game .travel-photo-mode.is-preview {
+ display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:8px;
+ padding:var(--hud-top) var(--hud-right) var(--hud-bottom) var(--hud-edge);
+}
+.travel-game .travel-photo-mode.is-preview>header {
+ position:static;padding-right:56px;
+}
+.travel-game[data-hud-mode=photo] .travel-photo-mode.is-preview .travel-photo-preview {
+ position:relative;inset:auto;display:block;min-height:0;
+}
+.travel-game[data-hud-mode=photo] .travel-photo-mode.is-preview .travel-photo-preview img {
+ position:absolute;inset:0;margin:auto;box-sizing:border-box;
+ max-width:min(940px,100%);max-height:100%;width:auto;height:auto;object-fit:contain;
+}
+.travel-game .travel-photo-mode.is-preview>footer {
+ position:static;transform:none;margin-inline:auto;max-height:none;max-width:100%;
+}
+.travel-game .travel-photo-save-row {
+ display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 10px;
+ margin-bottom:8px;color:var(--hud-muted);font:450 14px/1.4 Pretendard,SUIT,sans-serif;
+}
+.travel-game .travel-photo-mode>header h1 {margin:0}
+.travel-game .travel-photo-mode>footer {font-family:Pretendard,SUIT,sans-serif}
+.travel-game .travel-photo-mode .travel-photo-buttons {justify-content:center;flex-wrap:wrap}
+@media(max-height:420px) {
+ .travel-game .travel-photo-mode>footer {padding:8px 12px}
+ .travel-game .travel-photo-mode>footer :is(.travel-shutter,.travel-primary) {min-height:44px;min-width:0}
+ .travel-game .travel-photo-mode .travel-photo-status {margin-bottom:4px}
+}
+.travel-game .travel-settings-content>small.travel-setting-hint{padding:8px 0 4px}
+.travel-game .travel-action-dock.travel-text-warm{visibility:hidden;position:absolute;left:0;top:0;transform:none;animation:none;pointer-events:none;z-index:-1}
+
+.travel-game .travel-wind-reading{white-space:pre}
+@media(max-width:1250px){.travel-game .travel-wind-reading{display:none}}

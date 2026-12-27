@@ -1,0 +1,27 @@
+{
+  "assetId": "Bark012",
+  "provider": "ambientCG",
+  "sourcePage": "https://ambientcg.com/view?id=Bark012",
+  "sourceArchive": "https://ambientcg.com/get?file=Bark012_1K-JPG.zip",
+  "license": "CC0-1.0",
+  "licensePage": "https://docs.ambientcg.com/license/",
+  "retrievedAt": "2026-09-12T05:47:59.785555+00:00",
+  "maps": [
+    {
+      "path": "assets-src/textures/cc0/scenery-kit-v1/Bark012_1K-JPG_Color.jpg",
+      "sha256": "772d7a35b1d93bce6de7ad8adeabfb6cc126ba52d07b7c9103ed9a7e65dac577",
+      "bytes": 1711274
+    },
+    {
+      "path": "assets-src/textures/cc0/scenery-kit-v1/Bark012_1K-JPG_NormalGL.jpg",
+      "sha256": "516a7c92605277d05c7fcdc8fb468572ccdba10a661da1212a10c57977d449b6",
+      "bytes": 2443285
+    },
+    {
+      "path": "assets-src/textures/cc0/scenery-kit-v1/Bark012_1K-JPG_Roughness.jpg",
+      "sha256": "65bba089b8b7589e0dd6107fe418faaaa2ededcd610de4f9c9897bde763356a9",
+      "bytes": 728470
+    }
+  ],
+  "usage": "Generic authored park trees; no claim of species-specific scanned bark"
+}

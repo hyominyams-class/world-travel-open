@@ -1,0 +1,65 @@
+/* The scenery is the subject; these controls behave like a quiet camera viewfinder. */
+.travel-album figure{margin:0;min-width:0}.travel-album figcaption{font-size:12px;line-height:1.5}.travel-album figure>p{padding:18px;background:#12444a;border:1px solid #8bbdb866}
+.travel-game.is-photo>.travel-hud,.travel-game.is-photo>.travel-objective,.travel-game.is-photo>.travel-photo,.travel-game.is-photo .life-touch-movement,.travel-game.is-photo .life-touch-run,.travel-game.is-photo .life-pad,.travel-game.is-photo .third-touch-hint{display:none!important}
+.travel-photo-mode{position:absolute;inset:0;z-index:6;color:#effcf7;pointer-events:none;font-family:inherit}
+.travel-photo-mode>header{position:absolute;top:86px;left:22px;right:22px;display:flex;justify-content:space-between;align-items:flex-start;gap:20px}
+.travel-photo-mode>header>div{background:#073b43d9;border:1px solid #8bbdb877;border-radius:6px;padding:14px 18px;max-width:min(520px,calc(100vw - 110px));backdrop-filter:blur(8px)}
+.travel-photo-mode header span{color:#acd5ca;font-size:12px;letter-spacing:.06em}
+.travel-photo-mode h1{font-size:18px;line-height:1.45;margin:5px 0 0;font-weight:600}
+.travel-photo-mode button{pointer-events:auto;min-height:48px;border:1px solid #88b5ae;background:#073b43ec;border-radius:5px;color:#effcf7;padding:11px 18px;font:inherit;font-size:15px;display:inline-flex;align-items:center;justify-content:center;gap:10px;cursor:pointer}
+.travel-photo-mode button:disabled{opacity:.55;cursor:default}
+.travel-photo-mode button:focus-visible{outline:3px solid #ead2a0;outline-offset:4px}
+.travel-photo-mode .travel-photo-close{width:48px;min-width:48px;padding:10px}
+.travel-subject-frame{position:absolute;transition:border-color .2s;filter:drop-shadow(0 1px 2px #001f27)}
+.travel-subject-frame i{position:absolute;width:25px;height:25px;border:2px solid #f3ddae}
+.travel-subject-frame i:nth-child(1){left:0;top:0;border-right:0;border-bottom:0}
+.travel-subject-frame i:nth-child(2){right:0;top:0;border-left:0;border-bottom:0}
+.travel-subject-frame i:nth-child(3){left:0;bottom:0;border-right:0;border-top:0}
+.travel-subject-frame i:nth-child(4){right:0;bottom:0;border-left:0;border-top:0}
+.travel-subject-frame.is-ready i{border-color:#9af2d1}
+.travel-photo-direction{position:absolute;display:grid;place-items:center;width:54px;height:54px;border-radius:50%;background:#073b43df;border:1px solid #d9e9d7}
+.travel-photo-direction.turnLeft{left:25px;top:43%}.travel-photo-direction.turnRight{right:25px;top:43%}.travel-photo-direction.lookUp{left:calc(50% - 27px);top:130px}.travel-photo-direction.lookDown{left:calc(50% - 27px);bottom:200px}
+.travel-photo-status{position:absolute;left:50%;bottom:190px;transform:translateX(-50%);max-width:min(520px,calc(100vw - 40px));display:flex;align-items:center;gap:10px;background:#073b43e8;border:1px solid #8bbdb8;border-radius:5px;padding:12px 18px;font-size:15px;line-height:1.5;white-space:normal}
+.travel-photo-status.is-ready{border-color:#9af2d1;color:#ddffe9}
+.travel-photo-mode>footer{display:block;position:absolute;bottom:66px;left:50%;transform:translateX(-50%);width:max-content;max-width:calc(100vw - 32px);text-align:center;background:#073b43e8;border:1px solid #8bbdb877;border-radius:8px;padding:12px 18px;pointer-events:auto;backdrop-filter:blur(8px)}
+.travel-photo-mode footer>p{font-size:12px;line-height:1.5;margin:0 0 10px;max-width:560px}
+.travel-photo-buttons{display:flex;gap:12px;justify-content:center}
+.travel-photo-mode .travel-shutter,.travel-photo-mode .travel-primary{min-height:56px;background:#efe3c5;color:#123d3c;border:1px solid #f1d79d;font-weight:650;min-width:170px}
+.travel-photo-mode .travel-photo-observe{min-height:44px;margin:5px auto -7px;font-size:12px;background:none;border:0;text-decoration:underline;text-underline-offset:3px;color:#c4ddd2;padding:8px 10px}
+.travel-photo-preview{position:absolute;top:120px;bottom:185px;left:10%;right:10%;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:8px}
+.travel-photo-preview img{max-width:100%;max-height:100%;object-fit:contain;border:8px solid #eee5cf;box-shadow:0 12px 40px #001b23b3}
+.travel-game .life-touch-movement{bottom:72px}
+.travel-game .life-touch-run{bottom:242px}
+.travel-game .language-switcher button{min-height:44px}
+.travel-game .travel-action-dock{bottom:74px}
+.travel-game .travel-notice{pointer-events:none;bottom:auto;top:76px;max-width:min(460px,calc(100vw - 32px));font-size:14px}
+.travel-game .travel-weather{font-family:'SUIT',sans-serif;letter-spacing:0}
+@media(max-width:650px){.travel-game .travel-weather{top:56px;left:0;right:auto;max-width:100%;white-space:normal}.travel-game .travel-objective{top:113px;max-width:calc(100vw - 24px)}.travel-game .travel-location{max-width:calc(100vw - 142px)}.travel-game .travel-top-actions{min-width:95px}.travel-game .travel-save-warning{top:200px}}
+@media(any-pointer:coarse),(max-width:700px){.travel-game .life-pad{display:none}.travel-game .travel-action-dock{left:auto;right:20px;transform:none;max-width:min(460px,calc(100vw - 196px));flex-direction:column;align-items:stretch}.travel-game .travel-action-dock>.travel-primary{min-height:52px;justify-content:center}.travel-game .travel-photo{right:22px;bottom:280px}.travel-game .travel-language{bottom:12px}.travel-game .travel-action-dock small{font-size:12px}}
+@media(max-width:540px){.travel-photo-mode>header{top:12px;left:12px;right:12px;gap:10px}.travel-photo-mode>header>div{padding:10px 12px}.travel-photo-mode h1{font-size:15px}.travel-photo-mode>footer{bottom:74px;width:calc(100vw - 24px);padding:12px}.travel-photo-buttons{gap:8px}.travel-photo-buttons button{font-size:13px;padding:10px 11px}.travel-photo-mode .travel-shutter,.travel-photo-mode .travel-primary{min-width:145px}.travel-photo-status{bottom:235px;width:calc(100vw - 40px);justify-content:center;font-size:14px}.travel-photo-preview{left:5%;right:5%;top:125px;bottom:245px}.travel-game .travel-action-dock{right:12px;max-width:calc(100vw - 154px);padding:8px;font-size:13px}.travel-game .travel-action-dock>.travel-primary{font-size:13px;padding:10px}.travel-game .life-touch-movement{left:10px;bottom:80px}.travel-game .life-touch-run{left:19px;bottom:244px}.travel-game .travel-photo{right:12px;bottom:325px}.travel-game .travel-language{right:12px}}
+@media(max-height:540px){.travel-photo-mode>header{top:10px}.travel-photo-mode>header>div{padding:8px 12px}.travel-photo-mode h1{font-size:15px}.travel-photo-mode>footer{bottom:58px;padding:8px 12px}.travel-photo-mode footer>p{display:none}.travel-photo-status{bottom:170px;padding:8px 14px}.travel-photo-preview{top:88px;bottom:155px}}
+@media(prefers-reduced-motion:reduce){.travel-subject-frame{transition:none}}
+@media(forced-colors:active){.travel-photo-mode button,.travel-photo-status,.travel-photo-mode>footer,.travel-photo-mode>header>div{background:Canvas;color:CanvasText;border:1px solid CanvasText}.travel-subject-frame i{border-color:Highlight}}
+
+.travel-photo-mode .travel-photo-status{position:static;transform:none;width:auto;max-width:100%;margin:0 auto 10px;justify-content:center;padding:4px;border:0;background:none}
+
+/* A quiet photo sheet: the captured view remains visible against its own scene. */
+.travel-photo-mode.is-preview .travel-photo-preview{top:150px;bottom:160px;left:16px;right:16px;gap:10px}
+.travel-photo-mode.is-preview .travel-photo-preview img{max-width:min(940px,100%);max-height:calc(100% - 58px);border:5px solid #f4f1e9;border-radius:9px;background:#f4f1e9;box-shadow:0 18px 48px #001b2380;animation:travel-photo-appear .22s ease-out both}
+.travel-photo-mode.is-preview>footer{bottom:18px}
+.travel-photo-recent{position:absolute;top:152px;right:22px;z-index:9;display:flex;align-items:center;gap:11px;max-width:min(340px,calc(100vw - 24px));padding:8px 13px 8px 8px;background:#073b43f2;border:1px solid #8bbdb8;border-radius:9px;box-shadow:0 12px 30px #001b2366;color:#effcf7;font-size:13px;line-height:1.4;pointer-events:none}
+.travel-photo-recent img{width:64px;height:48px;object-fit:cover;border:2px solid #f4f1e9;border-radius:4px;flex:none}
+.travel-photo-recent span{min-width:0}
+@keyframes travel-photo-appear{from{opacity:.7;transform:scale(.975)}to{opacity:1;transform:scale(1)}}
+@media(max-width:540px){.travel-photo-mode>header{top:76px}.travel-photo-mode.is-preview .travel-photo-preview{top:156px;bottom:184px}.travel-photo-mode.is-preview>footer{bottom:64px}.travel-photo-mode.is-preview .travel-photo-preview img{border-width:3px}.travel-photo-recent{top:190px;right:12px}}
+@media(max-height:540px){.travel-photo-mode.is-preview .travel-photo-preview{top:58px;bottom:115px}.travel-photo-mode.is-preview>footer{bottom:10px}}
+@media(prefers-reduced-motion:reduce){.travel-photo-mode.is-preview .travel-photo-preview img{animation:none}}
+
+/* A composition example, separate from the player's captured photo. */
+.travel-photo-reference{position:absolute;z-index:1;top:calc(var(--hud-top,16px) + 84px);right:var(--hud-right,22px);width:clamp(132px,18vw,230px);margin:0;overflow:hidden;border:1px solid var(--hud-line,#68787f);border-radius:10px;background:var(--hud-surface,#20282d);color:var(--hud-text,#f3f2ed);box-shadow:0 4px 16px #0002}
+.travel-photo-reference img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.travel-photo-reference figcaption{display:grid;gap:3px;padding:9px 11px;line-height:1.4;color:var(--hud-text,#f3f2ed)}
+.travel-photo-reference strong{font-size:13px;font-weight:600}
+.travel-photo-reference small{font-size:11px;color:var(--hud-muted,#b5bec1)}
+@media(max-width:540px){.travel-photo-reference{top:calc(var(--hud-top,12px) + 120px);width:132px}.travel-photo-reference figcaption{padding:7px 8px}.travel-photo-reference strong{font-size:12px}}
+@media(max-height:540px){.travel-photo-reference{top:calc(var(--hud-top,10px) + 68px);width:108px}.travel-photo-reference figcaption{padding:5px 7px}.travel-photo-reference strong{font-size:11px}.travel-photo-reference small{font-size:10px}}

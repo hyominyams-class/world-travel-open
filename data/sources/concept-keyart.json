@@ -1,0 +1,19 @@
+{
+  "id": "namsan-summer-keyart-v1",
+  "path": "assets-src/concepts/namsan-summer-keyart-v1.png",
+  "prompt": "Use case: stylized-concept. Asset type: production environment key art for a Blender and Babylon.js educational climate exploration game. Create one wide 16:10, high quality grounded 3D environment concept of the summit area of Namsan, Seoul, in summer daytime, designed to be modeled for a tablet. Reference image 1 (tower-day-flickr) supplies the real N Seoul Tower shape and Namsan Palgakjeong pavilion's architectural vocabulary: tall slender pale circular shaft, small lower technical service rings, wide ringed dark-glazed observation deck near the top and narrow broadcast antenna, octagonal pavilion with one curved grey tiled roof, deep exposed eaves, slender red columns and restrained green dancheong detailing, stone base. Reference image 2 (trail-event) supplies granite step/paver scale, weathered stone wall, and dense Korean forest foliage; it does not supply people. Reference image 3 (tower-park) supplies the hill and mix of sculptural pine trees with broadleaf trees, only use its landscape vocabulary, not the white square office building. Composition: a plausible but explicitly artist-designed open granite walking route arriving at a small summit plaza, the eight-column pavilion in middle distance at one side with open interior and accessible path, recognizable real tower rising behind, deciduous and pine canopies framing the edges, slender dark railing overlooking distant Seoul. Human eye-height, approximately 24mm lens with natural perspective; keep the tower thin and tall instead of making it a short fantasy lighthouse, but the very top may approach the upper edge. Calm observational atmosphere, soft summer side light with readable shadows under the pavilion, realistic architecture proportions and tactile PBR materials, lush detailed silhouettes, restrained stylization suitable for an ambitious indie 3D game, natural greens and cool granite. No people, crowds, characters, shopping, cars, gigantic statue, extra pagodas, sci-fi UI, captions, labels, watermark, promotional logo, painterly brushwork or crude faceted low-poly look. No invented readable signs. This concept is an original production design reference, not a photograph, survey or claim of the exact real site layout.",
+  "tool": "built-in image_gen",
+  "referenceIds": [
+    "tower-day-flickr",
+    "trail-event",
+    "tower-park"
+  ],
+  "referenceLedger": "data/sources/namsan-reference-ledger.json",
+  "status": "visual-direction reference; invented composition and steps; not measured site geometry",
+  "critique": [
+    "Recognizable thin shaft, observation ring, broadcast antenna and pavilion eaves.",
+    "Pavilion placement, steps and tower distance are artistic and cannot set game coordinates.",
+    "Steps need an accessible gameplay path when made in 3D.",
+    "No people are to be added to the first build."
+  ]
+}

@@ -1,0 +1,15 @@
+import { useEffect, useRef, useState } from 'react';
+import { JourneySession } from '../journey';
+import type { Season, SeasonProfile, JourneyWorldMeta } from '../journey/contracts';
+import { loadScenario } from '../data/weather';
+import JourneyScene, { type JourneyControls, type JourneyPose } from './JourneyScene';
+import './journey.css';
+export default function CafeStudyPage(){
+  const [season,setSeason]=useState<Season>('summer'),[profile,setProfile]=useState<SeasonProfile|null>(null),[session,setSession]=useState<JourneySession|null>(null),[meta,setMeta]=useState<JourneyWorldMeta|null>(null),[error,setError]=useState(false),[retry,setRetry]=useState(0),[pose,setPose]=useState<JourneyPose>(),[mode,setMode]=useState<'walk'|'orbit'>('walk');
+  const controls=useRef<JourneyControls|null>(null);
+  useEffect(()=>{let active=true;setSession(null);setMeta(null);setError(false);controls.current=null;Promise.all([loadScenario(season),fetch('/data/seoul-season-profiles.json').then(r=>{if(!r.ok)throw Error();return r.json();})]).then(([weather,data])=>{if(!active)return;const session=new JourneySession(weather,{progressStore:null});session.setZone('cafe');setSession(session);setProfile(data.profiles.find((p:SeasonProfile)=>p.id===season));setMode('walk');}).catch(()=>{if(active)setError(true);});return()=>{active=false;};},[season,retry]);
+  return <section className="journey-page"><div className="journey-heading"><div><p>SANCHAEK CAFE / MATERIAL & SPACE STUDY</p><h1>산책 카페, 새로운 공간.</h1></div><div className="journey-seasons">{(['spring','summer','autumn','winter'] as Season[]).map((id,i)=><button key={id} aria-pressed={season===id} onClick={()=>{if(id===season)return;setPose(controls.current?.getPose());setSeason(id);}}>{['봄','여름','가을','겨울'][i]}</button>)}</div></div>
+    <div className="journey-stage journey-stage--cafe">{session&&profile?<JourneyScene zone="cafe" metadataUrl="/assets/cafe-v2/cafe-v2.json" inspection profile={profile} session={session} pose={pose} resting={false} onReady={(m,c)=>{setMeta(m);controls.current=c;}} onReadout={()=>{}} onInteract={()=>{}}/>:<div className="journey-load"><strong>{error?'카페를 불러오지 못했어요.':'빛과 재질을 불러오는 중…'}</strong>{error&&<button onClick={()=>setRetry(v=>v+1)}>다시 열기</button>}</div>}<div className="journey-place">산책 카페 <span>3D 공간 검토</span></div><div className="journey-stage-tools"><button disabled={!meta} onClick={()=>{const m=mode==='walk'?'orbit':'walk';controls.current?.setMode(m);setMode(m);}}>{mode==='walk'?'공간 돌려보기':'직접 걷기'}</button></div><div className="journey-action"><small>W A S D / 방향키로 이동 · 화면을 끌어 둘러보기</small></div></div>
+    <div className="journey-bottom"><div className="journey-region-nav">{meta?.viewpoints.map(v=><button key={v.id} onClick={()=>{controls.current?.viewpoint(v.id);setMode('walk');}}>{v.label}</button>)}</div><a href="/cafe-v2-study.html" style={{fontSize:12,padding:10}}>사진과 디자인 참고안 →</a></div><p className="journey-notice">사진·장비 치수·PBR 재질을 바탕으로 만든 가상 카페의 첫 재작업 샘플입니다. 계절 버튼은 같은 위치에서 빛의 방향과 색을 바꿉니다.</p>
+  </section>;
+}

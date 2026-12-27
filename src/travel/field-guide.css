@@ -1,0 +1,111 @@
+.travel-field-dialog{width:min(900px,calc(100vw - 28px))}
+.travel-field-tabs{display:flex;gap:8px;margin:8px 0 18px;border-bottom:1px solid #72816b}
+.travel-field-tabs button{border:0;border-radius:0;background:transparent;padding:12px 18px;border-bottom:3px solid transparent;font-weight:700}
+.travel-field-tabs button[aria-selected=true]{border-bottom-color:#e8c985;color:#ffe1a0}
+.travel-field-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.travel-food-photo,.travel-place-photo{margin:0;min-width:0;overflow:hidden;border:1px solid #85907766;border-radius:12px;background:#182e27;text-align:left}
+.travel-food-photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.travel-place-photo img{display:block;width:100%;height:auto;max-height:380px;object-fit:contain;background:#0c1c17}
+.travel-food-photo figcaption,.travel-place-photo figcaption{padding:13px 16px;color:#f5ecd5}
+.travel-food-photo strong,.travel-place-photo strong{font-size:17px;line-height:1.4}
+.travel-food-photo p,.travel-place-photo p{margin:8px 0;font-size:14px;line-height:1.55}
+.travel-food-photo small,.travel-place-photo small{display:block;font-size:10px;line-height:1.5;color:#bec9b7}
+.travel-place-photo a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.travel-place-photo .travel-photo-credit{display:flex;flex-wrap:wrap;align-items:center;column-gap:10px}
+.travel-game .travel-food-peek{width:min(240px,23vw)}
+@media(max-width:650px){
+ .travel-field-grid{grid-template-columns:1fr}
+ .travel-game .travel-food-peek{width:40vw}
+}
+.travel-field-dialog .travel-field-tabs button{white-space:normal;flex:1;line-height:1.3;min-height:44px;padding:9px 6px}
+.travel-field-dialog .travel-field-tabs{gap:4px}
+.culture-menu{border-top:1px solid #697e78;margin-top:12px}
+.culture-menu summary{cursor:pointer;color:#a8f0db;line-height:1.4;padding:12px 0;min-height:44px}
+.culture-menu p{line-height:1.5;font-size:14px}
+
+/* Keep the full-size guide aligned without affecting dialogue and shop previews. */
+.travel-field-guide .travel-field-grid > figure > img {
+ width: 100%;
+ height: auto;
+ max-height: none;
+ aspect-ratio: 3 / 2;
+ object-fit: cover;
+}
+.travel-field-guide .travel-field-grid > figure > figcaption {
+ overflow-wrap: anywhere;
+ word-break: keep-all;
+ padding: 14px 16px;
+}
+.travel-field-guide .travel-field-grid > figure strong {
+ display: block;
+ font: 700 19px/1.4 var(--display, Pretendard), sans-serif;
+}
+.travel-field-guide .travel-field-grid > figure p {margin: 8px 0 12px; text-wrap: pretty}
+.travel-field-guide .travel-field-grid > figure small {font-size: 12px}
+.travel-field-guide .travel-field-grid > figure .travel-photo-credit {align-items: baseline; row-gap: 4px}
+
+/* Each pair shares four tracks. Long translations grow both cards together. */
+@supports (grid-template-rows: subgrid) {
+ .travel-field-guide .travel-field-grid > figure,
+ .travel-field-guide .travel-field-grid > figure > figcaption {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: subgrid;
+  row-gap: 0;
+ }
+ .travel-field-guide .travel-field-grid > figure {grid-row: span 4}
+ .travel-field-guide .travel-field-grid > figure > figcaption {grid-row: span 3}
+ .travel-field-guide .travel-field-grid > figure small {align-self: start}
+}
+.travel-field-guide .travel-field-grid > figure strong:has(.food-badge) {
+ display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px;
+}
+.travel-game dialog.travel-game-dialog .travel-field-guide button.food-badge {
+ padding:6px 12px;border-radius:24px;font-size:14px;color:#ffe1ad;border-color:#ae935c;
+}
+.travel-game dialog.travel-game-dialog .travel-field-guide button.food-badge[data-tasted=true] {
+ background:#ffbb58;color:#123438;
+}
+.food-count{color:#ffcf8b}
+/* Use the badge as the single, labelled tab stop for the entire food card.
+   Real-place photos keep their own source links. */
+.travel-field-grid > figure.travel-food-photo {position:relative}
+.travel-field-grid > figure.travel-food-photo .food-badge::after {content:'';position:absolute;inset:0;border-radius:11px}
+.travel-field-grid > figure.travel-food-photo:has(.food-badge:is(:focus-visible,:hover)) {
+ outline:2px solid #ffc168;outline-offset:2px
+}
+.food-visit-content {display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:start;gap:20px}
+.travel-game .food-visit .food-return,.food-location span {display:flex;align-items:center;gap:8px}
+.travel-game .food-visit .food-return {margin-bottom:14px}
+.food-location span {color:#ffbe65}
+.food-location h3 {font:700 clamp(20px,2vw,26px)/1.4 var(--display);margin:8px 0 20px}
+.food-location {min-width:0;overflow-wrap:anywhere}
+.food-location svg {flex:none}
+.food-location .travel-primary {width:100%;min-height:46px;gap:8px;white-space:normal}
+@media(max-width:540px){
+ .food-visit-content{grid-template-columns:1fr;gap:12px}
+ .food-location{grid-row:1}
+ .food-location h3{margin:4px 0 10px}
+}
+@media(min-width:541px) and (max-height:500px){
+ .travel-field-guide:has(.food-visit) .travel-field-tabs {display:none}
+ .travel-game .food-visit .food-return {margin-bottom:8px}
+ .food-location h3 {font-size:18px;margin:3px 0 8px}
+ .food-location span {font-size:14px}
+ .food-location .travel-primary {padding:5px 8px;font-size:14px;min-height:44px}
+ .food-visit-content {grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:12px}
+ .food-visit-content .travel-food-photo img {width:min(100%,210px);margin-inline:auto}
+}
+.food-count,.food-comparison>button,.food-comparison section>div:not(.food-pair){display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.food-count{justify-content:space-between;margin:12px 0}
+.food-comparison {padding-bottom:16px}
+.food-comparison>button{width:100%;justify-content:center}
+.food-comparison section {background:#0a2c31;padding:12px;border-radius:12px}
+.food-pair {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.food-pair figure{margin:0}
+.food-pair img{display:block;aspect-ratio:3/2;width:100%;object-fit:cover;border-radius:9px}
+.food-pair figcaption{padding:8px 0}
+.food-comparison p svg{vertical-align:middle;color:#ffbb58}
+.travel-game dialog.travel-game-dialog .food-comparison button:is([aria-pressed=true],[aria-expanded=true]){
+ background:#ffbb58;color:#123438;
+}

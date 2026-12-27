@@ -1,0 +1,302 @@
+{
+  "eg1": {
+    "publisher": "MoTA",
+    "url": "https://egymonuments.gov.eg/monuments/the-great-pyramid/"
+  },
+  "eg10": {
+    "publisher": "Experience Egypt",
+    "url": "https://www.experienceegypt.eg/en/home/Culture"
+  },
+  "eg11": {
+    "publisher": "MoTA",
+    "url": "https://egymonuments.gov.eg/en/monuments/the-great-sphinx/"
+  },
+  "eg12": {
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/earth/earth-observatory/constructing-egypts-new-capital-153237/"
+  },
+  "eg12b": {
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/earth/earth-observatory/cairo-egypt-2813/"
+  },
+  "eg13": {
+    "publisher": "UNESCO",
+    "url": "https://whc.unesco.org/en/list/89"
+  },
+  "eg19": {
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/earth/earth-observatory/dust-over-the-eastern-mediterranean/"
+  },
+  "eg2": {
+    "publisher": "FAO",
+    "url": "https://www.fao.org/giahs/giahs-around-the-world/egypt-siwa-oasis-dates-system/en"
+  },
+  "eg22": {
+    "publisher": "Experience Egypt",
+    "url": "https://www.experienceegypt.eg/en/home/faq"
+  },
+  "eg24b": {
+    "publisher": "Experience Egypt",
+    "url": "https://www.experienceegypt.eg/en/city/1/le-caire-et-gizeh"
+  },
+  "eg3": {
+    "publisher": "Experience Egypt",
+    "url": "https://www.experienceegypt.eg/files/Nile%20Valley-Eng.pdf#page=25"
+  },
+  "eg5": {
+    "publisher": "UNESCO",
+    "url": "https://ich.unesco.org/en/RL/koshari-everyday-dish-and-associated-practices-02278"
+  },
+  "eg7b": {
+    "publisher": "Experience Egypt",
+    "url": "https://www.experienceegypt.eg/en/city/15/siwa-oasis"
+  },
+  "kr1": {
+    "publisher": "Seoul",
+    "url": "https://english.seoul.go.kr/seoul-views/meaning-of-seoul/3-climate/"
+  },
+  "kr10b": {
+    "publisher": "Seoul",
+    "url": "https://english.seoul.go.kr/service/amusement/hanyangdoseong/"
+  },
+  "kr11": {
+    "publisher": "Seoul",
+    "url": "https://english.seoul.go.kr/seoul-views/meaning-of-seoul/2-location/"
+  },
+  "kr12": {
+    "publisher": "Seoul",
+    "url": "https://english.seoul.go.kr/seoul-plaza-ice-skating-rink-to-open-december-18-with-late-night-skating-on-fridays-and-saturdays/"
+  },
+  "kr18": {
+    "publisher": "VISITKOREA",
+    "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=181891"
+  },
+  "kr19": {
+    "publisher": "Visit Seoul",
+    "url": "https://english.visitseoul.net/events/Namsan-Beacon-Mound-Lighting-Ceremony_/8012"
+  },
+  "kr2": {
+    "publisher": "Seoul",
+    "url": "https://english.seoul.go.kr/city-hall/overview-city-hall/3-seoul-metropolitan-library/"
+  },
+  "kr22": {
+    "publisher": "Seoul",
+    "url": "https://english.seoul.go.kr/%EA%B3%B5%EC%9B%90/?pidx=24&sub=2"
+  },
+  "kr24": {
+    "publisher": "Korea.net",
+    "url": "https://www.korea.net/NewsFocus/HonoraryReporters/view?articleId=195532"
+  },
+  "kr25": {
+    "publisher": "Seoul",
+    "url": "https://english.seoul.go.kr/service/amusement/hangang/ecological-parks/"
+  },
+  "kr3": {
+    "publisher": "Visit Seoul",
+    "url": "https://english.visitseoul.net/area/Namsan-Trails/ENP9jn7zj"
+  },
+  "kr4": {
+    "publisher": "VISITKOREA",
+    "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1595642"
+  },
+  "kr5": {
+    "publisher": "VISITKOREA",
+    "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?dataSetId=132&menuSn=929&vcontsId=1597173"
+  },
+  "kr6": {
+    "publisher": "Korea.net",
+    "url": "https://www.korea.net/NewsFocus/Culture/view?articleId=156191"
+  },
+  "kr7": {
+    "publisher": "Visit Seoul",
+    "url": "https://english.visitseoul.net/City-Hall-Area/Myeong-dong/ENP000067"
+  },
+  "kr9b": {
+    "publisher": "Seoul",
+    "url": "https://english.seoul.go.kr/beginning-development-gangnam-hannamdaegyo-bridge/"
+  },
+  "ru1": {
+    "publisher": "NOAA",
+    "url": "https://psl.noaa.gov/arctic/observatories/tiksi/"
+  },
+  "ru10": {
+    "publisher": "ASOP",
+    "url": "https://www.morport.com/rus/news/associaciya-morskih-torgovyh-portov-pozdravlyaet-kollektiv-ao-morskoy-port-tiksi-s-90"
+  },
+  "ru12": {
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/earth/earth-observatory/the-arctics-largest-delta-148899/"
+  },
+  "ru13": {
+    "publisher": "NSIDC",
+    "url": "https://nsidc.org/learn/parts-cryosphere/arctic-weather-and-climate/science-arctic-weather-and-climate"
+  },
+  "ru18": {
+    "publisher": "NSIDC",
+    "url": "https://nsidc.org/learn/parts-cryosphere/frozen-ground-permafrost/why-frozen-ground-matters"
+  },
+  "ru19": {
+    "publisher": "NWS",
+    "url": "https://www.weather.gov/safety/cold-wind-chill-chart"
+  },
+  "ru2": {
+    "publisher": "IIASA",
+    "url": "https://pure.iiasa.ac.at/id/eprint/18302/1/Infrastructural%20legacies%20and%20post%20Soviet%20transformations%20in%20Northern%20Sakha%20Yakutiya%20Russia.pdf#page=5"
+  },
+  "ru20": {
+    "publisher": "Earth System Science Data",
+    "url": "https://essd.copernicus.org/articles/16/3083/2024/"
+  },
+  "ru21": {
+    "publisher": "ЯСИА",
+    "url": "https://ysia.ru/shhuka-i-karas-eto-dlya-sobak-i-koshek-yakutyanka-o-natsionalnoj-kuhne-federalnomu-izdaniyu/"
+  },
+  "ru28": {
+    "publisher": "ЯСИА",
+    "url": "https://ysia.ru/v-tiksi-otkrylas-shkola-letnego-chteniya/"
+  },
+  "ru28b": {
+    "publisher": "ЯСИА",
+    "url": "https://ysia.ru/v-tiksi-iz-za-purgi-zakryli-shkoly-i-detsady/"
+  },
+  "ru29": {
+    "publisher": "JMA",
+    "url": "https://www.data.jma.go.jp/tcc/tcc/products/climate/normal/parts/NrmMonth_e.php?stn=21824"
+  },
+  "ru30": {
+    "publisher": "ЯСИА",
+    "url": "https://archive.ysia.ru/glavnoe/gotovit-s-dushoj-v-yakutske-proshel-iii-festival-uhi/"
+  },
+  "ru34": {
+    "publisher": "ЯСИА",
+    "url": "https://archive.ysia.ru/obshhestvo/v-bulunskom-uluse-naschityvaetsya-bolee-13-tysyach-domashnih-olenej/"
+  },
+  "ru4": {
+    "publisher": "NSIDC",
+    "url": "https://nsidc.org/learn/parts-cryosphere/frozen-ground-permafrost"
+  },
+  "ru9": {
+    "publisher": "РДНТ",
+    "url": "https://www.rdnt-ykt.ru/elementor-28038/"
+  },
+  "rw1": {
+    "publisher": "Visit Rwanda",
+    "url": "https://visitrwanda.com/destinations/musanze/"
+  },
+  "rw10": {
+    "publisher": "Visit Rwanda",
+    "url": "https://visitrwanda.com/interests/tea/"
+  },
+  "rw12": {
+    "publisher": "RAB",
+    "url": "https://www.rab.gov.rw/fileadmin/user_upload/RAB/Publications/Reports/RAB_Annual_2020-2021_FY.pdf#page=101"
+  },
+  "rw14b": {
+    "publisher": "Visit Rwanda",
+    "url": "https://visitrwanda.com/interests/kings-palace/"
+  },
+  "rw15": {
+    "publisher": "Visit Rwanda",
+    "url": "https://visitrwanda.com/facts/weather/"
+  },
+  "rw17": {
+    "publisher": "Visit Rwanda",
+    "url": "https://visitrwanda.com/meet-in-rwanda/"
+  },
+  "rw2": {
+    "publisher": "Meteo Rwanda",
+    "url": "https://www.meteorwanda.gov.rw/services/climatology-of-rwanda"
+  },
+  "rw20": {
+    "publisher": "Visit Rwanda",
+    "url": "https://visitrwanda.com/interests/primate-tracking/"
+  },
+  "rw21b": {
+    "publisher": "Visit Rwanda",
+    "url": "https://visitrwanda.com/kwita-izina-2021/community-development/"
+  },
+  "rw3": {
+    "publisher": "Visit Rwanda",
+    "url": "https://visitrwanda.com/meet-in-rwanda/kigali/"
+  },
+  "rw4": {
+    "publisher": "Visit Rwanda",
+    "url": "https://visitrwanda.com/interests/coffee/"
+  },
+  "rw5": {
+    "publisher": "Visit Rwanda",
+    "url": "https://visitrwanda.com/interests/rwandan-culture-and-traditions/"
+  },
+  "rw6": {
+    "publisher": "Visit Rwanda",
+    "url": "https://visitrwanda.com/interests/gorilla-tracking/"
+  },
+  "rw8": {
+    "publisher": "UN",
+    "url": "https://www.un.org/en/preventgenocide/rwanda/day-of-reflection.shtml"
+  },
+  "rw9": {
+    "publisher": "UN Tourism",
+    "url": "https://pre-webunwto.s3.eu-west-1.amazonaws.com/s3fs-public/2024-11/a-tour-of-african-gastronomy-rwanda.pdf?VersionId=aL6dwgxuvJuOedB0VSx7t2Qw8Sb3nJa0#page=4"
+  },
+  "rw9b": {
+    "publisher": "Kigali Convention Centre",
+    "url": "https://www.kcc.rw/tips/popular-foods-in-rwanda/"
+  },
+  "sg10": {
+    "publisher": "NHB",
+    "url": "https://www.roots.gov.sg/-/media/Roots/Files/Kampong-Gelam-Citizen-Engagement-Project/Kampong-Gelam-Citizen-Engagement-Booklet.ashx#page=5"
+  },
+  "sg11": {
+    "publisher": "MSS",
+    "url": "https://www.weather.gov.sg/climate-climate-of-singapore"
+  },
+  "sg16": {
+    "publisher": "PUB",
+    "url": "https://www.pub.gov.sg/Public/Places-of-Interest/Marina-Barrage"
+  },
+  "sg2": {
+    "publisher": "URA",
+    "url": "https://www.ura.gov.sg/conservation/conservation-resources/understanding-the-shophouse/"
+  },
+  "sg20": {
+    "publisher": "Visit Singapore",
+    "url": "https://www.visitsingapore.com/things-to-do/dining/local-food-and-drinks/"
+  },
+  "sg3": {
+    "publisher": "NParks",
+    "url": "https://file.go.gov.sg/trail-guide-of-rain-forest.pdf"
+  },
+  "sg5": {
+    "publisher": "UNESCO",
+    "url": "https://ich.unesco.org/en/RL/hawker-culture-in-singapore-community-dining-and-culinary-practices-in-a-multicultural-urban-context-01568"
+  },
+  "sg6": {
+    "publisher": "Visit Singapore",
+    "url": "https://www.visitsingapore.com/neighbourhood/featured-neighbourhood/marina-bay/merlion-park/"
+  },
+  "sg7": {
+    "publisher": "URA",
+    "url": "https://www.ura.gov.sg/place-management/placemaking/marina-bay/"
+  },
+  "sg8b": {
+    "publisher": "NLB",
+    "url": "https://biblioasia.nlb.gov.sg/all-sections/vol-10-issue-2-jul-sep-2014-belachan-curry-puff-singapore-food-heritage/"
+  },
+  "sg9": {
+    "publisher": "NHB",
+    "url": "https://www.roots.gov.sg/-/media/Roots/Files/Kampong-Gelam-Citizen-Engagement-Project/Kampong-Gelam-Citizen-Engagement-Booklet.ashx#page=2"
+  },
+  "sg9b": {
+    "publisher": "NHB",
+    "url": "https://www.roots.gov.sg/-/media/Roots/Files/Kampong-Gelam-Citizen-Engagement-Project/Kampong-Gelam-Citizen-Engagement-Booklet.ashx#page=4"
+  },
+  "kr3b": {
+    "publisher": "Visit Seoul",
+    "url": "https://english.visitseoul.net/area/NamsanPark/ENP003631"
+  },
+  "ru1b": {
+    "publisher": "NOAA",
+    "url": "https://psl.noaa.gov/spotlight/2010/tiksi.html"
+  }
+}

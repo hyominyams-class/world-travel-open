@@ -1,0 +1,8 @@
+{
+  "date": "2026-09-26",
+  "mode": "built-in image_gen",
+  "prompt": "Use case: photorealistic-natural\nAsset type: perspective-free architectural albedo texture for a Singapore conservation shophouse upper storey, landscape 3:2.\nPrimary request: A complete rectangular upper-floor facade panel viewed perfectly straight on. Exactly three equally spaced tall rectangular timber shutter windows centered horizontally at 20%, 50%, 80% width. Deep dark teal-green wood shutters with fine horizontal louvres, off-white limewashed plaster wall with a very subtle pale sage cast, shallow cream pilasters, modest restrained geometric plaster ornament and recessed rectangular panels below the windows. Ventilation transoms above the three windows. Cornice at the very top edge and sill band at the bottom edge. Photoreal aged-but-maintained material detail. Early transitional Singapore shophouse style, relatively simple next to an ornate pastel neighbour. Neutral diffuse lighting, all vertical lines parallel, fill image with the facade only. No surrounding buildings, no pavement, no roof, no signs, no words, no perspective, no sky, no objects, no people, no plant.",
+  "original": "exec-712fe6ef-48d3-4f58-b326-d5a852112613.png",
+  "path": "assets-src/textures/generated/singapore-shophouse-simple-v1.png",
+  "usage": "Authored generic transitional facade material; not a measured copy."
+}

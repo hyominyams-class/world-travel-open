@@ -1,0 +1,164 @@
+.travel-game dialog.tasting {width:min(900px,calc(100vw - 24px))}
+.travel-game .tasting-layout {display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:20px}
+.tasting-layout aside {display:flex;flex-direction:column;gap:10px;min-width:0}
+.travel-game .tasting-layout aside strong {color:#ffc06c}
+.travel-game .tasting-layout img {display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:10px}
+.travel-game dialog.tasting .tasting-layout aside button {
+ display:flex;gap:10px;align-items:center;text-align:start;border-radius:12px;background:#1c484e;
+}
+.travel-game .tasting-layout aside button img {width:32%;flex:none}
+.travel-game dialog.tasting .tasting-layout button[aria-pressed=true] {
+ background:#fff2d9;color:#0b353c;box-shadow:inset 0 0 0 2px #ffa32c;
+}
+.tasting-layout aside small {display:block;font-weight:500}
+.tasting-layout article small {color:#cedcda}
+.tasting-layout article h3 {font:700 24px/1.4 var(--display);margin:8px 0 0}
+.travel-game .tasting-layout article p {margin:6px 0}
+.travel-game dialog.tasting .travel-dialog-footer {align-items:center}
+.travel-game dialog.tasting .travel-dialog-footer button,.tasting-stage button {display:flex;align-items:center;justify-content:center;gap:9px}
+@media(max-width:600px){
+ .travel-game .tasting-layout {grid-template-columns:minmax(0,1fr)}
+ .tasting-layout aside {max-height:24dvh;overflow:auto}
+ .tasting-layout aside button img {max-width:75px}
+}
+@media(max-height:500px){
+ .travel-game dialog.tasting.tasting-menu .travel-dialog-body {padding:8px 12px}
+ .travel-game .tasting-layout article img {max-width:180px}
+}
+.travel-game dialog.tasting .travel-dialog-footer>span {font:700 20px/1.4 var(--display);color:var(--paper)}
+.food-stops {margin:16px 0;border-block:1px dashed #76938f}
+.food-stops summary {min-height:44px;padding:12px 2px;color:#ffc168;font-weight:700;cursor:pointer}
+.food-stops svg {vertical-align:middle;margin-inline:6px}
+.travel-game .tasting-layout article {min-width:0}
+@media(min-width:601px) and (max-height:500px){
+ .travel-game .tasting-layout {height:100%;gap:12px}
+ .travel-game .tasting-layout :is(aside,article) {min-height:0;overflow:auto;overscroll-behavior:contain}
+ .travel-game .tasting-layout aside {gap:6px}
+ .travel-game .tasting-layout aside button {flex:none}
+ .travel-game dialog.tasting.tasting-menu .travel-dialog-body {flex:1 1 auto}
+ .travel-game .tasting-layout article img {max-width:37%;float:left;margin-right:10px}
+ .travel-game .tasting-layout article h3 {font-size:19px;margin:3px 0 0}
+ .travel-game .tasting-layout article p {font-size:15px;line-height:1.42}
+}
+.food-table {display:flex;gap:6px;align-items:center;justify-content:center;padding:12px 4px 18px}
+.food-table img {border:2px solid #eac98a;border-radius:50%;width:min(14%,86px);aspect-ratio:1;object-fit:cover}
+@media(min-width:601px) and (max-height:500px){
+ .travel-game dialog.tasting-menu {height:calc(100dvh - 24px)}
+ .travel-game dialog.tasting.tasting-menu .travel-dialog-body {flex:1 1 0;overflow:hidden}
+ .travel-game .tasting-layout {grid-template-rows:minmax(0,1fr)}
+ .travel-game .tasting-layout article small {font-size:12px;line-height:1.2}
+}
+.travel-game .food-comparison .food-pair figcaption {font:700 16px/1.45 var(--display);color:var(--paper)}
+.tasting-tools,.tasting-inspect {display:flex;flex-direction:column;gap:6px;align-items:stretch;justify-content:center}
+.tasting-tools {align-items:end}
+.tasting-inspect {align-self:center}
+.travel-game dialog.tasting.tasting-live .tasting-stage .tasting-inspect button[aria-pressed=true] {
+ background:var(--orange);color:var(--ink);border-color:var(--paper)
+}
+.tasting-inspect::before {
+ content:"";position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);
+ width:clamp(38px,12vmin,100px);aspect-ratio:1;border:3px solid #fff7d7;
+ border-radius:50%;box-shadow:0 0 0 2px #0b353caa,inset 0 0 0 1px #0b353caa;pointer-events:none
+}
+@media(max-width:600px){
+ .tasting-inspect,.tasting-tools{flex-flow:row wrap;align-self:flex-end;justify-content:center;width:100%}
+ .travel-game dialog.tasting.tasting-live .tasting-stage button {padding:6px 10px}
+}
+.travel-game .tasting-layout.is-single {grid-template-columns:minmax(0,1fr)}
+.travel-game .tasting-layout.is-single aside {max-height:none;overflow:visible}
+.travel-game .tasting-layout.is-single h3:focus {outline:none}
+.travel-game dialog.tasting .travel-dialog-footer>* {min-width:0;overflow-wrap:anywhere}
+.travel-game dialog.tasting .travel-dialog-footer svg {flex:none}
+.travel-game .tasting .tasting-save {display:flex;align-items:center;gap:8px;padding:6px 14px;line-height:1.35}
+.travel-game dialog.tasting .tasting-save button {flex:none;margin:0;padding:6px 12px;max-width:42%;border-color:#e2ad74}
+@media(max-height:400px){
+ .travel-game .tasting .tasting-save {font-size:13px;padding:3px 10px}
+ .travel-game .tasting .tasting-stage {overflow:auto}
+}
+
+/* Native modality still suspends walking, but only the controls cover the world. */
+.travel-game dialog.tasting.tasting-live {
+ --edge:clamp(12px,3vmin,32px);
+ inset:0;width:100%;max-width:none;height:100%;max-height:none;margin:0;
+ border:none;border-radius:0;background:transparent;box-shadow:none;
+}
+.travel-game dialog.tasting.tasting-live::backdrop {background:#031a211a}
+.travel-game dialog.tasting.tasting-live>header {
+ position:absolute;inset:var(--edge) var(--edge) auto auto;
+ padding:0;background:none;border:none;z-index:2
+}
+.travel-game dialog.tasting.tasting-live>header h2 {
+ position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap
+}
+.travel-game dialog.tasting.tasting-live:not(.with-yuna)>header button,
+.travel-game dialog.tasting.tasting-live .tasting-stage button,
+.travel-game dialog.tasting.tasting-live:not(.with-yuna) footer button:not(.travel-primary) {
+ background:#0b353cf5;color:var(--paper);border:1px solid #dec794;border-radius:30px;
+ box-shadow:0 3px 10px #03191e40;padding:9px 16px;font-size:15px
+}
+.travel-game dialog.tasting.tasting-live>header button.travel-icon {padding:0;background:var(--ink);color:var(--paper)}
+.travel-game dialog.tasting.tasting-live>.travel-dialog-body {
+ padding:0;background:transparent;display:flex;overflow:hidden
+}
+.travel-game dialog.tasting.tasting-live .tasting-stage {
+ display:flex;flex:1;justify-content:flex-end;align-items:center;padding:var(--edge)
+}
+
+.travel-game dialog.tasting.tasting-live>footer {
+ position:absolute;bottom:0;left:0;right:0;background:transparent;border:none;box-shadow:none;
+ display:flex;justify-content:space-between;align-items:center;padding:var(--edge);pointer-events:none
+}
+.travel-game dialog.tasting.tasting-live>footer button{pointer-events:auto}
+.travel-game dialog.tasting.tasting-live:not(.with-yuna)>footer button.travel-primary {
+ background:var(--orange);color:var(--ink);border:2px solid #ffd68d;border-radius:30px;
+ box-shadow:0 3px 0 #8e551b,0 5px 12px #00171a42;padding:10px 22px;font-size:17px
+}
+.travel-game dialog.tasting.tasting-live .tasting-save {margin-right:calc(var(--edge) + 54px)}
+.travel-game dialog.tasting.tasting-live.with-yuna>header {display:none}
+.travel-game dialog.tasting.tasting-live.with-yuna>footer {padding:0;display:block}
+.travel-game dialog.tasting .tasting-note.travel-ticket {
+ --indent:calc(var(--portrait) * .235);--stub:clamp(82px,9vw,136px);--portrait:min(42vw,70dvh,550px);
+ bottom:0;display:flex;position:relative;align-items:end;
+ padding-bottom:max(var(--edge),4dvh);pointer-events:none;
+}
+.travel-game dialog.tasting .tasting-note.travel-ticket .travel-guide-copy {
+ min-height:clamp(164px,25dvh,260px);max-height:calc(100dvh - 98px);
+ padding-block:30px 14px;gap:8px;pointer-events:auto;text-align:left
+}
+.travel-game dialog.tasting .tasting-note.travel-ticket .travel-guide-body>p {
+ font:700 clamp(20px,1.85vw,31px)/1.5 var(--display);
+ color:var(--ink);letter-spacing:-.015em
+}
+.travel-game dialog.tasting .tasting-note .tasting-guide-actions {
+ display:flex;align-items:center;justify-content:flex-start;flex:none
+}
+.travel-game dialog.tasting.tasting-live.with-yuna .tasting-guide-actions button.guide-book:not(.travel-primary) {
+ padding:4px 8px;color:#24575a;min-height:44px;border:0;background:transparent;gap:7px;
+ font-size:15px;box-shadow:none
+}
+.travel-game dialog.tasting.tasting-live.with-yuna .tasting-guide-actions button.guide-book:hover {text-decoration:underline}
+.travel-game dialog.tasting.tasting-live.with-yuna .tasting-guide-actions button.travel-primary {
+ position:absolute;right:calc((var(--stub) - 58px)/2);top:50%;transform:translateY(-50%);
+ width:58px;height:58px;min-height:0;padding:0;border-radius:50%;background:var(--ink);
+ color:var(--paper);border:0;box-shadow:0 2px 0 #9c7035
+}
+.tasting-guide-actions::after {
+ content:'';position:absolute;right:var(--stub);top:0;bottom:0;border-right:4px dotted #af956b
+}
+.travel-game dialog.tasting.tasting-live button:enabled:hover {filter:brightness(1.12)}
+.travel-game dialog.tasting.tasting-live button:focus-visible {outline:3px solid #e38514;outline-offset:3px}
+@media(max-height:540px),(max-width:760px){
+ .travel-game dialog.tasting .tasting-note.travel-ticket {--stub:68px;--portrait:min(38vw,66dvh);padding-bottom:12px}
+ .travel-game dialog.tasting .tasting-note.travel-ticket .travel-guide-copy {padding-block:21px 5px;min-height:124px;gap:1px}
+ .travel-game dialog.tasting .tasting-note.travel-ticket .travel-guide-body>p {font-size:17px;line-height:1.42}
+ .travel-game dialog.tasting.tasting-live.with-yuna .tasting-guide-actions button.travel-primary {width:46px;height:46px;right:10px}
+ .travel-game dialog.tasting.tasting-live.with-yuna .tasting-guide-actions button.guide-book:not(.travel-primary) {font-size:14px}
+ .travel-game dialog.tasting.tasting-live:not(.with-yuna) footer button.travel-primary {font-size:15px;padding:8px 14px}
+ .travel-game dialog.tasting.tasting-live .tasting-stage button {font-size:14px;padding:6px 12px}
+}
+@media(max-width:540px){
+ .travel-game dialog.tasting .tasting-note.travel-ticket {--portrait:min(65vw,38dvh);--indent:16px;--stub:60px}
+ .travel-game dialog.tasting .tasting-note.travel-ticket .travel-guide-copy {max-height:58dvh}
+ .travel-game dialog.tasting.tasting-live.with-yuna .tasting-guide-actions button.travel-primary {right:6px}
+ .travel-game dialog.tasting.tasting-live .tasting-stage {align-items:flex-end;padding-bottom:88px}
+}

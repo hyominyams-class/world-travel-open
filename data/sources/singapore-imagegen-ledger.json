@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-09-26",
+  "generator": {
+    "provider": "Terra ImageGen",
+    "mode": "built-in image_gen",
+    "note": "Generated images are visual/modeling references and authored visual targets. They are not survey data, dimensional evidence, or implementation verification."
+  },
+  "assets": [
+    {
+      "id": "singapore-merlion-studio-v2",
+      "purpose": "isolated 3D modeling reference",
+      "path": "assets-src/references/singapore/generated/merlion-studio-v2.png",
+      "sha256": "462a8a9b9d0e17f93615ed1256031d3f4bf71e8e856339f8cd88cc3857a407a2",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "version": "v2",
+      "inputReferences": [
+        "assets-src/references/singapore/photos/marina-merlion/Merlion_statue_at_the_Merlion_Park.jpg (CC BY-SA 4.0; shape reference only)"
+      ],
+      "prompt": "One isolated studio reference of the actual Singapore Merlion: white stone lion head with modest flowing mane, open fountain mouth, scaled fish body, curled tail, and distinctive blue-and-cream wave pedestal; preserve true pose and silhouette from the verified photo, remove water; seamless pale-gray background, full statue, no text/logos."
+    },
+    {
+      "id": "singapore-rain-tree-samanea-saman-studio-v1",
+      "purpose": "isolated 3D vegetation modeling reference",
+      "path": "assets-src/references/singapore/generated/rain-tree-samanea-saman-studio-v1.png",
+      "sha256": "29d5295030577f4903764a4cdaee1676ff8980ec1cbfc2b120cd2903fd0554af",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "version": "v1",
+      "inputReferences": [],
+      "prompt": "Single mature Singapore tropical rain tree, Samanea saman, roots to canopy, broad umbrella crown, airy fine bipinnate foliage, heavy branches and short broad trunk; isolated warm light-gray studio background; no labels, buildings, people, or extra plants."
+    },
+    {
+      "id": "singapore-lowland-rainforest-buttress-tree-studio-v1",
+      "purpose": "isolated 3D vegetation modeling reference",
+      "path": "assets-src/references/singapore/generated/lowland-rainforest-buttress-tree-studio-v1.png",
+      "sha256": "c6193847a97c04f7205c02266cbb520b75add60b220bd8fc30c30a02ec0d4039",
+      "dimensions": [
+        1374,
+        1145
+      ],
+      "version": "v1",
+      "inputReferences": [],
+      "prompt": "One mature Southeast Asian lowland rainforest tree, full height, tall straight trunk, prominent broad buttress roots, layered irregular broadleaf canopy; isolated neutral studio background; no labels, people, buildings, or other vegetation."
+    },
+    {
+      "id": "singapore-tropical-palm-studio-v1",
+      "purpose": "isolated 3D vegetation modeling reference",
+      "path": "assets-src/references/singapore/generated/tropical-palm-studio-v1.png",
+      "sha256": "08bf06f51dd14c6bf27fb976c1840969ff5e0167355af2f1c13a504cd18fe544",
+      "dimensions": [
+        1122,
+        1402
+      ],
+      "version": "v1",
+      "inputReferences": [],
+      "prompt": "Single mature species-neutral Singapore streetscape palm, curved ringed trunk and arching pinnate fronds with readable leaflets; isolated light-gray studio background; no coconut bunches, landscape, labels, people, or other plants."
+    },
+    {
+      "id": "singapore-tropical-broadleaf-understory-shrub-studio-v1",
+      "purpose": "isolated 3D vegetation modeling reference",
+      "path": "assets-src/references/singapore/generated/tropical-broadleaf-understory-shrub-studio-v1.png",
+      "sha256": "b1c140975750e835ae09a9eac63b81dcb72bb366f76dc1d450c4b09027b814b1",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "version": "v1",
+      "inputReferences": [],
+      "prompt": "One low dense tropical broadleaf understory shrub, glossy ovate leaves, visible fine branching and root base; isolated pale-gray studio background; no pot, flowers, labels, people, or other plants."
+    },
+    {
+      "id": "singapore-tropical-fern-clump-studio-v1",
+      "purpose": "isolated 3D vegetation modeling reference",
+      "path": "assets-src/references/singapore/generated/tropical-fern-clump-studio-v1.png",
+      "sha256": "a891ba68db7180884d214fff9d0a1bc12bd5cc0f18cd64f14739738866820e77",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "version": "v1",
+      "inputReferences": [],
+      "prompt": "One lush tropical fern clump, arching divided fronds, varied heights, curled tips and a compact center; isolated pale-gray studio background; no pot, rocks, labels, people, or other plants."
+    },
+    {
+      "id": "singapore-curry-puff-studio-v1",
+      "purpose": "isolated 3D food modeling reference",
+      "path": "assets-src/references/singapore/generated/singapore-curry-puff-studio-v1.png",
+      "sha256": "198960c72e692030d74424c9383f0b8df9baa5f44c3812aefc750330dd4ecc75",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "version": "v1",
+      "inputReferences": [],
+      "prompt": "One whole Singapore-style curry puff: golden blistered flaky half-moon pastry with tightly crimped braided seam, isolated on warm off-white studio background; no plate, wrapper, garnish, crumbs, labels, or other food."
+    },
+    {
+      "id": "singapore-travel-book-wrap-v1",
+      "purpose": "in-game Singapore travel-book jacket wrap",
+      "path": "public/assets/travel/singapore-book.webp",
+      "sha256": "b0e3fc6337932d41aeac62944ec852f2418b01b0bd020e19e9a963e228a4094e",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "version": "v1",
+      "inputReferences": [
+        "public/assets/travel/korea-book.webp (layout and mapping reference only)"
+      ],
+      "prompt": "Textless 3:2 full Singapore book-jacket wrap with narrow deep-teal central spine and subtle gold geometric ornament; warm blue-green waterfront at dusk, Merlion silhouette, distant Marina Bay skyline, and lush tropical vegetation in lower corners; watercolor-and-gouache travel-book style; no readable or pseudo-readable words, numbers, signage, logos, flags, people, snow, Korean architecture, or Seoul skyline."
+    },
+    {
+      "id": "singapore-marina-harsh-sun-v1",
+      "purpose": "approved 2D visual target",
+      "path": "assets-src/references/singapore/generated/targets/marina-harsh-sun-v1.png",
+      "sha256": "d890e21b7d61e6c36a3a303ca4d82a41c20a24e72b3b03e3d85d7e9dc60cce46",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "version": "v1",
+      "cameraPreset": "marina",
+      "inputReferences": [
+        "output/singapore/blockout/marina.png",
+        "assets-src/references/singapore/photos/marina-merlion/*"
+      ],
+      "prompt": "Preserve the marina blockout camera, promenade, waterline, railing and building masses; replace the placeholder with a correct Merlion; upgrade to a harsh humid noon high-end 3D game target with PBR paving, water, planting and CBD façades; no text or UI."
+    },
+    {
+      "id": "singapore-kampong-clear-v1",
+      "purpose": "approved 2D visual target",
+      "path": "assets-src/references/singapore/generated/targets/kampong-clear-v1.png",
+      "sha256": "18f09aefa458df2a14962302f10f769989941a232b003de0a6c25b621e06435d",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "version": "v1",
+      "cameraPreset": "kampong",
+      "inputReferences": [
+        "output/singapore/blockout/kampong.png",
+        "assets-src/references/singapore/photos/kampong-glam/*"
+      ],
+      "prompt": "Preserve blockout camera, arcade and mosque endpoint; create a clear late-morning Kampong Glam target with pastel shophouses, louvered shutters, tile roofs, PBR paving and restrained street detail; no text or UI."
+    },
+    {
+      "id": "singapore-kampong-squall-v1",
+      "purpose": "approved same-camera 2D weather visual target",
+      "path": "assets-src/references/singapore/generated/targets/kampong-squall-v1.png",
+      "sha256": "d1c4991e94cbf753976c4a3dddcb0f359794697f7fbae75fcbe2075344b6e1fd",
+      "dimensions": [
+        1671,
+        941
+      ],
+      "version": "v1",
+      "cameraPreset": "kampong",
+      "inputReferences": [
+        "assets-src/references/singapore/generated/targets/kampong-clear-v1.png"
+      ],
+      "prompt": "Change only the clear Kampong target to a dense tropical squall: preserve camera and geometry, add rain, dark monsoon cloud, wind, wet surfaces and shallow puddles; no text or UI."
+    },
+    {
+      "id": "singapore-kampong-after-rain-v1",
+      "purpose": "approved same-camera 2D weather visual target",
+      "path": "assets-src/references/singapore/generated/targets/kampong-after-rain-v1.png",
+      "sha256": "b0a0fe6ab4b07bd307ca0bae7c10fe0e00f8b434fea4188367c9ca75d838bc67",
+      "dimensions": [
+        1671,
+        941
+      ],
+      "version": "v1",
+      "cameraPreset": "kampong",
+      "inputReferences": [
+        "assets-src/references/singapore/generated/targets/kampong-squall-v1.png"
+      ],
+      "prompt": "Change only the squall target to immediate wet after-rain: preserve camera and geometry, stop rain, retain wet materials and puddles, add humid haze and a soft sunbreak; no text or UI."
+    },
+    {
+      "id": "singapore-bandung-curry-puff-stall-v1",
+      "purpose": "approved 2D interior/exterior visual target",
+      "path": "assets-src/references/singapore/generated/targets/bandung-curry-puff-stall-v1.png",
+      "sha256": "d18efcdf33a06bde1ffd106e3c116d0f6ad3307dde63fdde71b6606779ccce35",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "version": "v1",
+      "cameraPreset": "stall",
+      "inputReferences": [
+        "output/singapore/blockout/stall.png",
+        "assets-src/references/singapore/photos/kampong-glam/*"
+      ],
+      "prompt": "Preserve the compact left counter and right arcade; create a shaded Bandung-drink and curry-puff stall with PBR timber, small food display, rose-milk drinks, tile, pendants and heritage arcade materials; no readable text or UI."
+    },
+    {
+      "id": "singapore-botanic-rainforest-sunbreak-v1",
+      "purpose": "approved 2D visual target",
+      "path": "assets-src/references/singapore/generated/targets/botanic-rainforest-sunbreak-v1.png",
+      "sha256": "99f10348f241fb454614caba68d98f5a116991ccaf5bf3f0a16aac8a3c114c0b",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "version": "v1",
+      "cameraPreset": "rainforest",
+      "inputReferences": [
+        "output/singapore/blockout/rainforest.png",
+        "assets-src/references/singapore/photos/botanic-gardens-rain-forest/nparks-*"
+      ],
+      "prompt": "Preserve the upward-looking camera and central buttress tree; create a narrow wet boardwalk in Singapore lowland rainforest with wet foliage, PBR bark, diverse understory and soft post-rain sunbreak; no text or UI."
+    }
+  ]
+}

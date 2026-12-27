@@ -1,0 +1,433 @@
+@font-face {
+ font-family: 'Travel Dialogue';
+ src: url('/fonts/gowun-travel/dialogue.woff2') format('woff2');
+ font-weight: 700;
+ font-display: swap;
+}
+
+/* Keep the travel stationery local to open windows. */
+.travel-game :is(.travel-ticket, .travel-game-dialog, .travel-quiz-dialog, .first-language-dialog) {
+ --ink: #0b353c;
+ --paper: #fff2d9;
+ --orange: #ffa32c;
+ --display: 'Travel Dialogue', Georgia, SUIT, serif;
+}
+
+.travel-game .travel-ticket.travel-guide {
+ --portrait: min(44vw, 73dvh, 620px);
+ --stub: clamp(90px, 12vw, 190px);
+ --indent: calc(var(--portrait) * .2);
+ inset: auto 0 0;
+ width: min(100%, 1680px);
+ padding: 0 2vw 4dvh calc(var(--portrait) * .55);
+}
+.travel-game .travel-ticket .travel-guide-portrait {
+ display: block;
+ width: var(--portrait);
+ height: calc(var(--portrait) * .83333);
+ left: calc(var(--portrait) * -.115);
+ bottom: 0;
+ z-index: 4;
+}
+.travel-game .travel-ticket.travel-reading-guide .travel-guide-copy {
+ overflow: visible;
+ padding: 32px 28px 18px var(--indent);
+ gap: 12px;
+ max-height: calc(100dvh - 68px);
+ border: 2px solid #987848;
+ border-radius: 22px;
+ box-shadow: 0 0 0 3px #fff3dc, 0 7px 20px #00192050;
+ background: #12383e;
+}
+.travel-game .travel-ticket .travel-guide-copy > span {
+ position: absolute;
+ top: 0;
+ left: var(--indent);
+ transform: translateY(-54%);
+ background: var(--orange);
+ color: var(--ink);
+ border: 2px solid #ffde98;
+ border-radius: 18px;
+ box-shadow: 0 2px 0 #95581d, 0 3px 7px #30210c33;
+ padding: 1px 12px 3px;
+ display: flex;
+ align-items: center;
+ gap: 20px;
+ font: 700 clamp(18px,1.8vw,28px)/1.35 var(--display);
+}
+.travel-ticket .travel-guide-copy > span::before,
+.travel-ticket .travel-guide-copy > span::after {
+ content: '';
+ width: 5px;
+ height: 5px;
+ border-radius: 50%;
+ background: #824909;
+}
+.travel-game .travel-ticket[data-reading-mode=prose] .travel-guide-copy {
+ min-height: min(25dvh,260px);
+ max-height: min(54dvh,calc(100dvh - 70px));
+ padding-right: calc(var(--stub) + 14px);
+ background: var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='166' fill='none' stroke='%23ad864c' opacity='.22'%3E%3Cpath id='a' d='M0 176 Q20 125 60 126 T106 88 T167 50 T228 -10'/%3E%3Cuse href='%23a' x='10' y='6'/%3E%3Cuse href='%23a' x='21' y='10'/%3E%3Cuse href='%23a' x='29' y='16'/%3E%3Cuse href='%23a' x='38' y='23'/%3E%3Cuse href='%23a' x='45' y='32'/%3E%3C/svg%3E") right bottom / auto 100% no-repeat;
+ color: var(--ink);
+ --reading-accent: #864004;
+ --reading-text: var(--ink);
+}
+.travel-game .travel-ticket .travel-guide-copy .travel-guide-body {
+ margin-block: auto;
+ flex: 0 1 auto;
+ padding: 2px;
+ gap: .4em;
+ scrollbar-color: #a58d65 transparent;
+}
+.travel-game .travel-ticket .travel-guide-body > :is(p,h2) {
+ color: var(--ink);
+ font: 700 clamp(20px,2.18vw,36px)/1.46 var(--display);
+ max-inline-size: none;
+ margin: 0;
+}
+.travel-game .travel-ticket .travel-guide-body h2 {color:#875016;font-size:1.1rem}
+.travel-game .travel-ticket .travel-guide-copy .ticket-progress {
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ gap: 14px;
+ flex: none;
+ color: #655640;
+ position: relative;
+}
+.ticket-stops {display:flex;gap:8px}
+.ticket-stops i {width:9px;height:9px;border-radius:50%;background:#b6af9f}
+.ticket-stops i[data-active=true] {background:#ea8512}
+.ticket-rule {width:15%;height:1px;background:#8b9482}
+.ticket-progress small {position:absolute;right:0;font:600 13px SUIT,sans-serif}
+.travel-game .travel-ticket[data-reading-mode=prose] .travel-guide-copy .travel-guide-actions {
+ position: absolute;
+ inset: 0 0 0 auto;
+ width: var(--stub);
+ border-left: 5px dotted #a79270;
+ justify-content: center;
+}
+.travel-game .travel-ticket[data-reading-mode=prose] .travel-guide-actions .travel-reading-primary {
+ display: grid;
+ place-items: center;
+ padding: 0;
+ width: clamp(54px,6vw,86px);
+ aspect-ratio: 1;
+ border-radius: 50%;
+ color: var(--paper);
+ background: var(--ink);
+ border: 1px solid #fff8e2;
+ box-shadow: 0 2px 0 #825c2f;
+}
+.travel-game .travel-ticket[data-reading-mode=prose] .travel-guide-actions button.travel-reading-secondary {
+ position: absolute;
+ bottom: calc(100% + 10px);
+ right: 0;
+ display: flex;
+ align-items: center;
+ gap: 5px;
+ width: max-content;
+ max-width: none;
+ white-space: nowrap;
+ background: #0b353ce8;
+ color: var(--paper);
+ border-radius: 24px;
+}
+.travel-game .travel-ticket[data-reading-mode=prose] .travel-guide-actions button:hover {background:#1b5860}
+.travel-game .travel-ticket :focus-visible {outline:3px solid #e78c1d;outline-offset:2px}
+
+@media (max-height:540px), (max-width:760px) {
+ .travel-game .travel-ticket.travel-guide {
+  --stub: 72px;
+  --portrait: min(38vw,65dvh);
+  padding-bottom: 12px;
+ }
+ .travel-game .travel-ticket.travel-reading-guide .travel-guide-copy {
+  padding-block: 21px 10px;
+  gap: 7px;
+  border-radius: 15px;
+  max-height: calc(100dvh - 70px);
+ }
+ .travel-game .travel-ticket .travel-guide-copy > span {font-size:16px;gap:9px}
+ .travel-game .travel-ticket .travel-guide-body > :is(p,h2) {font-size:17px}
+ .travel-game .travel-ticket[data-reading-mode=prose] .travel-guide-actions .travel-reading-primary {width:48px}
+ .ticket-stops i {width:6px;height:6px}
+ .ticket-rule {width:10%}
+}
+@media (max-width:540px) {
+ .travel-game .travel-ticket.travel-guide {padding-inline:12px;--indent:14px;--stub:58px}
+ .travel-game .travel-ticket .travel-guide-portrait {bottom:100%;left:0;z-index:0}
+ .travel-game .travel-ticket .ticket-rule {display:none}
+ .travel-game .travel-ticket .travel-guide-copy .ticket-progress {padding-right:42px}
+}
+
+.travel-game dialog:is(.travel-game-dialog,.travel-quiz-dialog,.first-language-dialog) {
+ --hud-sheet: #11363c;
+ --hud-line: #426065;
+ --hud-text: #fff8e9;
+ --hud-muted: #d1dfdc;
+ --hud-accent: #ffbb58;
+ --reading-surface: #11363c;
+ --reading-accent: #ffbb58;
+ background: #11363c;
+ color: #fff8e9;
+ border: 1px solid #d1ac72;
+ border-radius: 20px;
+ box-shadow: 0 12px 45px #00191f69, inset 0 0 0 3px #ffffff0a;
+}
+.travel-game dialog:is(.travel-game-dialog,.travel-quiz-dialog,.first-language-dialog)::backdrop {
+ background: #051e25a1;
+}
+.travel-game dialog:is(.travel-game-dialog,.travel-quiz-dialog) > header {
+ flex: none;
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ padding: 12px 18px;
+ gap: 12px;
+ background: var(--paper);
+ border-bottom: 3px dotted #b4915a;
+}
+.travel-game dialog.travel-game-dialog > header h2,
+.travel-game dialog.travel-quiz-dialog > header > span,
+.travel-game dialog.first-language-dialog h2 {
+ display: flex;
+ align-items: center;
+ gap: 12px;
+ color: var(--ink);
+ font: 700 clamp(20px,2vw,28px)/1.25 var(--display);
+ overflow-wrap: anywhere;
+}
+.travel-game dialog.first-language-dialog h2 {color:var(--paper);justify-content:center}
+.travel-game dialog .travel-seal {
+ flex: none;
+ display: grid;
+ place-items: center;
+ width: 40px;
+ height: 40px;
+ border-radius: 50%;
+ background: var(--ink);
+ color: #ffc168;
+ box-shadow: inset 0 0 0 2px var(--ink),inset 0 0 0 3px #d1ac72;
+}
+.travel-game dialog:is(.travel-game-dialog,.travel-quiz-dialog) > header > button {
+ display: grid;
+ place-items: center;
+ width: 44px;
+ height: 44px;
+ flex: none;
+ border-radius: 50%;
+ border: 1px solid #cdb38b;
+ color: var(--ink);
+ background: transparent;
+}
+.travel-game dialog:is(.travel-game-dialog,.travel-quiz-dialog) > header > button:is(:hover,:focus-visible) {
+ background: var(--orange);
+ outline-color: var(--ink);
+}
+.travel-game dialog.travel-game-dialog .travel-dialog-footer {
+ background: #092930;
+ border-top: 1px dashed #a38f6e;
+}
+.travel-game dialog.travel-game-dialog :is(.travel-dialog-footer,.travel-dialog-body) button.travel-primary {
+ background: var(--orange);
+ color: var(--ink);
+ border-radius: 12px;
+ justify-content: center;
+ border: 1px solid #ffca74;
+}
+.travel-game dialog.travel-game-dialog .travel-setting-row select {
+ background: #092930;
+ border-color: #678481;
+}
+.travel-game dialog.travel-game-dialog :is(.travel-settings-shortcuts,.mobile-hud-grid,.travel-dialog-footer) button:not(.travel-primary):not(.travel-icon) {
+ background: #1c484e;
+ border-color: #5c7d7d;
+ border-radius: 12px;
+}
+.travel-game dialog.travel-game-dialog :is(.travel-settings-shortcuts,.mobile-hud-grid) button svg {
+ color: #ffc168;
+}
+.travel-game dialog.travel-game-dialog :is(.travel-settings-shortcuts,.mobile-hud-grid,.travel-dialog-footer) button:enabled:hover {
+ border-color: #ffca74;
+ filter: brightness(1.13);
+}
+.travel-game dialog.travel-settings-dialog .travel-setting-row {
+ min-height: 52px;
+ padding-block: 6px;
+}
+.travel-game dialog.travel-settings-dialog .travel-volume-row {
+ border: none;
+ min-height: 40px;
+ padding-block: 0;
+}
+@media (max-height:540px), (max-width:600px) {
+ .travel-game dialog:is(.travel-game-dialog,.travel-quiz-dialog) > header {padding:5px 12px}
+ .travel-game dialog.travel-game-dialog .travel-dialog-footer {padding:8px 12px}
+ .travel-game dialog .travel-seal {width:34px;height:34px}
+}
+@keyframes travel-window-in {
+ from {opacity:0;translate:0 10px}
+ to {opacity:1;translate:0 0}
+}
+@media (prefers-reduced-motion:no-preference) {
+ .travel-game :is(.travel-game-dialog,.travel-quiz-dialog,.first-language-dialog)[open],
+ .travel-game .travel-ticket, .travel-game .travel-ticket .travel-guide-body {
+  animation: travel-window-in 180ms ease-out;
+ }
+}
+
+.travel-game dialog.travel-game-dialog .travel-dialog-body button[role=tab][aria-selected=true] {
+ background: var(--orange);
+ color: var(--ink);
+ border-color: #ffd58b;
+ font-weight: 750;
+}
+.travel-game dialog.first-language-dialog p {
+ white-space: normal;
+ text-align: center;
+ color: #d1dfdc;
+}
+.travel-game dialog.first-language-dialog .language-switcher button {
+ background: #1c484e;
+ border-color: #5c7d7d;
+ border-radius: 12px;
+}
+.travel-game dialog.first-language-dialog .language-switcher button:is(:focus-visible,:hover) {
+ outline-color: var(--orange);
+ border-color: var(--orange);
+}
+.travel-game .travel-destinations .travel-destination-confirm {
+ background: #11363c;
+ border: 2px solid #d1ac72;
+ border-radius: 20px;
+ box-shadow: 0 0 0 100vmax #051e25bb;
+}
+.travel-game .travel-destination-confirm p {
+ font: 700 20px/1.55 'Travel Dialogue', Georgia, SUIT, serif;
+ color: #fff2d9;
+}
+.travel-game .travel-destination-confirm button {border-radius:12px}
+.travel-game .travel-destination-confirm button.travel-primary {background:#ffa32c;color:#0b353c}
+
+.travel-game .travel-ticket[data-reading-mode=question] .travel-guide-copy {
+ --reading-accent: #ffbb58;
+ max-height: calc(100dvh - 48px);
+}
+.travel-game .travel-ticket .travel-reading-quiz .travel-reading-heading {
+ font: 700 clamp(18px,2vw,26px)/1.35 var(--display);
+ color: var(--paper);
+}
+.travel-game .travel-ticket .travel-reading-quiz .travel-reading-actions {
+ border-top: 1px dashed #78908b;
+ padding-top: 6px;
+}
+@media (min-width:541px) {
+ .travel-game.is-mobile-hud .travel-ticket .travel-guide-portrait {left:calc(var(--portrait) * -.115)}
+}
+@media (max-height:380px) {
+ .travel-game .travel-ticket .travel-reading-choices {gap:4px}
+ .travel-game .travel-ticket .travel-reading-choices label {min-height:44px;padding:6px 10px;font-size:16px}
+ .travel-game .travel-ticket .travel-reading-quiz .travel-reading-heading {margin-bottom:7px}
+}
+
+/* Keep Yuna in frame when the quiz is opened from a journal or the field. */
+.travel-game .travel-quiz-dialog .quiz-host {
+ position:relative;overflow:hidden;flex:none;width:56px;height:56px;
+ border-radius:50%;background:#ffce78;box-shadow:0 0 0 2px #997348;
+}
+.travel-game .travel-quiz-dialog .quiz-host .travel-guide-portrait {
+ position:absolute;inset:0 auto auto -22px;width:100px;height:83.33px;min-width:0;margin:0;
+}
+@media(max-height:540px),(max-width:760px){
+ .travel-game .travel-quiz-dialog .quiz-host {width:40px;height:40px}
+ .travel-game .travel-quiz-dialog .quiz-host .travel-guide-portrait {width:74px;height:61.67px;left:-17px}
+}
+
+/* The open hands extend farther than the other three poses. Keep them
+   inside the portrait column, clear of the first glyph on every line. */
+@media (min-width:541px) {
+ .travel-game .travel-ticket .travel-guide-portrait.pose-2 {
+  width:calc(var(--portrait) * .90);
+  height:calc(var(--portrait) * .75);
+ }
+ .travel-game .travel-ticket .travel-guide-portrait:is(.pose-1,.pose-3) {
+  width:calc(var(--portrait) * .95);
+  height:calc(var(--portrait) * .791667);
+ }
+}
+@media (max-width:540px) and (orientation:portrait) {
+ .travel-game .travel-ticket.travel-guide {--portrait:min(65vw,38dvh)}
+}
+
+/* The ticket is anchored to the bottom of the viewport. Its height changes
+   with the language and page, so reserve that exact space below the photo. */
+.travel-game .guide-reference {
+ pointer-events:auto;
+ position:absolute;
+ right:2vw;
+ --top-gap: calc(82px + env(safe-area-inset-top));
+ --bottom-gap: 20px;
+ top:calc(100% - 100dvh + var(--top-gap));
+ height:clamp(52px,calc(100dvh - 100% - var(--top-gap) - var(--bottom-gap)),min(38dvh,340px));
+ width:min(27vw,360px);
+ display:flex;
+ flex-direction:column;
+ container-type:size;
+ color:#fff6e6;
+ background:#11363c;
+ border:2px solid #ffe5b3;
+ border-radius:14px;
+ box-shadow:0 4px 16px #001a2455;
+ overflow:hidden;
+}
+.travel-game .travel-ticket:has(.travel-reading-secondary) .guide-reference {--bottom-gap:66px}
+.travel-game .travel-ticket[data-reading-mode=prose]:has(.guide-reference) .travel-guide-copy {
+ max-height:min(54dvh,calc(100dvh - 234px));
+}
+.travel-game .guide-reference-open {
+ position:relative;display:grid;place-items:center;min-height:0;flex:1;
+ width:100%;padding:0;border:0;background:#081e21;color:white;cursor:zoom-in;overflow:hidden;
+}
+.travel-game .guide-reference-open img {position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.guide-reference-expand,.guide-reference-view>button {
+ position:absolute;right:6px;top:6px;display:grid;place-items:center;
+ background:#0b353ce8;color:#fff2d9;border:1px solid #ffedca;border-radius:50%;
+}
+.guide-reference-expand {width:29px;height:29px}
+.guide-reference-caption {padding:7px 11px;display:grid;gap:3px;font:500 13px/1.35 SUIT,sans-serif}
+.guide-reference-caption strong {font-size:15px}
+.guide-reference-caption a {color:inherit;text-decoration:underline}
+.guide-reference-caption :is(strong,small) {overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.travel-game .guide-reference-view {
+ box-sizing:border-box;width:min(880px,94vw);max-height:94dvh;overflow:auto;
+ background:#102e29;color:white;padding:0;border:1px solid #ffe5b3;border-radius:14px;
+}
+.guide-reference-view::backdrop {background:#061414ce}
+.travel-game .guide-reference-view>button {z-index:1;min-width:44px;height:44px;cursor:pointer}
+.travel-game .guide-reference-view img {max-height:65dvh;object-fit:contain;background:#081e21}
+.travel-game .guide-reference-view .travel-photo-credit {font-size:13px;gap:5px 12px}
+.travel-game .guide-reference-open:focus-visible {outline:3px solid #ffa32c;outline-offset:-4px}
+.travel-game .travel-reading-quiz .guide-reference {position:relative;inset:auto;height:128px;width:min(100%,240px);margin:8px auto}
+@container (height < 176px) {
+ .guide-reference-caption {display:none}
+}
+@media(max-height:550px),(max-width:760px){
+ .travel-game .travel-ticket[data-reading-mode=prose]:has(.guide-reference) .travel-guide-copy {
+  max-height:calc(100dvh - 130px);
+ }
+ .travel-game .travel-ticket[data-reading-mode=prose] .guide-reference {
+  --top-gap:max(10px,env(safe-area-inset-top));
+  left:max(12px,env(safe-area-inset-left));right:auto;
+  width:min(22vw,42dvh);height:min(28dvh,106px);border-radius:10px;
+ }
+ .travel-game .guide-reference-view img {max-height:56dvh}
+ .guide-reference-expand {width:23px;height:23px;top:3px;right:3px}
+}
+@media(max-width:540px) and (orientation:portrait){
+ .travel-game .travel-ticket[data-reading-mode=prose] .guide-reference {
+  --top-gap:calc(86px + env(safe-area-inset-top));
+  left:auto;right:12px;width:45vw;max-height:17dvh;
+ }
+ .travel-game .travel-ticket[data-reading-mode=prose]:has(.guide-reference) .travel-guide-copy {max-height:48dvh}
+}

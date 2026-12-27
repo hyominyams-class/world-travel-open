@@ -1,0 +1,262 @@
+{
+  "version": 1,
+  "date": "2026-10-02",
+  "authorization": "Generate several assets and improve Giza while preserving optimization; existing 240-credit Egypt cap retained",
+  "assets": [
+    {
+      "kind": "rubble",
+      "source": "Meshy T2",
+      "credits": 15,
+      "reference": "assets-src/references/egypt/giza-props-v1/rubble-reference-v1.png",
+      "nativePath": "exec-43369102-bf8e-41b9-9bb4-da6212f9a1f1.png",
+      "prompt": "Use case: product-mockup. Asset: a single isolated limestone rubble cluster for a realistic Giza Plateau educational 3D game and Meshy image-to-3D conversion. A low compact pile of 7-9 irregular broken pale cream and warm sandy gray limestone stones, a mix of rough angular naturally fractured chunks and two weathered squared masonry fragments. The cluster has a broad uneven silhouette, layered chipped edges, shallow cracks, pitted matte surfaces, subtly varied warm stone tones and convincing exposed grain. About 2.4 m wide, 1.7 m deep, 0.9 m tall in proportions. Several stones touch, forming one coherent stable low asset, resting at a common flat bottom level. No ancient inscriptions, carved face, statue, monument, plants, sand ground patch or pedestal. Full object and all bottom edges fit inside frame with clear margin. Three-quarter studio view, slightly above, soft neutral even illumination with no dramatic directional sunlight or baked cast shadow. High-quality realistic game asset, physically plausible material, not rounded plastic rocks, not a geometrically regular brick stack. Transparent alpha background. No people, animals, scenery, sky, text, labels, borders or watermark.",
+      "taskLedger": "assets-src/meshy/giza-props-v1/rubble/task.json",
+      "referenceSha256": "c065a558afc21fcf4b1eea13895e5e5dba96cce5608fa20dd9fb006c50c1bab1"
+    },
+    {
+      "kind": "basket",
+      "source": "Meshy T2",
+      "credits": 15,
+      "reference": "assets-src/references/egypt/giza-props-v1/basket-reference-v1.png",
+      "nativePath": "exec-733f0768-9a9b-43f6-8d47-59b6097f4680.png",
+      "prompt": "Use case: product-mockup. Asset: one isolated reusable reed basket prop for a contemporary Egyptian visitor rest/preparation area and Meshy image-to-3D conversion. A sturdy open round basket with a slightly narrower flat bottom, tightly woven natural golden beige dried reeds, a thick braided rim and two modest sturdy loop handles on opposite sides. Approximately 0.60 m wide and 0.42 m tall; ordinary practical woven basket, empty inside. Detailed interlaced reed fibers, mild wear and imperfect edges, matte natural material, subtle color variation. Show all of the basket including the flat base and both handles, a clean three-quarter studio view from slightly above so the interior and depth are readable. One basket only, no food, cloth, object inside, ground plane, pedestal, person, decorative ancient symbols or ornamental gold. Soft even neutral studio illumination, no strong baked shadows. Realistic game-asset rendering, not a cartoon icon or wireframe. Genuine transparent alpha background with clear margin. No text, labels, logos or watermark.",
+      "taskLedger": "assets-src/meshy/giza-props-v1/basket/task.json",
+      "referenceSha256": "1c270fa9848ac8ad7c51ae487d2449e839bef827fccf46c111ce47fb7323e2f1"
+    },
+    {
+      "kind": "canopy",
+      "source": "Blender authored",
+      "credits": 0
+    },
+    {
+      "kind": "jar",
+      "source": "Blender authored",
+      "credits": 0
+    }
+  ],
+  "newCredits": 30,
+  "projectSpent": 240,
+  "projectCap": 240,
+  "referenceKind": "AI generated isolated props; not site photographs",
+  "sourceModels": "assets-src/meshy/giza-props-v1/",
+  "authoredSources": "assets-src/blender/egypt/giza-props-v1/",
+  "geometry": "reports/GIZA_PROP_GEOMETRY.json",
+  "pyramidLods": "reports/KHUFU_LODS.json",
+  "runtime": "Shared instanced geometry/materials; per-distance LOD, culled small props, limited near shadows, frozen static transforms/bounds, shader warmup after environment plugins",
+  "journeyAndSaves": "No new mandatory actions; original anchors/IDs/profile saves preserved",
+  "failedChecks": [
+    {
+      "meanFps": 27.24,
+      "p95Ms": 52.4,
+      "over100ms": 1
+    },
+    {
+      "meanFps": 21.4,
+      "p95Ms": 80.7,
+      "over100ms": 29
+    }
+  ],
+  "repairs": [
+    "Welded duplicate seam vertices before pyramid decimation to remove cracks",
+    "Warm instance shader variants after environment plugins are attached",
+    "Freeze static prop transforms and bounding boxes",
+    "Limit nearby prop shadows and update selection at 2 Hz"
+  ],
+  "status": "delivered and verified",
+  "qa": "reports/GIZA_ENRICHMENT_QA.json",
+  "checks": {
+    "tests": 526,
+    "testFiles": 79,
+    "build": "passed",
+    "nativeControls": "passed",
+    "languagePauseReload": "passed",
+    "canopyShade": "passed",
+    "propsShareGeometry": "108 instances / 18 source geometries",
+    "photoPointUsesOriginalKhufu": "passed",
+    "physicalTablet": "not measured",
+    "p95Absolute33msGoal": "not passed"
+  },
+  "performance": {
+    "before": {
+      "scope": "Desktop Chromium, actual keyboard movement in isolated free-play scenes; no physical tablet measurement",
+      "warmupSeconds": 10,
+      "secondsPerPass": 45,
+      "passesPerPlace": 1,
+      "rows": [
+        {
+          "zone": "giza",
+          "quality": "standard",
+          "runs": [
+            {
+              "pass": 0,
+              "renderFrames": 1320,
+              "measuredFps": 29.334180765220164,
+              "p50FrameMs": 33.20000000298023,
+              "p95FrameMs": 43.70000000298023,
+              "over100ms": 0,
+              "reported": {
+                "fps": 30.518819938962434,
+                "medianFps": 30.03003003271761,
+                "p95ms": 36.70000000298023,
+                "gpuMs": 12.276438533333334,
+                "drawCalls": 313,
+                "activeIndices": 2918844,
+                "width": 1440,
+                "height": 900,
+                "samples": 180
+              },
+              "position": [
+                9.704500882854253,
+                0,
+                36.047880539040506
+              ]
+            }
+          ],
+          "elapsedMs": 55006.09999999404,
+          "device": {
+            "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36",
+            "width": 1440,
+            "height": 900,
+            "renderWidth": 1440,
+            "renderHeight": 900,
+            "caps": 16384
+          }
+        }
+      ]
+    },
+    "after": {
+      "scope": "Desktop Chromium, actual keyboard movement in isolated free-play scenes; no physical tablet measurement",
+      "warmupSeconds": 15,
+      "secondsPerPass": 45,
+      "passesPerPlace": 1,
+      "rows": [
+        {
+          "zone": "giza",
+          "quality": "standard",
+          "runs": [
+            {
+              "pass": 0,
+              "renderFrames": 1349,
+              "measuredFps": 29.990840454959674,
+              "p50FrameMs": 33.20000000298023,
+              "p95FrameMs": 40.30000001192093,
+              "over100ms": 0,
+              "reported": {
+                "fps": 29.999999999999964,
+                "medianFps": 30.12048192500705,
+                "p95ms": 46.099999994039536,
+                "gpuMs": 5.152267625,
+                "drawCalls": 345,
+                "activeIndices": 2604882,
+                "width": 1440,
+                "height": 900,
+                "samples": 180
+              },
+              "position": [
+                1.3851172478328249,
+                0,
+                33.891449455733074
+              ]
+            }
+          ],
+          "elapsedMs": 60021.40000000596,
+          "device": {
+            "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36",
+            "width": 1440,
+            "height": 900,
+            "renderWidth": 1440,
+            "renderHeight": 900,
+            "caps": 16384
+          }
+        }
+      ]
+    }
+  },
+  "placedProps": 29,
+  "sourceAssets": [
+    {
+      "file": "public/assets/egypt/props-v1/canopy-v1.glb",
+      "bytes": 68780,
+      "sha256": "03d850c13c1e77d2f293469ebc1c19bc7c28a7f956114dd7ba402e9c396aeec8"
+    },
+    {
+      "file": "public/assets/egypt/props-v1/basket-v1.glb",
+      "bytes": 168156,
+      "sha256": "7895b5b38ff3e789ec7de80292d0bca856e1c4e832d9a5485d0b7efa4eab8a5e"
+    },
+    {
+      "file": "public/assets/egypt/props-v1/jar-v1.glb",
+      "bytes": 85196,
+      "sha256": "8ae901cd5bdc8cb8521c91143cef24aa335e2181cbbf941b5da73652452b5aa9"
+    },
+    {
+      "file": "public/assets/egypt/props-v1/basket-lod2.glb",
+      "bytes": 24100,
+      "sha256": "0ee3e97c905ab95694f90a1cffba9c381b732db5385d0968599032b88a9c08f0"
+    },
+    {
+      "file": "public/assets/egypt/props-v1/jar-lod1.glb",
+      "bytes": 58468,
+      "sha256": "30085326cac4dc7278a694bdd2367ac658621cf06cfb243f7bb094bdb47f63c1"
+    },
+    {
+      "file": "public/assets/egypt/props-v1/basket-lod1.glb",
+      "bytes": 103012,
+      "sha256": "ca3683cbc3e69c0ae453d8ec309035ccf011780911736d31bd31252636dec225"
+    },
+    {
+      "file": "public/assets/egypt/props-v1/jar-lod2.glb",
+      "bytes": 19460,
+      "sha256": "ca74ada0693f59de0b89997dab0f0253f013b625a5e1c8d71df487a0ef55f953"
+    },
+    {
+      "file": "public/assets/egypt/props-v1/canopy-lod2.glb",
+      "bytes": 30260,
+      "sha256": "a6359aac9d9a4d5f68e35da4358280e9460b9d76c3879c37ed9b48f933dc8ff5"
+    },
+    {
+      "file": "public/assets/egypt/props-v1/canopy-lod1.glb",
+      "bytes": 48588,
+      "sha256": "d1f779179aa4a5537adb69f4e6fb74ab16db01c275a65276eb27a5610b3a5c9b"
+    },
+    {
+      "file": "public/assets/egypt/props-v1/rubble-lod1.glb",
+      "bytes": 98152,
+      "sha256": "7eaa7a39c77de4f47dc36c3244f0abd5171b670b5030678fd361754e3bcea38e"
+    },
+    {
+      "file": "public/assets/egypt/props-v1/rubble-v1.glb",
+      "bytes": 156848,
+      "sha256": "c327f31691a1b455a929f78cfc4f15bd6c5129e6db2cee0989be77d1088716ca"
+    },
+    {
+      "file": "public/assets/egypt/props-v1/rubble-lod2.glb",
+      "bytes": 25044,
+      "sha256": "a542e1d1da442a88f1332f6d47fc6d4e1d3b7f4938234df3ae324c3bd45521ca"
+    }
+  ],
+  "comparison": "output/playwright/giza-enrichment-v1/comparison.html",
+  "currentPlacementVersion": 2,
+  "authenticityCorrection": {
+    "date": "2026-10-02",
+    "reason": "User rejected unsupported scattered water-jar decoration",
+    "removed": "All 6 instanced jars plus 3 older authored Giza jars; 5 scattered baskets; jar asset not loaded",
+    "retained": "16 rubble clusters, 1 canopy, 1 equipment basket on preparation counter",
+    "added": "18 sealed water bottles in three crates; two closed coolers beneath open tables; shelter retains original counter",
+    "sourcePhoto": {
+      "path": "assets-src/references/egypt/scenery-v3/photos/giza-02.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Giza_Plateau_-_Great_Sphinx_-_vender_selling_to_tourists.JPG",
+      "author": "Daniel Mayer",
+      "date": "2008-07",
+      "license": "CC BY-SA 4.0",
+      "observed": "Bottled water among contemporary visitor/vendor supplies",
+      "limits": "Evidence for bottles only; not exact 2023 layout or cooler design"
+    },
+    "authored": "Crates, coolers and service-table arrangement are contemporary game staging, not a measured site reconstruction",
+    "newCredits": 0,
+    "qaStatus": "verified: 19 related tests, final build, GLB validation, 3 matching cameras, 3 close-ups, shade/LOD/shared resources",
+    "artifacts": "output/playwright/giza-authenticity-v2/",
+    "qaReport": "reports/GIZA_AUTHENTICITY_QA.json",
+    "finalGlbSha256": "ff415c6ec61772548adba35e1743eb6f1e20e437a3b4b4e2c4c93666dd85c73e"
+  }
+}

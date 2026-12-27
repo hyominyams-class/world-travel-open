@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-02",
+  "version": 1,
+  "tool": "built-in image_gen",
+  "status": "concept_targets_not_implemented",
+  "reason": "User rejected scenery-v3 vegetation, roads and spatial composition; requested ImageGen before further rebuilding.",
+  "prompts": "assets-src/imagegen/new-map-spatial-redesign-v1/all-prompts.json",
+  "files": [
+    {
+      "path": "assets-src/imagegen/new-map-spatial-redesign-v1/kigali-eye-v1.png",
+      "sha256": "75f22fb0783f20735147dde8ac2b6a43ab170ca893a8c66af895c2ab56330851",
+      "width": 1672,
+      "height": 941,
+      "bytes": 3733229
+    },
+    {
+      "path": "assets-src/imagegen/new-map-spatial-redesign-v1/kinigi-eye-v1.png",
+      "sha256": "2bf6350c0cc815df9fc283fca896a368ea29bc7564cbfd29a719db847e5b0482",
+      "width": 1672,
+      "height": 941,
+      "bytes": 3982740
+    },
+    {
+      "path": "assets-src/imagegen/new-map-spatial-redesign-v1/musanze-eye-v1.png",
+      "sha256": "5280bbfc7bec8c883d5427b9443b4b64fe4984c6b11fdfe1a713bd452fb7627f",
+      "width": 1672,
+      "height": 941,
+      "bytes": 3865628
+    },
+    {
+      "path": "assets-src/imagegen/new-map-spatial-redesign-v1/musanze-layout-v1.png",
+      "sha256": "c9ca7a032f1617fad5fdcb03c2472646643d591b93fc624be81415b2defe1bb6",
+      "width": 1672,
+      "height": 941,
+      "bytes": 4240273
+    },
+    {
+      "path": "assets-src/imagegen/new-map-spatial-redesign-v1/tiksi-station-winter-eye-v1.png",
+      "sha256": "e698648d8f6be40091325df9453419d198a32a0a7fbbced840409c6598e33748",
+      "width": 1672,
+      "height": 941,
+      "bytes": 3159650
+    },
+    {
+      "path": "assets-src/imagegen/new-map-spatial-redesign-v1/tiksi-summer-eye-v1.png",
+      "sha256": "dcb6e4b05720812e5a232fbc5f9bad2f97ffda0ce929e23dde8710c4482dfb69",
+      "width": 1672,
+      "height": 941,
+      "bytes": 3296530
+    },
+    {
+      "path": "assets-src/imagegen/new-map-spatial-redesign-v1/tiksi-summer-layout-v1.png",
+      "sha256": "e1c94d4f2a0a43630065a79d5276041a665954217d79e6ea4c12a359003e2c47",
+      "width": 1672,
+      "height": 941,
+      "bytes": 3816920
+    },
+    {
+      "path": "assets-src/imagegen/new-map-spatial-redesign-v1/tiksi-town-winter-eye-v1.png",
+      "sha256": "fd29ded83bd820105985fecf915aaca25a5c39e3c7fd14f735f5da19f42b63ea",
+      "width": 1672,
+      "height": 941,
+      "bytes": 3212112
+    }
+  ],
+  "scope": {
+    "eyeLevelTargets": 6,
+    "spatialLayouts": 2
+  },
+  "reconstructionStatus": "No new game geometry or vegetation has been applied from these images yet."
+}

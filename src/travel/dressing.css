@@ -1,0 +1,28 @@
+.travel-game .wardrobe-stage {
+ position:absolute;inset:0;z-index:8;pointer-events:none;
+ background:rgb(9 19 26 / 24%);
+}
+.travel-game .wardrobe-stage.is-selecting {
+ z-index:56;pointer-events:auto;background:rgb(9 19 26 / 48%);
+}
+.wardrobe-stage canvas {width:100%;height:100%;display:block;pointer-events:none}
+.wardrobe-controls {
+ position:absolute;bottom:max(12px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);
+ background:#16282ef5;color:white;border:1px solid #ffffff38;border-radius:16px;
+ display:grid;gap:10px;padding:12px;width:min(364px,94vw);box-sizing:border-box;text-align:center;
+ font:600 16px/1.35 system-ui,sans-serif;
+}
+.wardrobe-controls>div {display:flex;align-items:center;justify-content:center;gap:10px}
+.wardrobe-controls strong {flex:1}
+.travel-game .wardrobe-controls button {
+ background:#2c4148;color:white;border:0;border-radius:9px;padding:8px;min-width:44px;min-height:44px;
+ display:grid;place-items:center;font:inherit;cursor:pointer;
+}
+.wardrobe-controls>div:last-child button {flex:1}
+.travel-game .wardrobe-controls .wardrobe-wear {background:#a6ebca;color:#123730;flex:2}
+.wardrobe-controls button:disabled {opacity:.65}
+.wardrobe-controls button:hover {outline:2px solid white}
+@media(max-height:620px){
+ .wardrobe-stage canvas {height:calc(100% - 100px)}
+ .wardrobe-controls {padding:6px;gap:4px;bottom:4px}
+}

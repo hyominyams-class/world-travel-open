@@ -1,0 +1,11 @@
+dialog.first-language-dialog{box-sizing:border-box;width:min(440px,calc(100vw - 32px));max-height:calc(100dvh - 32px);margin:auto;padding:32px;border:1px solid #8cc7cf;border-radius:16px;background:#20282d;color:#f3f2ed;font-family:SUIT,system-ui,sans-serif;box-shadow:0 24px 80px #0006;overflow:auto;text-align:left}
+dialog.first-language-dialog::backdrop{background:rgba(8,13,17,.78)}
+dialog.first-language-dialog h2{margin:0;font-size:26px;line-height:1.35;font-weight:650;word-break:keep-all;overflow-wrap:anywhere}
+dialog.first-language-dialog p{margin:12px 0 24px;color:#b5bec1;font-size:15px;line-height:1.65;white-space:nowrap}
+dialog.first-language-dialog .language-switcher{display:grid;grid-template-columns:1fr;gap:10px;margin:0;padding:0;border:0;border-radius:0;background:none;width:100%}
+dialog.first-language-dialog .language-switcher button{box-sizing:border-box;display:flex;align-items:center;gap:12px;width:100%;min-height:56px;padding:14px 18px;border:1px solid #68787f;border-radius:8px;background:#29343a;color:#f3f2ed;font:600 18px/1.4 SUIT,system-ui,sans-serif;cursor:pointer;text-align:left;white-space:normal}
+dialog.first-language-dialog .first-language-flag{flex-shrink:0;font-size:24px;line-height:1}
+dialog.first-language-dialog .language-switcher button:hover{background:#35484d;border-color:#8cc7cf}
+dialog.first-language-dialog .language-switcher button:focus-visible{outline:3px solid #8cc7cf;outline-offset:-5px}
+@media(max-width:390px),(max-height:500px){dialog.first-language-dialog{padding:22px}dialog.first-language-dialog h2{font-size:23px}dialog.first-language-dialog p{margin:10px 0 18px}}
+@media(forced-colors:active){dialog.first-language-dialog .language-switcher button:focus-visible{outline-color:Highlight}}

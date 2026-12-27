@@ -1,0 +1,144 @@
+{
+  "source": "High-resolution (1 km) Köppen-Geiger maps for 1901–2099 based on constrained CMIP6 projections",
+  "doi": "10.6084/m9.figshare.21789074.v2",
+  "release": 2,
+  "period": "1991–2020",
+  "license": {
+    "value": 1,
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "downloadUrl": "https://ndownloader.figshare.com/files/61012822",
+  "archiveSha256": "bb84453d4541f1a0bc5a804ead83f483c19ce70f16a5197f6d3a7b6a63e65562",
+  "rasterPath": "1991_2020/koppen_geiger_0p00833333.tif",
+  "rasterSha256": "2130f0071dfb2904947d8ec3a0d807fac71004df76e769262004f1602e4d6a13",
+  "crs": "EPSG:4326",
+  "resolutionDegrees": [
+    0.008333333333333333,
+    0.008333333333333333
+  ],
+  "nodata": 0.0,
+  "cells": [
+    {
+      "zone": "kigali",
+      "originWgs84": [
+        30.0619,
+        -1.9441
+      ],
+      "row": 11033,
+      "column": 25207,
+      "cellCenterWgs84": [
+        30.0625,
+        -1.9458333333333258
+      ],
+      "classValue": 3,
+      "verifiedKoppenCode": "Aw",
+      "neighborhood3x3NorthToSouth": [
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          3
+        ]
+      ],
+      "boundary": false,
+      "neighborLandCodes": [
+        "Aw"
+      ],
+      "includesNoData": false,
+      "confidence": null
+    },
+    {
+      "zone": "musanze",
+      "originWgs84": [
+        29.635,
+        -1.4998
+      ],
+      "row": 10979,
+      "column": 25156,
+      "cellCenterWgs84": [
+        29.63749999999999,
+        -1.4958333333333371
+      ],
+      "classValue": 9,
+      "verifiedKoppenCode": "Csb",
+      "neighborhood3x3NorthToSouth": [
+        [
+          9,
+          9,
+          9
+        ],
+        [
+          9,
+          9,
+          9
+        ],
+        [
+          9,
+          9,
+          9
+        ]
+      ],
+      "boundary": false,
+      "neighborLandCodes": [
+        "Csb"
+      ],
+      "includesNoData": false,
+      "confidence": null
+    },
+    {
+      "zone": "kinigi",
+      "originWgs84": [
+        29.5925,
+        -1.4333
+      ],
+      "row": 10971,
+      "column": 25151,
+      "cellCenterWgs84": [
+        29.59583333333333,
+        -1.42916666666666
+      ],
+      "classValue": 9,
+      "verifiedKoppenCode": "Csb",
+      "neighborhood3x3NorthToSouth": [
+        [
+          15,
+          15,
+          15
+        ],
+        [
+          15,
+          9,
+          9
+        ],
+        [
+          9,
+          9,
+          9
+        ]
+      ],
+      "boundary": true,
+      "neighborLandCodes": [
+        "Cfb",
+        "Csb"
+      ],
+      "includesNoData": false,
+      "confidence": null
+    }
+  ],
+  "legendSha256": "2ede2ad270a036cc11c31705a2c1dbf0314a8cf011fc972cd4a9665e3339e5e5",
+  "limitations": [
+    "Raster cell classification is not a local weather observation.",
+    "The version 2 TIFF archive contains no confidence raster. Confidence is not invented.",
+    "Authored walking paths and room floors are not surveyed elevations."
+  ]
+}

@@ -1,0 +1,1172 @@
+{
+  "version": 1,
+  "tracks": {
+    "apartment": {
+      "place": "apartment",
+      "source": "assets-src/audio/bgm-flowmusic-2026-12-09/raw/apartment.wav",
+      "sourceSha256": "a781cbfd0ecb7b953140bd205716d897d6065d26ed9ea7c728e98fb4615732de",
+      "inputLufs": -16.36,
+      "normalizedTo": -20,
+      "appliedGainDb": -3.64,
+      "loopStartInSource": 1.5,
+      "usableEndInSource": 171.5,
+      "loopSeconds": 39.4616,
+      "headCopySeconds": 5,
+      "wrapCrossfadeSeconds": 1.5,
+      "loopMatch": {
+        "envelope": 0.867,
+        "waveform": 0.421
+      },
+      "outputs": {
+        "m4a": {
+          "url": "/audio/bgm/v1/apartment.m4a",
+          "bytes": 542947,
+          "sha256": "3bb7b1d1bc3317154c722eef89f138c422ff0bc1b876cccdb5704c65389b2292"
+        },
+        "mp3": {
+          "url": "/audio/bgm/v1/apartment.mp3",
+          "bytes": 515557,
+          "sha256": "c780dabf7d5b5302b91522657ff423dba1b2c572cb313392e7abb364c86db659"
+        }
+      },
+      "encoding": {
+        "sampleRate": 44100,
+        "channels": 2,
+        "m4a": "AAC-LC 96 kbps",
+        "mp3": "LAME VBR q6"
+      },
+      "generation": {
+        "prompt": "Calm cozy lo-fi morning at home, soft felt piano and warm Rhodes, gentle brushed percussion, 72 BPM, instrumental, seamless loop, no intro, no ending. Instrumental only, no vocals, no lyrics, no spoken words, steady tempo throughout, no intro build-up, no fade-out ending, soft background bed",
+        "flowTitle": "BGM apartment",
+        "flowUrl": "https://www.flowmusic.app/",
+        "model": "Lyria 3.5",
+        "generatedAt": "2026-12-09T08:11:04+09:00",
+        "takesTried": 1,
+        "chosenReason": "First take; Compose instrumental mode on, lyrics shown only as [Instrumental]; 180 s",
+        "downloadFormat": "WAV",
+        "originalFilename": "BGM apartment.wav",
+        "durationSeconds": 180.38,
+        "notes": "Compose panel: Instrumental on, Advanced BPM 72; Length entry '90' was ignored and became 3:00. Not listened to by the agent; vocals check is by the lyrics sheet only."
+      },
+      "brief": {
+        "name": "Seoul apartment (home, morning)",
+        "mood": "calm, cozy morning at home before going out",
+        "tempo_bpm": 72,
+        "instruments": "soft felt piano, warm Rhodes, light brushed percussion"
+      }
+    },
+    "cityhall": {
+      "place": "cityhall",
+      "source": "assets-src/audio/bgm-flowmusic-2026-12-09/raw/cityhall.wav",
+      "sourceSha256": "808af2d527d54c6788d6c18e5dcee06d921ddacd70d167f560edf64b3117cfbc",
+      "inputLufs": -18.28,
+      "normalizedTo": -20,
+      "appliedGainDb": -1.72,
+      "loopStartInSource": 2,
+      "usableEndInSource": 94.5,
+      "loopSeconds": 48.0008,
+      "headCopySeconds": 5,
+      "wrapCrossfadeSeconds": 1.5,
+      "loopMatch": {
+        "envelope": 0.864,
+        "waveform": 0.158
+      },
+      "outputs": {
+        "m4a": {
+          "url": "/audio/bgm/v1/cityhall.m4a",
+          "bytes": 646792,
+          "sha256": "14ace617dd289a7342d8673f30b7643d2f73305dd879a76f4636126dddf3680e"
+        },
+        "mp3": {
+          "url": "/audio/bgm/v1/cityhall.mp3",
+          "bytes": 765276,
+          "sha256": "bb155ccde3d57918cdb95b61abb6765af1c145588f47a5c57a02be008181f3bf"
+        }
+      },
+      "encoding": {
+        "sampleRate": 44100,
+        "channels": 2,
+        "m4a": "AAC-LC 96 kbps",
+        "mp3": "LAME VBR q6"
+      },
+      "generation": {
+        "prompt": "Bright relaxed city daytime walk, acoustic guitar and light marimba, soft bass, shaker, 96 BPM, open and airy, instrumental, seamless loop, no intro, no ending. Instrumental only, no vocals, no lyrics, no spoken words, steady tempo throughout, no intro build-up, no fade-out ending, soft background bed",
+        "flowTitle": "BGM cityhall",
+        "flowUrl": "https://www.flowmusic.app/",
+        "model": "Lyria 3.5",
+        "generatedAt": "2026-12-09T08:17:38+09:00",
+        "takesTried": 1,
+        "chosenReason": "First take; instrumental mode, lyrics sheet [Instrumental]; length >= 50 s",
+        "downloadFormat": "WAV",
+        "originalFilename": "BGM cityhall.wav",
+        "durationSeconds": 98.75,
+        "notes": "Compose: Instrumental on, BPM 96, Length 1:30 requested."
+      },
+      "brief": {
+        "name": "Seoul Plaza / City Hall (open summer plaza)",
+        "mood": "bright, open, lively but relaxed city daytime",
+        "tempo_bpm": 96,
+        "instruments": "acoustic guitar, light marimba, soft bass, shaker"
+      }
+    },
+    "library": {
+      "place": "library",
+      "source": "assets-src/audio/bgm-flowmusic-2026-12-09/raw/library.wav",
+      "sourceSha256": "8b4263cf1158a602cf95aecf809d8cd10a78a1736c96a459ecb03a60e026b47f",
+      "inputLufs": -19.21,
+      "normalizedTo": -20,
+      "appliedGainDb": -0.79,
+      "loopStartInSource": 1.5,
+      "usableEndInSource": 83,
+      "loopSeconds": 45.0001,
+      "headCopySeconds": 5,
+      "wrapCrossfadeSeconds": 1.5,
+      "loopMatch": {
+        "envelope": 0.899,
+        "waveform": 0.234
+      },
+      "outputs": {
+        "m4a": {
+          "url": "/audio/bgm/v1/library.m4a",
+          "bytes": 610557,
+          "sha256": "af6d675a910003002cde58c9d7897426532450728587a3ae2c9b4f80a64fb3db"
+        },
+        "mp3": {
+          "url": "/audio/bgm/v1/library.mp3",
+          "bytes": 608801,
+          "sha256": "38b67f0cca949a2a33f1d22428a07a8f1518c96feb610d2ba5e5e4225765d3e5"
+        }
+      },
+      "encoding": {
+        "sampleRate": 44100,
+        "channels": 2,
+        "m4a": "AAC-LC 96 kbps",
+        "mp3": "LAME VBR q6"
+      },
+      "generation": {
+        "prompt": "Quiet library ambience music, sparse solo piano with soft string pad, reflective and focused, 64 BPM, no percussion, very gentle, instrumental, seamless loop. Instrumental only, no vocals, no lyrics, no spoken words, steady tempo throughout, no intro build-up, no fade-out ending, soft background bed",
+        "flowTitle": "BGM library",
+        "flowUrl": "https://www.flowmusic.app/",
+        "model": "Lyria 3.5",
+        "generatedAt": "2026-12-09T08:18:21+09:00",
+        "takesTried": 1,
+        "chosenReason": "First take; instrumental mode, lyrics sheet [Instrumental]; length >= 50 s",
+        "downloadFormat": "WAV",
+        "originalFilename": "BGM library.wav",
+        "durationSeconds": 89.15,
+        "notes": "Compose: Instrumental on, BPM 64, Length 1:30 requested."
+      },
+      "brief": {
+        "name": "Seoul Library interior",
+        "mood": "quiet, focused, reflective, very sparse",
+        "tempo_bpm": 64,
+        "instruments": "solo piano with soft strings pad, no percussion"
+      }
+    },
+    "convenience": {
+      "place": "convenience",
+      "source": "assets-src/audio/bgm-flowmusic-2026-12-09/raw/convenience.wav",
+      "sourceSha256": "47b651dd8ffa3f9624756d9c82d96688ca4b9de83844b7348e0d144ca261e13c",
+      "inputLufs": -14.9,
+      "normalizedTo": -20,
+      "appliedGainDb": -5.1,
+      "loopStartInSource": 2,
+      "usableEndInSource": 85.5,
+      "loopSeconds": 64.6059,
+      "headCopySeconds": 5,
+      "wrapCrossfadeSeconds": 1.5,
+      "loopMatch": {
+        "envelope": 0.848,
+        "waveform": 0.195
+      },
+      "outputs": {
+        "m4a": {
+          "url": "/audio/bgm/v1/convenience.m4a",
+          "bytes": 849239,
+          "sha256": "37c2e0ca19b52a118e91e4547d10200016b35b11056fa18e2702913937a17352"
+        },
+        "mp3": {
+          "url": "/audio/bgm/v1/convenience.mp3",
+          "bytes": 980325,
+          "sha256": "347b0cc586232e5d8deb02c454c7f71a5477406ed9820fbe06b1cfd55ac8d5b7"
+        }
+      },
+      "encoding": {
+        "sampleRate": 44100,
+        "channels": 2,
+        "m4a": "AAC-LC 96 kbps",
+        "mp3": "LAME VBR q6"
+      },
+      "generation": {
+        "prompt": "Light friendly everyday shop background, clean electric guitar and soft synth plucks, gentle drum machine, 100 BPM, cheerful but low key, instrumental, seamless loop. Instrumental only, no vocals, no lyrics, no spoken words, steady tempo throughout, no intro build-up, no fade-out ending, soft background bed",
+        "flowTitle": "BGM convenience",
+        "flowUrl": "https://www.flowmusic.app/",
+        "model": "Lyria 3.5",
+        "generatedAt": "2026-12-09T08:19:50+09:00",
+        "takesTried": 1,
+        "chosenReason": "UI returned an A/B pair ('Which do you prefer?'); first take chosen, instrumental lyrics sheet, >= 50 s",
+        "downloadFormat": "WAV",
+        "originalFilename": "BGM convenience.wav",
+        "durationSeconds": 88.47,
+        "notes": "A/B pair from one generation; agent picked take A without listening. Other take not downloaded."
+      },
+      "brief": {
+        "name": "Seoul convenience store",
+        "mood": "light, friendly, everyday",
+        "tempo_bpm": 100,
+        "instruments": "clean electric guitar, soft synth plucks, light drum machine"
+      }
+    },
+    "myeongdong": {
+      "place": "myeongdong",
+      "source": "assets-src/audio/bgm-flowmusic-2026-12-09/raw/myeongdong.wav",
+      "sourceSha256": "f2760437337affb73606656f09da08e1b5495b9141633b3da2aec89e0a44e799",
+      "inputLufs": -14.76,
+      "normalizedTo": -20,
+      "appliedGainDb": -5.24,
+      "loopStartInSource": 8.5,
+      "usableEndInSource": 111.5,
+      "loopSeconds": 62.0315,
+      "headCopySeconds": 5,
+      "wrapCrossfadeSeconds": 1.5,
+      "loopMatch": {
+        "envelope": 0.869,
+        "waveform": 0.102
+      },
+      "outputs": {
+        "m4a": {
+          "url": "/audio/bgm/v1/myeongdong.m4a",
+          "bytes": 817937,
+          "sha256": "8bb765cbde58516ea1b79a772385f2441d8a1bb99f3ff1c96faf9051c662ef8a"
+        },
+        "mp3": {
+          "url": "/audio/bgm/v1/myeongdong.mp3",
+          "bytes": 937061,
+          "sha256": "5a68d706e001132514df34b4e492be117e8702c2af23799dd870cad3e49bfe29"
+        }
+      },
+      "encoding": {
+        "sampleRate": 44100,
+        "channels": 2,
+        "m4a": "AAC-LC 96 kbps",
+        "mp3": "LAME VBR q6"
+      },
+      "generation": {
+        "prompt": "Mellow city pop instrumental for a rainy shopping street, electric piano, muted funky bass, soft drums, 104 BPM, warm urban mood, no vocals, seamless loop. Instrumental only, no vocals, no lyrics, no spoken words, steady tempo throughout, no intro build-up, no fade-out ending, soft background bed",
+        "flowTitle": "BGM myeongdong",
+        "flowUrl": "https://www.flowmusic.app/",
+        "model": "Lyria 3.5",
+        "generatedAt": "2026-12-09T08:19:50+09:00",
+        "takesTried": 1,
+        "chosenReason": "First take; instrumental mode, lyrics sheet [Instrumental]; >= 50 s",
+        "downloadFormat": "WAV",
+        "originalFilename": "BGM myeongdong.wav",
+        "durationSeconds": 114.62,
+        "notes": "Compose: Instrumental on, BPM 104, Length 1:30."
+      },
+      "brief": {
+        "name": "Myeongdong shopping street (rainy)",
+        "mood": "busy urban street, slightly rainy, city-pop warmth",
+        "tempo_bpm": 104,
+        "instruments": "city-pop electric piano, muted bass, soft drums"
+      }
+    },
+    "cafe": {
+      "place": "cafe",
+      "source": "assets-src/audio/bgm-flowmusic-2026-12-09/raw/cafe.wav",
+      "sourceSha256": "48b8c2c9970399d1560536a46ad18e68688fb1f6f26b33e4372e51018804c69a",
+      "inputLufs": -20.38,
+      "normalizedTo": -20,
+      "appliedGainDb": 0.38,
+      "loopStartInSource": 1.5,
+      "usableEndInSource": 85.5,
+      "loopSeconds": 48.2734,
+      "headCopySeconds": 5,
+      "wrapCrossfadeSeconds": 1.5,
+      "loopMatch": {
+        "envelope": 0.834,
+        "waveform": 0.368
+      },
+      "outputs": {
+        "m4a": {
+          "url": "/audio/bgm/v1/cafe.m4a",
+          "bytes": 650700,
+          "sha256": "2ddca0fbab4700fd31f99cd36d3917a7e9a63f85f942cec6c2eb747301e83f25"
+        },
+        "mp3": {
+          "url": "/audio/bgm/v1/cafe.mp3",
+          "bytes": 701604,
+          "sha256": "dfc1d9a5df130cefee6935aec714f5ddf2f7ab1d62ce10700a3a9ea69b8ff946"
+        }
+      },
+      "encoding": {
+        "sampleRate": 44100,
+        "channels": 2,
+        "m4a": "AAC-LC 96 kbps",
+        "mp3": "LAME VBR q6"
+      },
+      "generation": {
+        "prompt": "Warm intimate cafe jazz, piano trio with upright bass and brushed drums, 84 BPM, cozy rainy afternoon, low volume background, instrumental, seamless loop. Instrumental only, no vocals, no lyrics, no spoken words, steady tempo throughout, no intro build-up, no fade-out ending, soft background bed",
+        "flowTitle": "BGM cafe",
+        "flowUrl": "https://www.flowmusic.app/",
+        "model": "Lyria 3.5",
+        "generatedAt": "2026-12-09T08:20:52+09:00",
+        "takesTried": 1,
+        "chosenReason": "First take; instrumental mode, lyrics sheet [Instrumental]; >= 50 s",
+        "downloadFormat": "WAV",
+        "originalFilename": "BGM cafe.wav",
+        "durationSeconds": 91.77,
+        "notes": "Compose: Instrumental on, BPM 84, Length 1:30."
+      },
+      "brief": {
+        "name": "Seoul cafe interior (rain outside)",
+        "mood": "warm, intimate cafe, rain on the window",
+        "tempo_bpm": 84,
+        "instruments": "jazz piano trio with brushed drums and upright bass"
+      }
+    },
+    "namsan": {
+      "place": "namsan",
+      "source": "assets-src/audio/bgm-flowmusic-2026-12-09/raw/namsan.wav",
+      "sourceSha256": "2b2721ffdf59e60b849d3bbd24081ccf5e496742ec66853d77b7e6b73e01d016",
+      "inputLufs": -13.56,
+      "normalizedTo": -20,
+      "appliedGainDb": -6.44,
+      "loopStartInSource": 1.5,
+      "usableEndInSource": 84,
+      "loopSeconds": 71.0713,
+      "headCopySeconds": 5,
+      "wrapCrossfadeSeconds": 1.5,
+      "loopMatch": {
+        "envelope": 0.927,
+        "waveform": 0.327
+      },
+      "outputs": {
+        "m4a": {
+          "url": "/audio/bgm/v1/namsan.m4a",
+          "bytes": 927735,
+          "sha256": "d6ab0da3a2b3d7f13cfa42abc6b58c1c0102f5f8e358b6393b93654b0e1f4dfc"
+        },
+        "mp3": {
+          "url": "/audio/bgm/v1/namsan.mp3",
+          "bytes": 938162,
+          "sha256": "a68b89ce8947989091438195882ecfe2f30555843e832c40ff878a849c3d0074"
+        }
+      },
+      "encoding": {
+        "sampleRate": 44100,
+        "channels": 2,
+        "m4a": "AAC-LC 96 kbps",
+        "mp3": "LAME VBR q6"
+      },
+      "generation": {
+        "prompt": "Fresh forest trail walk, fingerpicked acoustic guitar, soft wooden flute, light strings, 80 BPM, natural and gentle, instrumental, seamless loop, no intro. Instrumental only, no vocals, no lyrics, no spoken words, steady tempo throughout, no intro build-up, no fade-out ending, soft background bed",
+        "flowTitle": "BGM namsan",
+        "flowUrl": "https://www.flowmusic.app/",
+        "model": "Lyria 3.5",
+        "generatedAt": "2026-12-09T08:20:52+09:00",
+        "takesTried": 1,
+        "chosenReason": "First take; instrumental mode, lyrics sheet [Instrumental]; >= 50 s",
+        "downloadFormat": "WAV",
+        "originalFilename": "BGM namsan.wav",
+        "durationSeconds": 89.15,
+        "notes": "Compose: Instrumental on, BPM 80, Length 1:30."
+      },
+      "brief": {
+        "name": "Namsan mountain trail (forest, wind)",
+        "mood": "fresh forest walk, gentle uphill, natural",
+        "tempo_bpm": 80,
+        "instruments": "fingerpicked acoustic guitar, soft flute, light strings"
+      }
+    },
+    "observatory": {
+      "place": "observatory",
+      "source": "assets-src/audio/bgm-flowmusic-2026-12-09/raw/observatory.wav",
+      "sourceSha256": "6e1d73b2eb0bc2e3c38666325fabfd6c8561c468048b4dd33aeb0ea7ffd60593",
+      "inputLufs": -15.59,
+      "normalizedTo": -20,
+      "appliedGainDb": -4.41,
+      "loopStartInSource": 1.5,
+      "usableEndInSource": 89.5,
+      "loopSeconds": 50.5168,
+      "headCopySeconds": 5,
+      "wrapCrossfadeSeconds": 1.5,
+      "loopMatch": {
+        "envelope": 0.823,
+        "waveform": 0.482
+      },
+      "outputs": {
+        "m4a": {
+          "url": "/audio/bgm/v1/observatory.m4a",
+          "bytes": 677992,
+          "sha256": "5e64a0e14692115f20d6aae7eab8daadde6b033645bbaf952bbb79d0b23fb191"
+        },
+        "mp3": {
+          "url": "/audio/bgm/v1/observatory.mp3",
+          "bytes": 667412,
+          "sha256": "c2976a0851b64e65b62a9fc2952d1c1df7c9295aae19882ed56fd1f7a222f42d"
+        }
+      },
+      "encoding": {
+        "sampleRate": 44100,
+        "channels": 2,
+        "m4a": "AAC-LC 96 kbps",
+        "mp3": "LAME VBR q6"
+      },
+      "generation": {
+        "prompt": "Wide panoramic city view at dusk, ambient synth pads with soft piano, slow evolving uplifting texture, 76 BPM, spacious, instrumental, seamless loop. Instrumental only, no vocals, no lyrics, no spoken words, steady tempo throughout, no intro build-up, no fade-out ending, soft background bed",
+        "flowTitle": "BGM observatory",
+        "flowUrl": "https://www.flowmusic.app/",
+        "model": "Lyria 3.5",
+        "generatedAt": "2026-12-09T08:21:54+09:00",
+        "takesTried": 1,
+        "chosenReason": "First take; instrumental mode, lyrics sheet [Instrumental]; >= 50 s",
+        "downloadFormat": "WAV",
+        "originalFilename": "BGM observatory.wav",
+        "durationSeconds": 92.99,
+        "notes": "Compose: Instrumental on, BPM 76, Length 1:30."
+      },
+      "brief": {
+        "name": "Seoul observatory / tower view (dusk)",
+        "mood": "wide, uplifting, panoramic city view at dusk",
+        "tempo_bpm": 76,
+        "instruments": "ambient synth pads, soft piano, slow evolving texture"
+      }
+    },
+    "gangnam": {
+      "place": "gangnam",
+      "source": "assets-src/audio/bgm-flowmusic-2026-12-09/raw/gangnam.wav",
+      "sourceSha256": "2f0105a30d37670db04aa4d13567e1af407e3c8d8129db0f46f1b1f159d46381",
+      "inputLufs": -16.47,
+      "normalizedTo": -20,
+      "appliedGainDb": -3.53,
+      "loopStartInSource": 1.5,
+      "usableEndInSource": 97,
+      "loopSeconds": 48.0393,
+      "headCopySeconds": 5,
+      "wrapCrossfadeSeconds": 1.5,
+      "loopMatch": {
+        "envelope": 0.905,
+        "waveform": 0.663
+      },
+      "outputs": {
+        "m4a": {
+          "url": "/audio/bgm/v1/gangnam.m4a",
+          "bytes": 647357,
+          "sha256": "c53cfeeafe965faa26c4007e3525e4c9bf30d23243efcdc279294060a4d5a009"
+        },
+        "mp3": {
+          "url": "/audio/bgm/v1/gangnam.mp3",
+          "bytes": 591108,
+          "sha256": "762a0ae303b080a5a3c89f3f690e7a80a6df363fc3a431097d5753b9509cd219"
+        }
+      },
+      "encoding": {
+        "sampleRate": 44100,
+        "channels": 2,
+        "m4a": "AAC-LC 96 kbps",
+        "mp3": "LAME VBR q6"
+      },
+      "generation": {
+        "prompt": "Quiet snowy city night, celesta and soft electric piano over a warm pad, slightly melancholic and cozy, 70 BPM, no bells, instrumental, seamless loop. Instrumental only, no vocals, no lyrics, no spoken words, steady tempo throughout, no intro build-up, no fade-out ending, soft background bed",
+        "flowTitle": "BGM gangnam",
+        "flowUrl": "https://www.flowmusic.app/",
+        "model": "Lyria 3.5",
+        "generatedAt": "2026-12-09T08:21:54+09:00",
+        "takesTried": 1,
+        "chosenReason": "First take; instrumental mode, lyrics sheet [Instrumental]; >= 50 s",
+        "downloadFormat": "WAV",
+        "originalFilename": "BGM gangnam.wav",
+        "durationSeconds": 103.27,
+        "notes": "Compose: Instrumental on, BPM 70, Length 1:30."
+      },
+      "brief": {
+        "name": "Gangnam winter night street (snow)",
+        "mood": "quiet snowy night, city lights, slightly melancholic and warm",
+        "tempo_bpm": 70,
+        "instruments": "celesta, soft electric piano, warm pad, sleigh-free"
+      }
+    },
+    "sg_marina": {
+      "place": "sg_marina",
+      "source": "assets-src/audio/bgm-flowmusic-2026-12-09/raw/sg_marina.wav",
+      "sourceSha256": "ae2c227310f6601212ef9954d257b74daa92cdf5766977d2e3cc3fd47796e827",
+      "inputLufs": -15.11,
+      "normalizedTo": -20,
+      "appliedGainDb": -4.89,
+      "loopStartInSource": 3,
+      "usableEndInSource": 71.5,
+      "loopSeconds": 61.203,
+      "headCopySeconds": 5,
+      "wrapCrossfadeSeconds": 1.5,
+      "loopMatch": {
+        "envelope": 0.888,
+        "waveform": 0.06
+      },
+      "outputs": {
+        "m4a": {
+          "url": "/audio/bgm/v1/sg_marina.m4a",
+          "bytes": 807614,
+          "sha256": "3132e2fde9380ac55b2d8ab6fed5b2b5e01be2765204d2b87e0ddf105a89cbb1"
+        },
+        "mp3": {
+          "url": "/audio/bgm/v1/sg_marina.mp3",
+          "bytes": 949516,
+          "sha256": "66b376ed1d13515b1544a3253b9f25ae053be5aafbdae3d230c1c494af92790a"
+        }
+      },
+      "encoding": {
+        "sampleRate": 44100,
+        "channels": 2,
+        "m4a": "AAC-LC 96 kbps",
+        "mp3": "LAME VBR q6"
+      },
+      "generation": {
+        "prompt": "Breezy modern tropical waterfront, soft synth chords with light steel pan touches and gentle percussion, 98 BPM, sunny and relaxed, instrumental, seamless loop. Instrumental only, no vocals, no lyrics, no spoken words, steady tempo throughout, no intro build-up, no fade-out ending, soft background bed",
+        "flowTitle": "BGM sg_marina",
+        "flowUrl": "https://www.flowmusic.app/",
+        "model": "Lyria 3.5",
+        "generatedAt": "2026-12-09T08:22:39+09:00",
+        "takesTried": 1,
+        "chosenReason": "First take; instrumental mode, lyrics sheet [Instrumental]; >= 50 s",
+        "downloadFormat": "WAV",
+        "originalFilename": "BGM sg_marina.wav",
+        "durationSeconds": 77.34,
+        "notes": "Compose: Instrumental on, BPM 98, Length 1:30."
+      },
+      "brief": {
+        "name": "Singapore Marina waterfront",
+        "mood": "modern, breezy, sunny tropical waterfront",
+        "tempo_bpm": 98,
+        "instruments": "tropical house-lite: steel pan touches, soft synth, light percussion"
+      }
+    },
+    "sg_kampong": {
+      "place": "sg_kampong",
+      "source": "assets-src/audio/bgm-flowmusic-2026-12-09/raw/sg_kampong.wav",
+      "sourceSha256": "a3bd47155dd72b04c6504e19c84b2d43b54a93fe4f58912e084d7a030bdbe4e2",
+      "inputLufs": -13.87,
+      "normalizedTo": -20,
+      "appliedGainDb": -6.13,
+      "loopStartInSource": 7,
+      "usableEndInSource": 86.5,
+      "loopSeconds": 63.9998,
+      "headCopySeconds": 5,
+      "wrapCrossfadeSeconds": 1.5,
+      "loopMatch": {
+        "envelope": 0.908,
+        "waveform": 0.57
+      },
+      "outputs": {
+        "m4a": {
+          "url": "/audio/bgm/v1/sg_kampong.m4a",
+          "bytes": 841530,
+          "sha256": "ff8cf5b819d4ee7bb51c1065cfca4a440dd9360378e862ef0137315305843f32"
+        },
+        "mp3": {
+          "url": "/audio/bgm/v1/sg_kampong.mp3",
+          "bytes": 787538,
+          "sha256": "b838be8c0607e37fc1128d6220d8dbe46060f960278d562833fe52f24958f40c"
+        }
+      },
+      "encoding": {
+        "sampleRate": 44100,
+        "channels": 2,
+        "m4a": "AAC-LC 96 kbps",
+        "mp3": "LAME VBR q6"
+      },
+      "generation": {
+        "prompt": "Warm heritage shophouse street, nylon guitar with soft hand percussion and gentle reed melody, light bass, 88 BPM, unhurried and friendly, instrumental, seamless loop. Instrumental only, no vocals, no lyrics, no spoken words, steady tempo throughout, no intro build-up, no fade-out ending, soft background bed",
+        "flowTitle": "BGM sg_kampong",
+        "flowUrl": "https://www.flowmusic.app/",
+        "model": "Lyria 3.5",
+        "generatedAt": "2026-12-09T08:22:39+09:00",
+        "takesTried": 1,
+        "chosenReason": "First take; instrumental mode, lyrics sheet [Instrumental]; >= 50 s",
+        "downloadFormat": "WAV",
+        "originalFilename": "BGM sg_kampong.wav",
+        "durationSeconds": 92.37,
+        "notes": "Compose: Instrumental on, BPM 88, Length 1:30."
+      },
+      "brief": {
+        "name": "Kampong Glam heritage shophouse street",
+        "mood": "warm heritage street, multicultural, unhurried",
+        "tempo_bpm": 88,
+        "instruments": "nylon guitar, hand percussion, soft accordion-like reed, light bass"
+      }
+    },
+    "sg_rainforest": {
+      "place": "sg_rainforest",
+      "source": "assets-src/audio/bgm-flowmusic-2026-12-09/raw/sg_rainforest.wav",
+      "sourceSha256": "83ce9b2097be0b84433c1d1e9e1596c9e68ef21135beb3c77ce2be65b3390541",
+      "inputLufs": -14.77,
+      "normalizedTo": -20,
+      "appliedGainDb": -5.23,
+      "loopStartInSource": 1.5,
+      "usableEndInSource": 84.5,
+      "loopSeconds": 74.2346,
+      "headCopySeconds": 5,
+      "wrapCrossfadeSeconds": 1.5,
+      "loopMatch": {
+        "envelope": 0.826,
+        "waveform": 0.572
+      },
+      "outputs": {
+        "m4a": {
+          "url": "/audio/bgm/v1/sg_rainforest.m4a",
+          "bytes": 966398,
+          "sha256": "6509253a3e6d6465718d65053a6f8273b8e39eda67c4a139c65edbf352ac5eb3"
+        },
+        "mp3": {
+          "url": "/audio/bgm/v1/sg_rainforest.mp3",
+          "bytes": 1072094,
+          "sha256": "364078b168766765d84711f1cd7b7295fd82122029d27bbdfa3eb1dda48fed0a"
+        }
+      },
+      "encoding": {
+        "sampleRate": 44100,
+        "channels": 2,
+        "m4a": "AAC-LC 96 kbps",
+        "mp3": "LAME VBR q6"
+      },
+      "generation": {
+        "prompt": "Lush humid rainforest trail, kalimba and soft marimba over airy pads, low hand drums, 74 BPM, gentle mystery, instrumental, seamless loop, no intro. Instrumental only, no vocals, no lyrics, no spoken words, steady tempo throughout, no intro build-up, no fade-out ending, soft background bed",
+        "flowTitle": "BGM sg_rainforest",
+        "flowUrl": "https://www.flowmusic.app/",
+        "model": "Lyria 3.5",
+        "generatedAt": "2026-12-09T08:23:16+09:00",
+        "takesTried": 1,
+        "chosenReason": "First take; instrumental mode, lyrics sheet [Instrumental]; >= 50 s",
+        "downloadFormat": "WAV",
+        "originalFilename": "BGM sg_rainforest.wav",
+        "durationSeconds": 90.37,
+        "notes": "Compose: Instrumental on, BPM 74, Length 1:30."
+      },
+      "brief": {
+        "name": "Singapore rainforest trail (humid, squalls)",
+        "mood": "lush, humid, mysterious but safe",
+        "tempo_bpm": 74,
+        "instruments": "kalimba, soft marimba, airy pads, low hand drums"
+      }
+    },
+    "eg_giza": {
+      "place": "eg_giza",
+      "source": "assets-src/audio/bgm-flowmusic-2026-12-09/raw/eg_giza.wav",
+      "sourceSha256": "0794c3c9344bf29a69a19911546e78536fb69930ffefa847f4fd55c57bb15ba9",
+      "inputLufs": -17.21,
+      "normalizedTo": -20,
+      "appliedGainDb": -2.79,
+      "loopStartInSource": 1.5,
+      "usableEndInSource": 85.5,
+      "loopSeconds": 61.5385,
+      "headCopySeconds": 5,
+      "wrapCrossfadeSeconds": 1.5,
+      "loopMatch": {
+        "envelope": 0.971,
+        "waveform": 0.89
+      },
+      "outputs": {
+        "m4a": {
+          "url": "/audio/bgm/v1/eg_giza.m4a",
+          "bytes": 812140,
+          "sha256": "21489c9ff6d51405e0a499b8cee615051f78d464c54141f045e11d1af5e8ec79"
+        },
+        "mp3": {
+          "url": "/audio/bgm/v1/eg_giza.mp3",
+          "bytes": 848797,
+          "sha256": "d6f17bdc27352e555ab8342769ec7d788d1d2206a405c2a2c5a7e54a79d38dca"
+        }
+      },
+      "encoding": {
+        "sampleRate": 44100,
+        "channels": 2,
+        "m4a": "AAC-LC 96 kbps",
+        "mp3": "LAME VBR q6"
+      },
+      "generation": {
+        "prompt": "Vast ancient desert plateau, oud with frame drum and low drone, soft breathy flute, 78 BPM, majestic but calm, instrumental, seamless loop. Instrumental only, no vocals, no lyrics, no spoken words, steady tempo throughout, no intro build-up, no fade-out ending, soft background bed",
+        "flowTitle": "BGM eg_giza",
+        "flowUrl": "https://www.flowmusic.app/",
+        "model": "Lyria 3.5",
+        "generatedAt": "2026-12-09T08:23:16+09:00",
+        "takesTried": 1,
+        "chosenReason": "First take; instrumental mode, lyrics sheet [Instrumental]; >= 50 s",
+        "downloadFormat": "WAV",
+        "originalFilename": "BGM eg_giza.wav",
+        "durationSeconds": 89.44,
+        "notes": "Compose: Instrumental on, BPM 78, Length 1:30."
+      },
+      "brief": {
+        "name": "Giza pyramids plateau (desert, sandstorm)",
+        "mood": "vast, ancient, hot desert expanse",
+        "tempo_bpm": 78,
+        "instruments": "oud, frame drum, low drone, soft ney-like flute"
+      }
+    },
+    "eg_siwa": {
+      "place": "eg_siwa",
+      "source": "assets-src/audio/bgm-flowmusic-2026-12-09/raw/eg_siwa.wav",
+      "sourceSha256": "2c0743952e258ce3100d4fa83100966bc700ab79452d062dcb88e1ed50e21325",
+      "inputLufs": -14.06,
+      "normalizedTo": -20,
+      "appliedGainDb": -5.94,
+      "loopStartInSource": 1.5,
+      "usableEndInSource": 122,
+      "loopSeconds": 66.6668,
+      "headCopySeconds": 5,
+      "wrapCrossfadeSeconds": 1.5,
+      "loopMatch": {
+        "envelope": 0.79,
+        "waveform": 0.403
+      },
+      "outputs": {
+        "m4a": {
+          "url": "/audio/bgm/v1/eg_siwa.m4a",
+          "bytes": 874464,
+          "sha256": "529cce87cef99ac522f51bc8f42c09b3a0cd05dc8bc0f01b3199bfd5afa3d872"
+        },
+        "mp3": {
+          "url": "/audio/bgm/v1/eg_siwa.mp3",
+          "bytes": 924228,
+          "sha256": "f4f5acae45d446aae4ab0769a6da0aad77b623a637f5684c5b96a49e82d9b671"
+        }
+      },
+      "encoding": {
+        "sampleRate": 44100,
+        "channels": 2,
+        "m4a": "AAC-LC 96 kbps",
+        "mp3": "LAME VBR q6"
+      },
+      "generation": {
+        "prompt": "Peaceful desert oasis with palms and springs, soft plucked zither and oud, gentle light percussion, 70 BPM, restful, instrumental, seamless loop. Instrumental only, no vocals, no lyrics, no spoken words, steady tempo throughout, no intro build-up, no fade-out ending, soft background bed",
+        "flowTitle": "BGM eg_siwa",
+        "flowUrl": "https://www.flowmusic.app/",
+        "model": "Lyria 3.5",
+        "generatedAt": "2026-12-09T08:23:49+09:00",
+        "takesTried": 1,
+        "chosenReason": "First take; instrumental mode, lyrics sheet [Instrumental]; >= 50 s",
+        "downloadFormat": "WAV",
+        "originalFilename": "BGM eg_siwa.wav",
+        "durationSeconds": 130.43,
+        "notes": "Compose: Instrumental on, BPM 70, Length 1:30."
+      },
+      "brief": {
+        "name": "Siwa oasis (palms, springs)",
+        "mood": "peaceful oasis, shade, water, rest",
+        "tempo_bpm": 70,
+        "instruments": "qanun-like plucked zither, soft oud, gentle percussion"
+      }
+    },
+    "eg_cairo": {
+      "place": "eg_cairo",
+      "source": "assets-src/audio/bgm-flowmusic-2026-12-09/raw/eg_cairo.wav",
+      "sourceSha256": "b707cfad193dd120bc19b6054e83f1fdb8ff55a74d867eba743fc1433487baf5",
+      "inputLufs": -14.6,
+      "normalizedTo": -20,
+      "appliedGainDb": -5.4,
+      "loopStartInSource": 1.5,
+      "usableEndInSource": 88.5,
+      "loopSeconds": 51.7672,
+      "headCopySeconds": 5,
+      "wrapCrossfadeSeconds": 1.5,
+      "loopMatch": {
+        "envelope": 0.893,
+        "waveform": 0.603
+      },
+      "outputs": {
+        "m4a": {
+          "url": "/audio/bgm/v1/eg_cairo.m4a",
+          "bytes": 692791,
+          "sha256": "065962d9269dbf1fa1fc40b31603c51c1717ae90799512271776cd649f5ae664"
+        },
+        "mp3": {
+          "url": "/audio/bgm/v1/eg_cairo.mp3",
+          "bytes": 818756,
+          "sha256": "0b68a0d7a3e0c04d041582e67e377c31dc3ba2d0d0891f81073306b0410eb74e"
+        }
+      },
+      "encoding": {
+        "sampleRate": 44100,
+        "channels": 2,
+        "m4a": "AAC-LC 96 kbps",
+        "mp3": "LAME VBR q6"
+      },
+      "generation": {
+        "prompt": "Lively warm historic city street, oud and darbuka groove with bass and soft strings, 102 BPM, busy but friendly, instrumental, seamless loop. Instrumental only, no vocals, no lyrics, no spoken words, steady tempo throughout, no intro build-up, no fade-out ending, soft background bed",
+        "flowTitle": "BGM eg_cairo",
+        "flowUrl": "https://www.flowmusic.app/",
+        "model": "Lyria 3.5",
+        "generatedAt": "2026-12-09T08:23:49+09:00",
+        "takesTried": 1,
+        "chosenReason": "First take; instrumental mode, lyrics sheet [Instrumental]; >= 50 s",
+        "downloadFormat": "WAV",
+        "originalFilename": "BGM eg_cairo.wav",
+        "durationSeconds": 91.82,
+        "notes": "Compose: Instrumental on, BPM 102, Length 1:30."
+      },
+      "brief": {
+        "name": "Cairo city street",
+        "mood": "lively historic city, busy but warm",
+        "tempo_bpm": 102,
+        "instruments": "oud, darbuka, bass, soft strings"
+      }
+    },
+    "rw_kigali": {
+      "place": "rw_kigali",
+      "source": "assets-src/audio/bgm-flowmusic-2026-12-09/raw/rw_kigali.wav",
+      "sourceSha256": "48be7dff51ec1d4f956356df7558ddb379cabe9650bebdbf653dbde0b5c8b8ee",
+      "inputLufs": -16.52,
+      "normalizedTo": -20,
+      "appliedGainDb": -3.48,
+      "loopStartInSource": 1.5,
+      "usableEndInSource": 59.5,
+      "loopSeconds": 42.0009,
+      "headCopySeconds": 5,
+      "wrapCrossfadeSeconds": 1.5,
+      "loopMatch": {
+        "envelope": 0.866,
+        "waveform": 0.172
+      },
+      "outputs": {
+        "m4a": {
+          "url": "/audio/bgm/v1/rw_kigali.m4a",
+          "bytes": 574026,
+          "sha256": "4748bb4491c4d8edc0cc6ad3cd5c7f5309ca44a28d190caf4adf5c9e47591c00"
+        },
+        "mp3": {
+          "url": "/audio/bgm/v1/rw_kigali.mp3",
+          "bytes": 573987,
+          "sha256": "d7b319447a107af61f16935921532eadeaa6f3dc37d0a94eba2bbec2dd6913dc"
+        }
+      },
+      "encoding": {
+        "sampleRate": 44100,
+        "channels": 2,
+        "m4a": "AAC-LC 96 kbps",
+        "mp3": "LAME VBR q6"
+      },
+      "generation": {
+        "prompt": "Bright hopeful hill city, clean interlocking guitar riffs with soft hand drums and warm bass, 96 BPM, breezy, instrumental, seamless loop. Instrumental only, no vocals, no lyrics, no spoken words, steady tempo throughout, no intro build-up, no fade-out ending, soft background bed",
+        "flowTitle": "BGM rw_kigali",
+        "flowUrl": "https://www.flowmusic.app/",
+        "model": "Lyria 3.5",
+        "generatedAt": "2026-12-09T08:24:15+09:00",
+        "takesTried": 1,
+        "chosenReason": "First take; instrumental mode, lyrics sheet [Instrumental]; >= 50 s",
+        "downloadFormat": "WAV",
+        "originalFilename": "BGM rw_kigali.wav",
+        "durationSeconds": 62.68,
+        "notes": "Compose: Instrumental on, BPM 96, Length 1:30."
+      },
+      "brief": {
+        "name": "Kigali hill city (breezy viewpoint)",
+        "mood": "clean, bright, hopeful hill city",
+        "tempo_bpm": 96,
+        "instruments": "clean guitar riffs, soft hand drums, warm bass"
+      }
+    },
+    "rw_musanze": {
+      "place": "rw_musanze",
+      "source": "assets-src/audio/bgm-flowmusic-2026-12-09/raw/rw_musanze.wav",
+      "sourceSha256": "b6121443f82f4b9cacc61c6e3695d37c7251007cfb854d0d1c857bf4c850442a",
+      "inputLufs": -14.55,
+      "normalizedTo": -20,
+      "appliedGainDb": -5.45,
+      "loopStartInSource": 1.5,
+      "usableEndInSource": 175,
+      "loopSeconds": 66.9686,
+      "headCopySeconds": 5,
+      "wrapCrossfadeSeconds": 1.5,
+      "loopMatch": {
+        "envelope": 0.881,
+        "waveform": 0.559
+      },
+      "outputs": {
+        "m4a": {
+          "url": "/audio/bgm/v1/rw_musanze.m4a",
+          "bytes": 877730,
+          "sha256": "6d44132b34fee449934d89488cefce514426dfd4e5ac715cac4680d32035e6ab"
+        },
+        "mp3": {
+          "url": "/audio/bgm/v1/rw_musanze.mp3",
+          "bytes": 810823,
+          "sha256": "ef73113ad7b6eb3f0f9fae420671ccd5ee46eafbcf8bd3cdf424713759a5fb6d"
+        }
+      },
+      "encoding": {
+        "sampleRate": 44100,
+        "channels": 2,
+        "m4a": "AAC-LC 96 kbps",
+        "mp3": "LAME VBR q6"
+      },
+      "generation": {
+        "prompt": "Green highland farm town near volcanoes, acoustic guitar and soft plucked zither, shakers, 86 BPM, earthy and relaxed, instrumental, seamless loop. Instrumental only, no vocals, no lyrics, no spoken words, steady tempo throughout, no intro build-up, no fade-out ending, soft background bed",
+        "flowTitle": "BGM rw_musanze",
+        "flowUrl": "https://www.flowmusic.app/",
+        "model": "Lyria 3.5",
+        "generatedAt": "2026-12-09T08:24:47+09:00",
+        "takesTried": 1,
+        "chosenReason": "First take; instrumental mode, lyrics sheet [Instrumental]; >= 50 s",
+        "downloadFormat": "WAV",
+        "originalFilename": "BGM rw_musanze.wav",
+        "durationSeconds": 182.05,
+        "notes": "Compose: Instrumental on, BPM 86, Length 1:30."
+      },
+      "brief": {
+        "name": "Musanze volcanic farmland town",
+        "mood": "green highland town, earthy, relaxed",
+        "tempo_bpm": 86,
+        "instruments": "acoustic guitar, inanga-like plucked strings, shakers"
+      }
+    },
+    "rw_kinigi": {
+      "place": "rw_kinigi",
+      "source": "assets-src/audio/bgm-flowmusic-2026-12-09/raw/rw_kinigi.wav",
+      "sourceSha256": "edf7409f3a1c897ddb7e2a319a21373c549b03d67bed7a5cd92108903724b2b7",
+      "inputLufs": -15.51,
+      "normalizedTo": -20,
+      "appliedGainDb": -4.49,
+      "loopStartInSource": 1.5,
+      "usableEndInSource": 80,
+      "loopSeconds": 52.5993,
+      "headCopySeconds": 5,
+      "wrapCrossfadeSeconds": 1.5,
+      "loopMatch": {
+        "envelope": 0.947,
+        "waveform": 0.779
+      },
+      "outputs": {
+        "m4a": {
+          "url": "/audio/bgm/v1/rw_kinigi.m4a",
+          "bytes": 702754,
+          "sha256": "03ab4dc90546360e7e9c2268ddd83a19bcf00574fc861a7fcc8f5f22025c507c"
+        },
+        "mp3": {
+          "url": "/audio/bgm/v1/rw_kinigi.mp3",
+          "bytes": 792233,
+          "sha256": "e13bbf8c81e4ddc0b66446859f5b47f45155d273e696233395e2a4bc42930345"
+        }
+      },
+      "encoding": {
+        "sampleRate": 44100,
+        "channels": 2,
+        "m4a": "AAC-LC 96 kbps",
+        "mp3": "LAME VBR q6"
+      },
+      "generation": {
+        "prompt": "Misty montane forest edge, kalimba with soft pads and low drum pulses, quiet wonder, 72 BPM, instrumental, seamless loop, no intro. Instrumental only, no vocals, no lyrics, no spoken words, steady tempo throughout, no intro build-up, no fade-out ending, soft background bed",
+        "flowTitle": "BGM rw_kinigi",
+        "flowUrl": "https://www.flowmusic.app/",
+        "model": "Lyria 3.5",
+        "generatedAt": "2026-12-09T08:24:48+09:00",
+        "takesTried": 1,
+        "chosenReason": "First take; instrumental mode, lyrics sheet [Instrumental]; >= 50 s",
+        "downloadFormat": "WAV",
+        "originalFilename": "BGM rw_kinigi.wav",
+        "durationSeconds": 84.32,
+        "notes": "Compose: Instrumental on, BPM 72, Length 1:30."
+      },
+      "brief": {
+        "name": "Kinigi forest edge (misty, rain)",
+        "mood": "misty montane forest, quiet wonder",
+        "tempo_bpm": 72,
+        "instruments": "kalimba, soft pads, low drum pulses"
+      }
+    },
+    "ru_tiksi_town": {
+      "place": "ru_tiksi_town",
+      "source": "assets-src/audio/bgm-flowmusic-2026-12-09/raw/ru_tiksi_town.wav",
+      "sourceSha256": "f1a6ab03f5c598e9fa7fa314888dd5cf5a717cd9b379d533cf609b8708ac54d2",
+      "inputLufs": -14.74,
+      "normalizedTo": -20,
+      "appliedGainDb": -5.26,
+      "loopStartInSource": 1.5,
+      "usableEndInSource": 89.5,
+      "loopSeconds": 69.055,
+      "headCopySeconds": 5,
+      "wrapCrossfadeSeconds": 1.5,
+      "loopMatch": {
+        "envelope": 0.93,
+        "waveform": 0.641
+      },
+      "outputs": {
+        "m4a": {
+          "url": "/audio/bgm/v1/ru_tiksi_town.m4a",
+          "bytes": 903146,
+          "sha256": "09db57bdc8585063612784cf82f9de889477561617e880dc462e8b4777239f3c"
+        },
+        "mp3": {
+          "url": "/audio/bgm/v1/ru_tiksi_town.mp3",
+          "bytes": 866475,
+          "sha256": "9f1efc1d5fb66ba87455bcdab00fba8c8da18000f12980a63d6ed4287e989b3b"
+        }
+      },
+      "encoding": {
+        "sampleRate": 44100,
+        "channels": 2,
+        "m4a": "AAC-LC 96 kbps",
+        "mp3": "LAME VBR q6"
+      },
+      "generation": {
+        "prompt": "Cold quiet Arctic small town in winter, solo cello and soft piano over a cold airy pad, resilient and calm, 66 BPM, instrumental, seamless loop. Instrumental only, no vocals, no lyrics, no spoken words, steady tempo throughout, no intro build-up, no fade-out ending, soft background bed",
+        "flowTitle": "BGM ru_tiksi_town",
+        "flowUrl": "https://www.flowmusic.app/",
+        "model": "Lyria 3.5",
+        "generatedAt": "2026-12-09T08:25:16+09:00",
+        "takesTried": 1,
+        "chosenReason": "First take; instrumental mode, lyrics sheet [Instrumental]; >= 50 s",
+        "downloadFormat": "WAV",
+        "originalFilename": "BGM ru_tiksi_town.wav",
+        "durationSeconds": 93.22,
+        "notes": "Compose: Instrumental on, BPM 66, Length 1:30."
+      },
+      "brief": {
+        "name": "Tiksi Arctic town (winter)",
+        "mood": "cold, quiet, resilient small Arctic town",
+        "tempo_bpm": 66,
+        "instruments": "solo cello, soft piano, cold airy pad"
+      }
+    },
+    "ru_tiksi_station": {
+      "place": "ru_tiksi_station",
+      "source": "assets-src/audio/bgm-flowmusic-2026-12-09/raw/ru_tiksi_station.wav",
+      "sourceSha256": "3edf5caa7690b2654cc27c870c0cc9b4b4881131dabb836921c08b3fb830ba1d",
+      "inputLufs": -16.23,
+      "normalizedTo": -20,
+      "appliedGainDb": -3.77,
+      "loopStartInSource": 1.5,
+      "usableEndInSource": 87,
+      "loopSeconds": 73.3406,
+      "headCopySeconds": 5,
+      "wrapCrossfadeSeconds": 1.5,
+      "loopMatch": {
+        "envelope": 0.866,
+        "waveform": 0.468
+      },
+      "outputs": {
+        "m4a": {
+          "url": "/audio/bgm/v1/ru_tiksi_station.m4a",
+          "bytes": 955151,
+          "sha256": "7cb38f3a9760d36474865e10a262f5fb93797f5bdccd745b6ad598897b0d930d"
+        },
+        "mp3": {
+          "url": "/audio/bgm/v1/ru_tiksi_station.mp3",
+          "bytes": 848759,
+          "sha256": "170011659e219a5cf71fc028c6d124a69cd434a19ea8271111fc634e633265d4"
+        }
+      },
+      "encoding": {
+        "sampleRate": 44100,
+        "channels": 2,
+        "m4a": "AAC-LC 96 kbps",
+        "mp3": "LAME VBR q6"
+      },
+      "generation": {
+        "prompt": "Minimal polar research station, soft synth arpeggio and pads with subtle pulse, focused and slightly mysterious, 70 BPM, instrumental, seamless loop. Instrumental only, no vocals, no lyrics, no spoken words, steady tempo throughout, no intro build-up, no fade-out ending, soft background bed",
+        "flowTitle": "BGM ru_tiksi_station",
+        "flowUrl": "https://www.flowmusic.app/",
+        "model": "Lyria 3.5",
+        "generatedAt": "2026-12-09T08:25:16+09:00",
+        "takesTried": 1,
+        "chosenReason": "First take; instrumental mode, lyrics sheet [Instrumental]; >= 50 s",
+        "downloadFormat": "WAV",
+        "originalFilename": "BGM ru_tiksi_station.wav",
+        "durationSeconds": 91.43,
+        "notes": "Compose: Instrumental on, BPM 70, Length 1:30."
+      },
+      "brief": {
+        "name": "Tiksi weather observatory station",
+        "mood": "scientific, focused, slightly mysterious polar station",
+        "tempo_bpm": 70,
+        "instruments": "minimal synth arpeggio, soft pads, subtle pulse"
+      }
+    },
+    "ru_tiksi_tundra": {
+      "place": "ru_tiksi_tundra",
+      "source": "assets-src/audio/bgm-flowmusic-2026-12-09/raw/ru_tiksi_tundra.wav",
+      "sourceSha256": "455948a8bb592001d8dff82b16669a7ce23abbc675c479b03e4fafe00baf9aab",
+      "inputLufs": -14.12,
+      "normalizedTo": -20,
+      "appliedGainDb": -5.88,
+      "loopStartInSource": 1.5,
+      "usableEndInSource": 78.5,
+      "loopSeconds": 65.7674,
+      "headCopySeconds": 5,
+      "wrapCrossfadeSeconds": 1.5,
+      "loopMatch": {
+        "envelope": 0.899,
+        "waveform": 0.42
+      },
+      "outputs": {
+        "m4a": {
+          "url": "/audio/bgm/v1/ru_tiksi_tundra.m4a",
+          "bytes": 863011,
+          "sha256": "6ef01617712b61f20da8d15a43129c29e172e9a25e764b9672828bc49055f996"
+        },
+        "mp3": {
+          "url": "/audio/bgm/v1/ru_tiksi_tundra.mp3",
+          "bytes": 982472,
+          "sha256": "4e94a5f39246da19526b532d6a7d625212f21e4982e51af614b74a66438770a9"
+        }
+      },
+      "encoding": {
+        "sampleRate": 44100,
+        "channels": 2,
+        "m4a": "AAC-LC 96 kbps",
+        "mp3": "LAME VBR q6"
+      },
+      "generation": {
+        "prompt": "Open Arctic summer tundra by the coast, acoustic guitar harmonics with soft strings and light chimes, airy and wide, 74 BPM, instrumental, seamless loop. Instrumental only, no vocals, no lyrics, no spoken words, steady tempo throughout, no intro build-up, no fade-out ending, soft background bed",
+        "flowTitle": "BGM ru_tiksi_tundra",
+        "flowUrl": "https://www.flowmusic.app/",
+        "model": "Lyria 3.5",
+        "generatedAt": "2026-12-09T08:26:44+09:00",
+        "takesTried": 2,
+        "chosenReason": "Take 1 (song f0336bb4) was 44.7 s, under 50 s, so rejected; take 2 used",
+        "downloadFormat": "WAV",
+        "originalFilename": "BGM ru_tiksi_tundra.wav",
+        "durationSeconds": 86.94,
+        "notes": "Compose: Instrumental on, BPM 74, Length 1:30. Rejected take kept at rejected/ru_tiksi_tundra-take1-44s.wav."
+      },
+      "brief": {
+        "name": "Tiksi summer tundra (coast, open land)",
+        "mood": "open, airy, short Arctic summer",
+        "tempo_bpm": 74,
+        "instruments": "acoustic guitar harmonics, soft strings, light chimes"
+      }
+    }
+  },
+  "title": "Per-place background music v1",
+  "kind": "AI-generated music (not human-performed); disclosed in the in-game credits (travel.credits.music)",
+  "tool": {
+    "name": "Google Flow Music",
+    "url": "https://www.flowmusic.app/",
+    "operator": "Google Labs",
+    "model": "Lyria 3.5",
+    "plan": "PLUS (as shown on the account during generation)",
+    "account": "the user's own Google account, signed in by the user in Chrome",
+    "generatedOn": "2026-12-09",
+    "settings": "Compose panel, Instrumental mode on, BPM from the brief, length 1:30 requested (some takes came out longer)"
+  },
+  "terms": {
+    "checkedOn": "2026-12-09",
+    "sources": [
+      "https://www.flowmusic.app/pricing (FAQ)",
+      "https://policies.google.com/terms",
+      "https://policies.google.com/terms/generative-ai/use-policy",
+      "https://support.google.com/flow/answer/17083868",
+      "https://support.google.com/flow/answer/17084348"
+    ],
+    "ownership": "Google states it does not claim ownership of original content the user creates; the user is responsible for legal and third-party-rights compliance.",
+    "commercialUse": "Not prohibited and not explicitly granted on Google pages found on 2026-12-09. A third-party blog claims only paid plans clearly carry commercial rights; not confirmed on a Google page. Confirm before any paid or commercial release.",
+    "attribution": "No attribution requirement found. The game still discloses AI generation (terms forbid presenting AI output as human-made).",
+    "restrictions": [
+      "Do not present AI-generated content as human-made",
+      "Do not use outputs to train AI models",
+      "Generative AI Prohibited Use Policy applies"
+    ],
+    "downloadNotice": "No rights or licensing text was shown during download."
+  },
+  "briefs": "assets-src/audio/bgm-flowmusic-2026-12-09/briefs.json (git-ignored originals folder)",
+  "listeningQa": "Not yet done by a person. Vocals check relied on Instrumental mode and a lyrics sheet showing only [Instrumental]. Loop seams verified numerically and in Chrome; speaker/headphone listening is pending."
+}

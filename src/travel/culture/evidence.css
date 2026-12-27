@@ -1,0 +1,20 @@
+.evidence{border:1px solid #58736d;border-radius:14px;padding:18px;text-align:start;background:#192e30;line-height:1.5;margin:16px 0;overflow-wrap:anywhere}
+.evidence h4{font-size:13px;color:#acdaca;margin:0 0 4px}
+.evidence h3{font-size:18px;margin:4px 0 12px;line-height:1.45}
+.evidence-sites,.evidence form,.evidence-reply{display:grid;gap:8px;margin-top:12px}
+.evidence-sites :is(button,span){display:flex;align-items:center;gap:8px}
+.evidence-sites svg{flex:none;color:#f1c979}
+.evidence-sites button svg:last-child{margin-inline-start:auto}
+.travel-dialog .evidence button,.travel-dialog .atlas-collect button{white-space:normal;line-height:1.45;font-size:15px;min-height:44px;text-align:start;justify-content:flex-start}
+.travel-game .travel-game-dialog .evidence button[aria-pressed=true]:not(.travel-primary){border-color:#8de1c6;background:#285349}
+.evidence p{margin:6px 0 0;line-height:1.6}
+.evidence-reply strong{color:#a8efd7}
+.evidence-reply button{justify-self:start}
+.field-stamp{color:#ffda8a;font-size:14px;font-weight:700;border:3px double currentColor;border-radius:100px;display:inline-flex;align-items:center;gap:8px;margin:8px 0;padding:6px 14px;line-height:1.25;max-width:100%;box-sizing:border-box}
+.field-stamp svg{flex:none}
+.field-stamp-sg{color:#8cdace}.field-stamp-eg{color:#fcbb88}.field-stamp-rw{color:#b8dd9d}.field-stamp-ru{color:#b3d6ff}
+.atlas-book{margin:16px 0}
+.atlas-book summary{cursor:pointer;min-height:44px;padding:9px 0;color:#b6ece0}
+.atlas-book nav{display:grid;gap:8px}
+.atlas-book nav button{white-space:normal;text-align:left}
+@media(max-height:480px){.evidence{padding:12px}.evidence h3{font-size:16px}.evidence-sites{grid-template-columns:repeat(2,minmax(0,1fr))}}

@@ -1,0 +1,24 @@
+{
+  "generator": "built-in image_gen",
+  "version": 1,
+  "date": "2026-10-25",
+  "kind": "proposed game art targets, not actual game screenshots",
+  "items": [
+    {
+      "id": "kinigi",
+      "paths": [
+        "output/playwright/new-maps-2026-10-25/kinigi-ready-blockout.png",
+        "assets-src/references/rwanda/rw-kinigi-sabyinyo.jpg"
+      ],
+      "prompt": "Create a refined real-time 3D educational travel game art target using image 1 as the exact camera/layout blockout and image 2 ONLY as factual reference for the Kinigi/Sabyinyo volcanic ridge, vegetation and contemporary rural building materials. Preserve image 1's camera, third-person female character size/location, usable walking path and left-hand covered shelter location. Remove ALL interface panels, text, neon route and yellow marker. Refine the broad foreground path to a 3-metre compacted earth trail with subtle stones and a few grasses on its edges, agricultural potato/bean field rows beside it, textured green lowland and modest modern plaster/brick buildings with sheet-metal roofs and deep window recesses. Match the broad jagged green ridge from reference 2 in the background, not a pointed snow cone. Add connected foothills, layered depth, restrained haze, mottled foliage and plausible afternoon light. No snow, no huts, no safari animals, no temples, no billboards or words. Quality target: polished midrange WebGL 3D game with modular low-cost geometry and convincing albedo/normal/roughness materials; NOT a live-action photograph and not an impossibly dense cinematic. This is a proposed game art target, not a reconstruction claim. Landscape 16:10."
+    },
+    {
+      "id": "tiksi",
+      "paths": [
+        "output/playwright/new-maps-2026-10-25/tiksi-ready-blockout.png",
+        "assets-src/references/russia/ru-tiksi-town-noaa.jpg"
+      ],
+      "prompt": "Create a refined real-time 3D educational travel game art target using image 1 as the exact third-person camera and street blockout, and image 2 ONLY as a historical factual reference for Tiksi's low modern settlement below a low treeless hill. Preserve image 1's female character size/location, usable winter walkway and central low shelter entrance. Remove ALL HUD panels, text, neon route and yellow marker. Refine blockout buildings into modest 2-3 storey contemporary Arctic residential blocks, muted painted plaster/panel facades, recessed double glazing, visible entrance canopies, utility pipes and modest snow on ledges. No Moscow architecture, no domes, no igloos. The scene is polar-night winter MIDDAY twilight with a clear readable blue-gray sky, no visible sun, low coastal hills, softly warm selected windows, diffuse ambient shadows and cool snow. Refine foreground into a clear compacted snow walking route with uneven snowbanks, subtle snow grain and sparse footprints, avoid a vast featureless flat white plane. Use subtle material detail, grounded corners and believable depth. No trees, no signage, no written words, no vehicles blocking the path. Target: achievable polished midrange WebGL educational game, NOT a live-action photograph or impossibly dense movie frame. Historical reference is summer; winter snow and visitor shelter are explicitly authored. Landscape 16:10."
+    }
+  ]
+}

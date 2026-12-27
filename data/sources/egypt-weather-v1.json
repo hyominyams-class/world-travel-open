@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "profileId": "egypt-authored-dust-v1",
+  "weatherSource": "Open-Meteo ERA5 archive",
+  "gameTimeScale": 5,
+  "dust": {
+    "kind": "authored-compressed-event",
+    "reference": "https://modis.gsfc.nasa.gov/gallery/individual.php?db_date=2023-06-04",
+    "gameSeconds": {
+      "precursor": 40,
+      "approach": 65,
+      "peak": 115,
+      "easing": 145
+    },
+    "notERA5DustConcentration": true
+  },
+  "places": {
+    "eg_giza": {
+      "date": "2023-06-02",
+      "startHour": 12,
+      "timezone": "Africa/Cairo",
+      "utcOffsetSeconds": 10800,
+      "requestCoordinates": [
+        29.9792,
+        31.1342
+      ],
+      "gridCoordinates": [
+        30.0,
+        31.25
+      ],
+      "units": {
+        "time": "iso8601",
+        "temperature_2m": "°C",
+        "relative_humidity_2m": "%",
+        "precipitation": "mm",
+        "cloud_cover": "%",
+        "wind_speed_10m": "m/s"
+      },
+      "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=29.9792&longitude=31.1342&start_date=2023-06-02&end_date=2023-06-02&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation%2Ccloud_cover%2Cwind_speed_10m&models=era5&timezone=Africa%2FCairo&wind_speed_unit=ms",
+      "sha256": "79136ce816d124f6eaae73cd5fe786226981770bf555aa797f5d336d84ab3a3b",
+      "model": "ERA5",
+      "kind": "reanalysis-not-station-observation"
+    },
+    "eg_siwa": {
+      "date": "2023-06-03",
+      "startHour": 15,
+      "timezone": "Africa/Cairo",
+      "utcOffsetSeconds": 10800,
+      "requestCoordinates": [
+        29.2032,
+        25.5195
+      ],
+      "gridCoordinates": [
+        29.25,
+        25.5
+      ],
+      "units": {
+        "time": "iso8601",
+        "temperature_2m": "°C",
+        "relative_humidity_2m": "%",
+        "precipitation": "mm",
+        "cloud_cover": "%",
+        "wind_speed_10m": "m/s"
+      },
+      "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=29.2032&longitude=25.5195&start_date=2023-06-03&end_date=2023-06-03&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation%2Ccloud_cover%2Cwind_speed_10m&models=era5&timezone=Africa%2FCairo&wind_speed_unit=ms",
+      "sha256": "8d152f2922bff910e66b79e4d74ec499c14f66a982e23d72fb2794a5554a1df3",
+      "model": "ERA5",
+      "kind": "reanalysis-not-station-observation"
+    },
+    "eg_cairo": {
+      "date": "2023-06-09",
+      "startHour": 10,
+      "timezone": "Africa/Cairo",
+      "utcOffsetSeconds": 10800,
+      "requestCoordinates": [
+        30.048,
+        31.239
+      ],
+      "gridCoordinates": [
+        30.0,
+        31.25
+      ],
+      "units": {
+        "time": "iso8601",
+        "temperature_2m": "°C",
+        "relative_humidity_2m": "%",
+        "precipitation": "mm",
+        "cloud_cover": "%",
+        "wind_speed_10m": "m/s"
+      },
+      "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=30.048&longitude=31.239&start_date=2023-06-08&end_date=2023-06-09&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation%2Ccloud_cover%2Cwind_speed_10m&models=era5&timezone=GMT&wind_speed_unit=ms",
+      "sha256": "0a436f464f7710f528881629d5cf39ec9788037feebfff6759efb9b50b4bb518",
+      "model": "ERA5",
+      "kind": "reanalysis-not-station-observation"
+    }
+  }
+}

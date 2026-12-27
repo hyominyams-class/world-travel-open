@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "purpose": "CC0 reference materials retained as BaseColor, Roughness and NormalGL only. They are source/reference assets, not automatically bound to runtime materials.",
+  "provider": "ambientCG",
+  "licenseStatement": "ambientCG documents its downloadable assets as CC0 1.0 Universal.",
+  "assets": [
+    {
+      "usage": "reference only: bright-oak",
+      "assetId": "Wood049",
+      "assetPage": "https://ambientcg.com/a/Wood049",
+      "apiUrl": "https://ambientcg.com/api/v2/full_json?id=Wood049&include=downloadData",
+      "sourceArchive": "https://ambientcg.com/get?file=Wood049_1K-JPG.zip",
+      "resolution": "1K JPG",
+      "declaredDimensionsCm": [
+        80,
+        80
+      ],
+      "maps": [
+        {
+          "kind": "baseColor",
+          "path": "assets-src/textures/cc0/cafe-v2/bright-oak/Wood049_1K-JPG_Color.jpg",
+          "sha256": "451ee4dd719628289b4969f75dc583b5f77f8471d5d885ba5015fd90e7e5ce61",
+          "bytes": 954756
+        },
+        {
+          "kind": "normalGL",
+          "path": "assets-src/textures/cc0/cafe-v2/bright-oak/Wood049_1K-JPG_NormalGL.jpg",
+          "sha256": "e9aaec13f9c6199e7ec440433005a8c52a88332f26a3887fc057179089fb747a",
+          "bytes": 1559595
+        },
+        {
+          "kind": "roughness",
+          "path": "assets-src/textures/cc0/cafe-v2/bright-oak/Wood049_1K-JPG_Roughness.jpg",
+          "sha256": "7683f29e71c24b987e4a7dcc74d5a9ed5ab4cac2e145d507799ba9c9c2c4ef54",
+          "bytes": 708949
+        }
+      ],
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "retrievedAt": "2026-09-09T06:18:33.933885Z"
+    },
+    {
+      "usage": "reference only: light-plaster",
+      "assetId": "Plaster004",
+      "assetPage": "https://ambientcg.com/a/Plaster004",
+      "apiUrl": "https://ambientcg.com/api/v2/full_json?id=Plaster004&include=downloadData",
+      "sourceArchive": "https://ambientcg.com/get?file=Plaster004_1K-JPG.zip",
+      "resolution": "1K JPG",
+      "declaredDimensionsCm": [
+        0,
+        0
+      ],
+      "maps": [
+        {
+          "kind": "baseColor",
+          "path": "assets-src/textures/cc0/cafe-v2/light-plaster/Plaster004_1K-JPG_Color.jpg",
+          "sha256": "ea7bcf4c5af54df095300caeb4179a601b9126d08fe38d273fe71075546919f2",
+          "bytes": 1093948
+        },
+        {
+          "kind": "normalGL",
+          "path": "assets-src/textures/cc0/cafe-v2/light-plaster/Plaster004_1K-JPG_NormalGL.jpg",
+          "sha256": "d4f7af819be607020c06c7ef70d659d0584430dd598e148f5f9ac18fd877c909",
+          "bytes": 2237930
+        },
+        {
+          "kind": "roughness",
+          "path": "assets-src/textures/cc0/cafe-v2/light-plaster/Plaster004_1K-JPG_Roughness.jpg",
+          "sha256": "4755ea52a42515be051976f6bcac0bab31a9417de864939b0ec1c83153cb1c8b",
+          "bytes": 604413
+        }
+      ],
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "retrievedAt": "2026-09-09T06:18:38.514212Z"
+    },
+    {
+      "usage": "reference only: light-microcement",
+      "assetId": "Concrete048",
+      "assetPage": "https://ambientcg.com/a/Concrete048",
+      "apiUrl": "https://ambientcg.com/api/v2/full_json?id=Concrete048&include=downloadData",
+      "sourceArchive": "https://ambientcg.com/get?file=Concrete048_1K-JPG.zip",
+      "resolution": "1K JPG",
+      "declaredDimensionsCm": [
+        0,
+        0
+      ],
+      "maps": [
+        {
+          "kind": "baseColor",
+          "path": "assets-src/textures/cc0/cafe-v2/light-microcement/Concrete048_1K-JPG_Color.jpg",
+          "sha256": "1bf2156b86866732660e6d3ccd1942598ac2b9e73a9bb97a23763574ac4d7722",
+          "bytes": 1126366
+        },
+        {
+          "kind": "normalGL",
+          "path": "assets-src/textures/cc0/cafe-v2/light-microcement/Concrete048_1K-JPG_NormalGL.jpg",
+          "sha256": "16d110670d8a1ca4dd85d498bb46afaa6953456878dae7ab6717053600dddcfc",
+          "bytes": 1548946
+        },
+        {
+          "kind": "roughness",
+          "path": "assets-src/textures/cc0/cafe-v2/light-microcement/Concrete048_1K-JPG_Roughness.jpg",
+          "sha256": "cf9b741e1ffc25b89a7d7a8971656463009c25b30c3fd300b3296c60daef729f",
+          "bytes": 702183
+        }
+      ],
+      "license": "CC0 1.0 Universal",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "retrievedAt": "2026-09-09T06:18:42.750953Z"
+    }
+  ],
+  "totalBytes": 10537086
+}

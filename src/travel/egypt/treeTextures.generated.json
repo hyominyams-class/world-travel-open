@@ -1,0 +1,56 @@
+{
+  "/assets/egypt/models/date-palm-v1.glb": {
+    "url": "/assets/egypt/models/date-palm-v1-etc1s-66ba953d0524.glb",
+    "sha256": "66ba953d0524269e2033806f0a10fada846bffd555118e68572103085790e7e5",
+    "sourceSha256": "39d82d6ee31bc4f5f4adbf26a31d05012510373eb9d9fdf12039973f794a03ca",
+    "textureUrl": "/assets/egypt/models/textures/22e0d37e04ebb23de2930428ebf383cba2ca76692f5d705bcd92474cfda2011c.ktx2",
+    "textureSha256": "22e0d37e04ebb23de2930428ebf383cba2ca76692f5d705bcd92474cfda2011c",
+    "originalTextureUrl": "/assets/egypt/models/textures/1d2816e162549b2b-2048-q92.webp",
+    "originalTextureSha256": "d329c602c7580450d2ba2d92feca8c455cae27d9e2cf82e76213131823790a88"
+  },
+  "/assets/egypt/models/date-palm-lod1.glb": {
+    "url": "/assets/egypt/models/date-palm-lod1-etc1s-0c1220f21817.glb",
+    "sha256": "0c1220f218174443ce03a640f6a190d11f59cf3386d1ea150640749e69e86b2c",
+    "sourceSha256": "35f3e0c6f81bd6fd7bb14db7fc113ad0cbf36320dff8f351ff0e0bc9bc58b854",
+    "textureUrl": "/assets/egypt/models/textures/22e0d37e04ebb23de2930428ebf383cba2ca76692f5d705bcd92474cfda2011c.ktx2",
+    "textureSha256": "22e0d37e04ebb23de2930428ebf383cba2ca76692f5d705bcd92474cfda2011c",
+    "originalTextureUrl": "/assets/egypt/models/textures/1d2816e162549b2b-2048-q92.webp",
+    "originalTextureSha256": "d329c602c7580450d2ba2d92feca8c455cae27d9e2cf82e76213131823790a88"
+  },
+  "/assets/egypt/models/date-palm-lod2.glb": {
+    "url": "/assets/egypt/models/date-palm-lod2-etc1s-807b9af69592.glb",
+    "sha256": "807b9af69592373112f75fce2723d3b7c35d56e4834c586ff498db900a407ef1",
+    "sourceSha256": "7a9ca2915b383b276d9d6139213ffcb9c787141c3d84cfe7086d7397f10dd606",
+    "textureUrl": "/assets/egypt/models/textures/22e0d37e04ebb23de2930428ebf383cba2ca76692f5d705bcd92474cfda2011c.ktx2",
+    "textureSha256": "22e0d37e04ebb23de2930428ebf383cba2ca76692f5d705bcd92474cfda2011c",
+    "originalTextureUrl": "/assets/egypt/models/textures/1d2816e162549b2b-2048-q92.webp",
+    "originalTextureSha256": "d329c602c7580450d2ba2d92feca8c455cae27d9e2cf82e76213131823790a88"
+  },
+  "/assets/egypt/models/olive-tree-v1.glb": {
+    "url": "/assets/egypt/models/olive-tree-v1-etc1s-e7c9e99b922f.glb",
+    "sha256": "e7c9e99b922f66f6d7e752f10edded42c6684707749fdeaa5388e4ae0d2d0b49",
+    "sourceSha256": "bdda849b08d6c1a078a48d5101eed1f9fea03ac5a4dcc83a597bfd8820590cf0",
+    "textureUrl": "/assets/egypt/models/textures/6de6889f6df9c55b83a0276d3c853e225e95f64969c2542c4b8de1c19811d7cd.ktx2",
+    "textureSha256": "6de6889f6df9c55b83a0276d3c853e225e95f64969c2542c4b8de1c19811d7cd",
+    "originalTextureUrl": "/assets/egypt/models/textures/8341cc834cfe0590-2048-q92.webp",
+    "originalTextureSha256": "87ae1ccc48feca65190eda68c04c390a568a4863f99c4d9ec4a1edc786fce3d6"
+  },
+  "/assets/egypt/models/olive-tree-lod1.glb": {
+    "url": "/assets/egypt/models/olive-tree-lod1-etc1s-7052683d0c84.glb",
+    "sha256": "7052683d0c84f9d2f7f344852693d276560497a46bfa128506d075429b040590",
+    "sourceSha256": "d6cd165b8066cefb54d7c41b0b09e31654e013d96e62372c3783c7928a26a096",
+    "textureUrl": "/assets/egypt/models/textures/6de6889f6df9c55b83a0276d3c853e225e95f64969c2542c4b8de1c19811d7cd.ktx2",
+    "textureSha256": "6de6889f6df9c55b83a0276d3c853e225e95f64969c2542c4b8de1c19811d7cd",
+    "originalTextureUrl": "/assets/egypt/models/textures/8341cc834cfe0590-2048-q92.webp",
+    "originalTextureSha256": "87ae1ccc48feca65190eda68c04c390a568a4863f99c4d9ec4a1edc786fce3d6"
+  },
+  "/assets/egypt/models/olive-tree-lod2.glb": {
+    "url": "/assets/egypt/models/olive-tree-lod2-etc1s-bfde31e6e531.glb",
+    "sha256": "bfde31e6e5316c56eb0e0dd9a01d1f81339ceb8d39578768176cbd85ae181565",
+    "sourceSha256": "965e78d432aaa3737c5a925790797dc6b11aed38b77a8c60a9034d5ea6f7ad1e",
+    "textureUrl": "/assets/egypt/models/textures/6de6889f6df9c55b83a0276d3c853e225e95f64969c2542c4b8de1c19811d7cd.ktx2",
+    "textureSha256": "6de6889f6df9c55b83a0276d3c853e225e95f64969c2542c4b8de1c19811d7cd",
+    "originalTextureUrl": "/assets/egypt/models/textures/8341cc834cfe0590-2048-q92.webp",
+    "originalTextureSha256": "87ae1ccc48feca65190eda68c04c390a568a4863f99c4d9ec4a1edc786fce3d6"
+  }
+}

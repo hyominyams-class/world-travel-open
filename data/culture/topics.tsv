@@ -1,0 +1,141 @@
+id	place	category	source	claim
+kr_peninsula	cityhall	geo	kr11	서울은 동북아시아 한반도에 자리한 대한민국의 수도다.
+kr_river	observatory	geo	kr11	한강은 서울을 가로질러 강북과 강남을 나눈다.
+kr_ridges	namsan	geo	kr10b	옛 서울 중심을 둘러싼 네 산에 남산이 포함된다.
+kr_seasons	apartment	climate	kr1	서울은 계절에 따라 기온과 풍경이 크게 달라진다.
+kr_monsoon	myeongdong	climate	kr1	서울의 덥고 습한 여름에는 장맛비가 내린다.
+kr_winter	gangnam	climate	kr1	서울의 겨울에는 기온이 영하로 떨어진다.
+kr_rainfall	cafe	climate	kr1	서울의 월별 강수량은 한겨울보다 한여름에 많다.
+kr_pine	namsan	nature	kr22	남산 숲에는 겨울에도 푸른 소나무가 자란다.
+kr_forest	namsan	nature	kr3	도심 속 남산에는 숲길과 자연생태길 등 다양한 산책로가 있다.
+kr_riverbank	observatory	nature	kr25	한강의 갈대밭과 버드나무 숲은 철새들의 서식지가 되기도 한다.
+kr_bun	gangnam	food	kr4	붕어빵은 물고기 모양 틀에 구운 겨울 간식으로 팥소를 넣기도 한다.
+kr_broth	gangnam	food	kr4	어묵 노점에서는 꼬치 어묵을 뜨거운 국물에 담가 판다.
+kr_hotteok	myeongdong	food	kr4	서울 남대문시장에서는 달콤한 호떡 외에 잡채를 넣은 호떡도 판다.
+kr_roll	convenience	food	kr24	김밥은 김에 밥과 여러 재료를 올려 만다.
+kr_omija	cafe	food	kr18	오미자차의 이름은 열매에서 다섯 가지 맛을 느낀다는 뜻에서 왔다.
+kr_floor	apartment	building	kr6	전통 온돌은 아궁이에서 나온 뜨거운 연기가 바닥 아래로 지나가며 방을 데운다.
+kr_civic	cityhall	building	kr2	옛 서울시청 건물은 지금 도서관으로 쓰인다.
+kr_wall	namsan	building	kr10b	한양도성은 산의 능선을 따라 이어진다.
+kr_beacon	namsan	history	kr19	남산 봉수대에서는 옛날에 연기를 이용해 신호를 보냈다.
+kr_boundary	namsan	history	kr10b	조선 시대 한양도성은 수도의 경계를 표시했다.
+kr_bridge	gangnam	history	kr9b	한남대교 건설은 강남 개발의 계기가 됐다.
+kr_warm	apartment	life	kr6	추운 겨울을 지내는 데 바닥을 데우는 난방이 쓰였다.
+kr_walk	namsan	life	kr3b	남산에는 케이블카를 타거나 걸어 올라가는 길이 있다.
+kr_combo	convenience	life	kr5	한국 편의점에서 컵라면과 김밥을 함께 먹는 조합을 볼 수 있다.
+kr_shops	myeongdong	work	kr7	명동에는 화장품과 의류를 파는 상점들이 모여 있다.
+kr_stalls	gangnam	work	kr4	한국의 겨울 길거리 노점은 역 주변과 시장에서도 볼 수 있다.
+kr_metro	myeongdong	today	kr7	명동 쇼핑 거리에는 지하철 4호선 명동역을 통해 갈 수 있다.
+kr_rink	cityhall	today	kr12	서울광장에 겨울철 스케이트장이 열린 사례가 있다.
+sg_location	sg_marina	geo	sg11	싱가포르는 적도 가까이에 있다.
+sg_reservoir	sg_marina	geo	sg16	마리나 수로를 막아 도심에 담수 저수지를 만들었다.
+sg_rivermouth	sg_marina	geo	sg6	머라이언이 처음 서 있던 곳은 싱가포르강 하구였다.
+sg_temperature	sg_marina	climate	sg11	싱가포르는 연중 기온이 높고 월평균 차이가 작다.
+sg_moisture	sg_rainforest	climate	sg11	습도가 높고 아침과 오후에도 상대습도가 달라진다.
+sg_monsoons	sg_kampong	climate	sg11	북동 몬순과 남서 몬순 사이에 바람이 바뀌는 시기가 있다.
+sg_showers	sg_kampong	climate	sg11	강한 햇볕으로 지표가 데워지는 오후에 소나기가 자주 온다.
+sg_roots	sg_rainforest	nature	sg3	넓게 벌어진 판근은 큰 나무를 지탱한다.
+sg_floor	sg_rainforest	nature	sg3	숲 아래에는 낙엽과 양치식물, 작은 풀과 균류가 있다.
+sg_layers	sg_rainforest	nature	sg3	숲에는 키가 큰 나무와 그 아래에서 자라는 식물들이 층을 이룬다.
+sg_milk	sg_kampong	food	sg20	반둥은 장미 시럽과 우유를 섞은 분홍색 음료다.
+sg_puff	sg_kampong	food	sg8b	커리 퍼프는 커리로 맛을 낸 소가 든 간식이다.
+sg_kaya	sg_kampong	food	sg20	카야 토스트의 잼에는 코코넛 밀크와 달걀, 설탕이 들어간다.
+sg_chicken	sg_kampong	food	sg20	치킨라이스는 닭고기와 향이 밴 밥, 여러 소스를 함께 내는 음식이다.
+sg_laksa	sg_kampong	food	sg20	싱가포르의 락사 중에는 코코넛을 넣은 국물에 쌀국수를 말아 내는 종류가 있다.
+sg_arcade	sg_kampong	building	sg2	숍하우스 앞 지붕이 덮인 보행로는 햇볕과 비를 막는다.
+sg_shutters	sg_kampong	building	sg2	전통 숍하우스 창에 안쪽으로 열리는 나무 덧문이 쓰였다.
+sg_tiles	sg_kampong	building	sg2	숍하우스 앞길 타일 무늬가 건물 앞벽에서도 반복되기도 한다.
+sg_fill	sg_marina	history	sg7	마리나베이 지역의 매립은 1970년대에 시작됐다.
+sg_statue	sg_marina	history	sg6	머라이언 동상은 1972년에 공개됐다.
+sg_mosque	sg_kampong	history	sg9	술탄 모스크와 이스타나 캄퐁글람은 이 지역에 남아 있는 국가 기념물이다.
+sg_shared	sg_kampong	life	sg5	호커 센터는 다양한 배경의 사람들이 함께 식사하는 공간이다.
+sg_batik	sg_kampong	life	sg10	캄퐁글람에는 바틱 천을 다루는 가게가 있다.
+sg_gather	sg_marina	life	sg16	마리나 저수지에서는 여가 활동도 이뤄진다.
+sg_textile	sg_kampong	work	sg9b	야시장 손수레에서 시작해 숍하우스로 옮긴 직물 상인의 기록이 있다.
+sg_street	sg_kampong	work	sg5	호커 센터 문화는 거리에서 음식을 팔던 전통에서 발전했다.
+sg_flood	sg_marina	today	sg16	마리나 배리지는 홍수 조절에도 쓰인다.
+sg_trail	sg_rainforest	today	sg3	싱가포르 식물원에서는 산책로를 따라 열대우림을 관찰할 수 있다.
+eg_delta	eg_cairo	geo	eg12	나일강과 삼각주 주변에는 농경지와 거주지가 집중돼 있다.
+eg_nile	eg_cairo	geo	eg12b	카이로는 나일강을 따라 발달한 도시다.
+eg_lakes	eg_siwa	geo	eg7b	사막 속 시와에는 소금 호수와 샘이 함께 있다.
+eg_dry	eg_siwa	climate	eg2	시와는 강수가 매우 적은 지역이라 농사에 물을 대는 일이 중요하다.
+eg_summer	eg_giza	climate	eg22	이집트는 여름에 특히 사막과 남부가 덥다.
+eg_dust	eg_giza	climate	eg19	메마른 땅 위의 고운 흙과 모래가 강한 바람에 날리면 먼지폭풍이 일어난다.
+eg_season	eg_cairo	climate	eg22	이집트도 연중 기온이 같지 않고 대체로 6월부터 8월에 더위가 두드러진다.
+eg_olives	eg_siwa	nature	eg2	시와에서는 대추야자와 함께 올리브나무도 기른다.
+eg_layers	eg_siwa	nature	eg2	야자나무와 과일나무 아래에서 키 작은 작물이 자라는 층이 생긴다.
+eg_aquifer	eg_siwa	nature	eg2	오아시스 아래 땅속에는 물을 품은 지층이 있다.
+eg_dates	eg_siwa	food	eg2	시와의 오아시스 농업에서 중요한 열매가 대추야자다.
+eg_ful	eg_cairo	food	eg10	풀 메다메스는 누에콩을 오래 익혀 만든다.
+eg_bread	eg_cairo	food	eg10	발라디는 누에콩 요리와도 함께 먹는 납작한 빵이다.
+eg_fritter	eg_cairo	food	eg10	타메야는 누에콩을 갈아 허브와 섞어 튀긴다.
+eg_koshary	eg_cairo	food	eg5	코샤리에는 쌀과 파스타, 렌틸콩, 튀긴 양파가 한 그릇에 담긴다.
+eg_stone	eg_giza	building	eg1	쿠푸왕의 대피라미드에는 현지 석회암이 쓰였다.
+eg_brick	eg_siwa	building	eg2	시와에는 진흙과 소금으로 만든 벽돌을 쓴 전통 건축이 있다.
+eg_mosque	eg_cairo	building	eg13	역사 지구에는 모스크와 교육 시설인 마드라사가 남아 있다.
+eg_khufu	eg_giza	history	eg1	기자의 대피라미드는 고대 이집트 쿠푸왕의 무덤이다.
+eg_lion	eg_giza	history	eg11	사자의 몸을 가진 스핑크스는 왕의 힘을 나타냈다.
+eg_old	eg_cairo	history	eg13	10세기에 세워진 카이로에는 여러 시대의 이슬람 문화유산이 남아 있다.
+eg_weave	eg_siwa	life	eg2	시와의 생활 공예에는 바구니를 엮는 기술이 있다.
+eg_waterturn	eg_siwa	life	eg2	물을 나누는 일을 맡은 사람이 밭마다 물을 댈 시간을 정하는 전통이 있다.
+eg_sauce	eg_cairo	life	eg5	코샤리에 식초나 마늘, 매운 소스를 취향에 따라 넣는다.
+eg_farmer	eg_siwa	work	eg2	작은 구획으로 나눈 밭에 높이 차를 이용해 물을 흘려보낸다.
+eg_market	eg_cairo	work	eg24b	옛 카이로의 천막 장인 시장에서는 색색의 직물 공예를 만날 수 있다.
+eg_bridge	eg_cairo	today	eg3	나일강의 다리는 카이로의 강변과 강 안의 게지라섬을 잇는다.
+eg_area	eg_giza	today	eg24b	카이로와 기자는 오늘날 하나의 큰 도시권으로 이어져 있다.
+rw_valley	rw_kigali	geo	rw3	르완다 중심부의 키갈리는 여러 언덕과 골짜기에 걸쳐 있다.
+rw_foot	rw_musanze	geo	rw1	무산제는 해발 약 1,850m의 비룽가 산지 기슭에 자리한다.
+rw_kinigi	rw_kinigi	geo	rw1	키니기의 국립공원 본부는 무산제 도심과 떨어져 있다.
+rw_height	rw_kigali	climate	rw15	적도 가까운 르완다도 고도에 따라 기온이 달라진다.
+rw_rains	rw_kinigi	climate	rw2	르완다에는 해마다 강수량이 많아지는 시기가 두 차례 있다.
+rw_dry	rw_kinigi	climate	rw15	건기는 비가 적은 시기이고 가끔 소나기가 내릴 수 있다.
+rw_shadow	rw_musanze	climate	rw2	서쪽 고지대의 영향으로 비가 상대적으로 적게 내리는 지역도 있다.
+rw_bamboo	rw_kinigi	nature	rw20	사비니요산에는 대나무 숲이 있다.
+rw_monkeys	rw_kinigi	nature	rw20	화산국립공원에는 황금원숭이 무리가 산다.
+rw_gorilla	rw_kinigi	nature	rw6	산악고릴라 서식지를 방문할 때는 전문 안내자가 소규모 인원을 이끈다.
+rw_tuber	rw_musanze	food	rw12	무산제에는 여러 감자 품종을 연구하고 증식하는 시설이 있다.
+rw_leaves	rw_musanze	food	rw9b	이솜베의 주재료는 카사바 잎이다.
+rw_ugali	rw_musanze	food	rw9	우갈리는 옥수수나 카사바 가루를 되직하게 익혀 콩이나 채소와 곁들인다.
+rw_coffee	rw_kigali	food	rw4	르완다에서는 많은 소규모 농가가 커피를 재배한다.
+rw_tea	rw_kigali	food	rw10	르완다에서는 홍차 외에 녹차 등도 생산한다.
+rw_palace	rw_kigali	building	rw14b	냔자에 복원된 전통 왕궁은 벌집처럼 둥근 초가지붕을 가졌다.
+rw_convention	rw_kigali	building	rw17	키갈리 컨벤션센터의 디자인에는 르완다 전통 건축에서 얻은 영감이 담겨 있다.
+rw_district	rw_kigali	building	rw3	도심 상업 지구와 행정 지구가 각기 다른 언덕에 자리한다.
+rw_capital	rw_kigali	history	rw3	1962년 독립과 함께 키갈리가 수도가 됐다.
+rw_memory	rw_kigali	history	rw8	유엔은 4월 7일을 1994년 르완다 투치족 집단학살 희생자들을 기억하는 날로 정했다.
+rw_cash	rw_kigali	history	rw4	20세기 초 도입된 커피가 중요한 판매용 작물이 됐다.
+rw_basket	rw_musanze	life	rw5	식품 등을 보관하는 그릇을 엮는 전통이 오늘날에도 이어진다.
+rw_pattern	rw_kigali	life	rw5	탄자니아 국경 근처 냐카람비에서는 이미공고 장식 미술을 이어 가고 있다.
+rw_craft	rw_kigali	life	rw3	키갈리 문화마을에는 공예가와 음식 상인이 모인다.
+rw_farm	rw_musanze	work	rw1	무산제 주변의 비옥한 땅은 농업에 유리하다.
+rw_plantation	rw_musanze	work	rw10	르완다 서부의 기사쿠라 일대에는 언덕을 따라 차밭이 펼쳐진다.
+rw_schools	rw_kinigi	today	rw21b	국립공원 관광 수익 일부로 주변 지역에 학교와 진료소를 세운 사례가 있다.
+rw_art	rw_kigali	today	rw3	오늘날 키갈리에서는 현대 미술과 식당 문화도 만날 수 있다.
+ru_bay	ru_tiksi_town	geo	ru1b	틱시는 러시아 사하공화국 북부의 라프테프해 연안에 있다.
+ru_latitude	ru_tiksi_station	geo	ru29	틱시 관측 지점은 북위 71도보다 북쪽에 있다.
+ru_delta	ru_tiksi_tundra	geo	ru12	레나강은 여러 물길로 갈라져 삼각주를 이루며 라프테프해로 흘러간다.
+ru_polar	ru_tiksi_town	climate	ru13	북극권 겨울에는 해가 지평선 위로 뜨지 않는 극야가 나타난다.
+ru_light	ru_tiksi_tundra	climate	ru13	북극권 여름에는 밤에도 해가 지지 않는 때가 있다.
+ru_wind	ru_tiksi_town	climate	ru19	같은 기온에서도 바람이 세면 노출된 피부에서 열이 더 빨리 빠져나간다.
+ru_normal	ru_tiksi_station	climate	ru29	틱시의 월평균 기온 평년값은 가장 따뜻한 달에도 10°C 미만이다.
+ru_ground	ru_tiksi_tundra	nature	ru4	영구동토는 땅의 온도가 2년 이상 연속으로 0°C 이하인 곳이다.
+ru_active	ru_tiksi_tundra	nature	ru4	영구동토 위에서도 지표 가까운 활동층은 여름에 녹을 수 있다.
+ru_mosaic	ru_tiksi_tundra	nature	ru20	틱시 주변에는 지의류가 자라는 곳, 습지, 풀밭 등 다양한 툰드라 환경이 있다.
+ru_soup	ru_tiksi_town	food	ru30	야쿠츠크에는 생선 수프 우하를 주제로 요리 축제를 연 사례가 있다.
+ru_cream	ru_tiksi_town	food	ru21	사하 지역에서 즐기는 쾨르체흐에는 거품 낸 크림과 숲 열매를 쓰기도 한다.
+ru_pancake	ru_tiksi_town	food	ru21	올라디는 사워크림을 곁들여 먹기도 하는 작은 팬케이크다.
+ru_salamaat	ru_tiksi_town	food	ru9	살라마트에는 사워크림에 곡식 가루를 조금씩 넣어 저으며 익히는 조리법이 있다.
+ru_berries	ru_tiksi_tundra	food	ru21	사하 지역에서는 여름에 열매를 모아 보관하는 집도 있다.
+ru_raise	ru_tiksi_town	building	ru18	동토 지역에는 찬 공기가 건물 밑으로 지나가도록 띄워 짓는 방법이 있다.
+ru_pipe	ru_tiksi_town	building	ru18	동토 지역에서는 단열한 지상 통로에 배관을 모아 놓기도 한다.
+ru_lab	ru_tiksi_station	building	ru1	틱시의 관측 시설에는 옥상에 연구 장비를 둘 수 있는 실험동이 있다.
+ru_port	ru_tiksi_town	history	ru2	1930년대에 북극 항로를 따라 틱시 항구 마을이 형성됐다.
+ru_station	ru_tiksi_station	history	ru1	틱시의 폴랴르카 기상 관측소는 2012년에 운영 80주년을 맞았다.
+ru_newlab	ru_tiksi_station	history	ru1	2006년 틱시 기상 관측 시설에 새 연구 건물이 들어섰다.
+ru_library	ru_tiksi_town	life	ru28	틱시 어린이도서관에서는 여름 독서 교실이 열린 적이 있다.
+ru_snow	ru_tiksi_town	life	ru28b	틱시에서는 눈보라 때문에 학교와 유치원 수업을 취소한 적이 있다.
+ru_feast	ru_tiksi_town	life	ru9	살라마트는 사하의 특별한 의례에도 쓰인 음식이다.
+ru_herds	ru_tiksi_tundra	work	ru34	틱시가 속한 불룬 지역에는 순록을 기르는 사람들이 있다.
+ru_harbour	ru_tiksi_town	work	ru10	틱시 항구는 북극 항로의 화물 운송에 쓰인다.
+ru_windmeter	ru_tiksi_station	today	ru1	틱시 관측 시설에서는 초음파 풍속계로 바람을 관측한 기록이 있다.
+ru_science	ru_tiksi_station	today	ru1	틱시에서는 대기뿐 아니라 땅속과 지표의 상태도 관측한다.

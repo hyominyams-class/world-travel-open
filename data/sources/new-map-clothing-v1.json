@@ -1,0 +1,41 @@
+{
+  "version": 2,
+  "items": [
+    {
+      "country": "rwanda",
+      "kind": "coat",
+      "source": "public/assets/characters/player-cardigan-hair-v2.glb",
+      "sourceSha256": "5b285e55f78f4753784bc1b2a20ea00101257dd915e40b8986c5106c7b165713",
+      "runtime": "public/assets/rwanda/clothing/woman-coat.glb",
+      "sha256": "913a97fc81d9ce94019bbd7164cbcc3a4065ceb61ebeea92fa2df0b467da4918",
+      "bytes": 5963908,
+      "paddingM": 0.027,
+      "qa": "pending pose/contact browser inspection",
+      "sourcePreserved": true
+    },
+    {
+      "country": "russia",
+      "kind": "coat",
+      "source": "public/assets/characters/player-cardigan-hair-v2.glb",
+      "sourceSha256": "5b285e55f78f4753784bc1b2a20ea00101257dd915e40b8986c5106c7b165713",
+      "runtime": "public/assets/russia/clothing/woman-coat.glb",
+      "sha256": "c36e9d45ee2f2fda33a2e897eb7016f956f8cf15373ddcd214a8fc385fe630d8",
+      "bytes": 5991920,
+      "paddingM": 0.051,
+      "qa": "pending pose/contact browser inspection",
+      "sourcePreserved": true
+    },
+    {
+      "country": "russia",
+      "kind": "gloves",
+      "source": "public/assets/characters/player-cardigan-hair-v2.glb",
+      "sourceSha256": "5b285e55f78f4753784bc1b2a20ea00101257dd915e40b8986c5106c7b165713",
+      "runtime": "public/assets/russia/clothing/woman-gloves.glb",
+      "sha256": "c4e7c219b6dfd93627ee0c8ab8553d6adb3d1d3f747891d9b7f6c6bbfde18058",
+      "bytes": 517868,
+      "paddingM": 0.0045,
+      "qa": "pending pose/contact browser inspection",
+      "sourcePreserved": true
+    }
+  ]
+}

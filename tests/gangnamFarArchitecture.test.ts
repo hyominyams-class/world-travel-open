@@ -1,0 +1,56 @@
+import {expect,it,vi} from 'vitest';
+import {NullEngine} from '@babylonjs/core/Engines/nullEngine';
+import {Scene} from '@babylonjs/core/scene';
+import {Mesh} from '@babylonjs/core/Meshes/mesh';
+import {VertexData} from '@babylonjs/core/Meshes/mesh.vertexData';
+import {UniversalCamera} from '@babylonjs/core/Cameras/universalCamera';
+import {Vector3} from '@babylonjs/core/Maths/math.vector';
+import {StandardMaterial} from '@babylonjs/core/Materials/standardMaterial';
+import {GangnamFarArchitecture,type GangnamFarArchitectureSpec} from '../src/life/GangnamFarArchitecture';
+
+it('retains the full draw range for photos and disposes cell submeshes safely',()=>{
+ const engine=new NullEngine(),scene=new Scene(engine);
+ try{
+  const partName='test building', mesh=new Mesh(partName,scene);
+  const camera=new UniversalCamera('Camera',new Vector3(0,0,-10),scene);
+  camera.setTarget(Vector3.Zero());scene.activeCamera=camera;
+  const a=Array.from({length:36000},(_,i)=>i%3),b=a.map(i=>i+3),high=[...a,...b];
+  const vertices=new VertexData();
+  vertices.positions=[-1,-1,0,1,-1,0,0,1,0,99,-1,0,101,-1,0,100,1,0];
+  vertices.indices=[...high,...a,...b];vertices.applyToMesh(mesh);
+  const material=new StandardMaterial('Test material',scene);
+  let ready=true;
+  vi.spyOn(material,'isReady').mockImplementation(()=>ready);
+  vi.spyOn(material,'isReadyForSubMesh').mockImplementation(()=>ready);
+  mesh.material=material;
+  const spec:GangnamFarArchitectureSpec={sourceUrl:'',sourceSha256:'',url:'',sha256:'',parts:[{name:partName,originalIndices:high.length,totalIndices:high.length*2,cells:[{start:high.length,count:a.length},{start:high.length+a.length,count:b.length}]}]};
+  const controller=new GangnamFarArchitecture([mesh],spec);
+  const original=mesh.subMeshes[0],geometry=mesh.geometry;
+  mesh.freezeWorldMatrix();
+  const transform=vi.spyOn(camera,'getTransformationMatrix');
+  controller.update(camera,720,false);
+  expect(controller.stats[0]).toMatchObject({original:false,triangles:a.length/3,draws:1});
+  expect(mesh.geometry).toBe(geometry);
+  const calls=transform.mock.calls.length;
+  controller.update(camera,720,false);
+  expect(transform).toHaveBeenCalledTimes(calls);
+  controller.update(camera,1080,false);
+  expect(transform).toHaveBeenCalledTimes(calls+1);
+  controller.update(camera,720,true);
+  expect(mesh.subMeshes).toEqual([original]);
+  expect(original.indexCount).toBe(high.length);
+  controller.update(camera,720,false);
+  expect(mesh.subMeshes[0].indexStart).toBe(high.length);
+  camera.position.x=100;camera.setTarget(new Vector3(100,0,0));
+  controller.update(camera,720,false);
+  expect(mesh.subMeshes[0].indexStart).toBe(high.length+a.length);
+  ready=false;
+  controller.useOriginal();
+  controller.update(camera,720,false);
+  expect(mesh.subMeshes).toEqual([original]);
+  ready=true;
+  controller.update(camera,720,false);
+  expect(mesh.subMeshes[0].indexStart).toBe(high.length+a.length);
+  controller.dispose();expect(mesh.subMeshes).toEqual([original]);
+ }finally{scene.dispose();engine.dispose();}
+});
