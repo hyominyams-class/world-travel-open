@@ -1,0 +1,2945 @@
+{
+  "spawn": [
+    0,
+    0,
+    108
+  ],
+  "lookAt": [
+    -4,
+    2,
+    60
+  ],
+  "walkBounds": {
+    "minX": -65,
+    "maxX": 65,
+    "minZ": -138,
+    "maxZ": 160
+  },
+  "colliders": [
+    {
+      "x": -43,
+      "z": 58,
+      "width": 4,
+      "depth": 6
+    },
+    {
+      "x": -41,
+      "z": -65,
+      "width": 4,
+      "depth": 6
+    },
+    {
+      "x": 43,
+      "z": -50,
+      "width": 4,
+      "depth": 6
+    },
+    {
+      "x": 44,
+      "z": 31,
+      "width": 4,
+      "depth": 6
+    },
+    {
+      "x": -48,
+      "z": -100.5,
+      "width": 0.55,
+      "depth": 75
+    },
+    {
+      "x": -48,
+      "z": -1.5,
+      "width": 0.55,
+      "depth": 111
+    },
+    {
+      "x": -48,
+      "z": 113,
+      "width": 0.55,
+      "depth": 94
+    },
+    {
+      "x": -57,
+      "z": 132,
+      "width": 7,
+      "depth": 8
+    },
+    {
+      "x": -59,
+      "z": 84,
+      "width": 8,
+      "depth": 10
+    },
+    {
+      "x": -57,
+      "z": 21,
+      "width": 9,
+      "depth": 8
+    },
+    {
+      "x": -59,
+      "z": -26,
+      "width": 7,
+      "depth": 10
+    },
+    {
+      "x": -57,
+      "z": -88,
+      "width": 8,
+      "depth": 8
+    },
+    {
+      "x": -59,
+      "z": -126,
+      "width": 9,
+      "depth": 10
+    },
+    {
+      "x": 48,
+      "z": -100.5,
+      "width": 0.55,
+      "depth": 75
+    },
+    {
+      "x": 48,
+      "z": -1.5,
+      "width": 0.55,
+      "depth": 111
+    },
+    {
+      "x": 48,
+      "z": 113,
+      "width": 0.55,
+      "depth": 94
+    },
+    {
+      "x": 57,
+      "z": 132,
+      "width": 7,
+      "depth": 8
+    },
+    {
+      "x": 59,
+      "z": 84,
+      "width": 8,
+      "depth": 10
+    },
+    {
+      "x": 57,
+      "z": 21,
+      "width": 9,
+      "depth": 8
+    },
+    {
+      "x": 59,
+      "z": -26,
+      "width": 7,
+      "depth": 10
+    },
+    {
+      "x": 57,
+      "z": -88,
+      "width": 8,
+      "depth": 8
+    },
+    {
+      "x": 59,
+      "z": -126,
+      "width": 9,
+      "depth": 10
+    },
+    {
+      "x": -16,
+      "z": 143,
+      "width": 8,
+      "depth": 9
+    },
+    {
+      "x": 21,
+      "z": 146,
+      "width": 8.5,
+      "depth": 8
+    },
+    {
+      "x": -28,
+      "z": 108,
+      "width": 8,
+      "depth": 9
+    },
+    {
+      "x": 33,
+      "z": 99,
+      "width": 8,
+      "depth": 8
+    },
+    {
+      "x": -27,
+      "z": 61,
+      "width": 7,
+      "depth": 7
+    },
+    {
+      "x": -31,
+      "z": -75,
+      "width": 7,
+      "depth": 8
+    },
+    {
+      "x": 37,
+      "z": -89,
+      "width": 7,
+      "depth": 8
+    },
+    {
+      "x": -5,
+      "z": 133,
+      "width": 0.7,
+      "depth": 0.8
+    },
+    {
+      "x": 5,
+      "z": 133,
+      "width": 0.7,
+      "depth": 0.8
+    }
+  ],
+  "meterPosition": [
+    0,
+    1.65,
+    125
+  ],
+  "egyptTrees": [
+    {
+      "slug": "date-palm",
+      "position": [
+        -38.65185216270314,
+        0,
+        122.9035257447505
+      ],
+      "height": 0.92,
+      "yaw": 0.34524821401733163,
+      "prefix": "EG Oasis Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -38.268099989029416,
+        0,
+        95.08580943895386
+      ],
+      "height": 0.9550000000000001,
+      "yaw": 2.1507710688943025,
+      "prefix": "EG Oasis Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -38.16574074677066,
+        0,
+        54.568263816673266
+      ],
+      "height": 0.99,
+      "yaw": 4.493716812911159,
+      "prefix": "EG Oasis Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -38.16508716907069,
+        0,
+        26.908404219011597
+      ],
+      "height": 1.0250000000000001,
+      "yaw": 6.977610194247191,
+      "prefix": "EG Oasis Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -38.20998344470583,
+        0,
+        3.2747309197154766
+      ],
+      "height": 1.06,
+      "yaw": 8.999066825071148,
+      "prefix": "EG Oasis Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -36.01260967347633,
+        0,
+        -21.428978812726882
+      ],
+      "height": 0.92,
+      "yaw": 11.186817787699095,
+      "prefix": "EG Oasis Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -36.95488669069103,
+        0,
+        -46.15876055258981
+      ],
+      "height": 0.9550000000000001,
+      "yaw": 13.68315861726426,
+      "prefix": "EG Oasis Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -36.024734095535635,
+        0,
+        -73.22116105247923
+      ],
+      "height": 0.99,
+      "yaw": 16.217211551164976,
+      "prefix": "EG Oasis Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -36.543226669355626,
+        0,
+        -98.73946632745674
+      ],
+      "height": 1.0250000000000001,
+      "yaw": 18.67542284726571,
+      "prefix": "EG Oasis Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -36.950644980541,
+        0,
+        -124.99182199610985
+      ],
+      "height": 1.06,
+      "yaw": 21.060628923230517,
+      "prefix": "EG Oasis Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -25.905001395988272,
+        0,
+        122.59396858422477
+      ],
+      "height": 0.92,
+      "yaw": 22.964184390293358,
+      "prefix": "EG Oasis Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -26.46782777813683,
+        0,
+        95.12239893804974
+      ],
+      "height": 0.9550000000000001,
+      "yaw": 25.09962673756866,
+      "prefix": "EG Oasis Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -25.247372464355166,
+        0,
+        55.66304460003683
+      ],
+      "height": 0.99,
+      "yaw": 27.433593251960318,
+      "prefix": "EG Oasis Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -24.701169776253973,
+        0,
+        30.056342466558153
+      ],
+      "height": 1.0250000000000001,
+      "yaw": 30.08495615752731,
+      "prefix": "EG Oasis Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -25.76276337399881,
+        0,
+        0.48899318950075954
+      ],
+      "height": 1.06,
+      "yaw": 32.07721705572898,
+      "prefix": "EG Oasis Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -23.7675234980285,
+        0,
+        -20.49211850624958
+      ],
+      "height": 0.92,
+      "yaw": 34.603842240824996,
+      "prefix": "EG Oasis Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -25.65757987707247,
+        0,
+        -47.44297794103591
+      ],
+      "height": 0.9550000000000001,
+      "yaw": 36.57146685328779,
+      "prefix": "EG Oasis Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -24.837753048957087,
+        0,
+        -74.23220287506878
+      ],
+      "height": 0.99,
+      "yaw": 38.9204939287465,
+      "prefix": "EG Oasis Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -23.31054302042139,
+        0,
+        -97.99354352986819
+      ],
+      "height": 1.0250000000000001,
+      "yaw": 41.78183999618886,
+      "prefix": "EG Oasis Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -23.315930422303023,
+        0,
+        -127.51884572824825
+      ],
+      "height": 1.06,
+      "yaw": 43.54183305592217,
+      "prefix": "EG Oasis Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        7.006740664675902,
+        0,
+        119.80920411276458
+      ],
+      "height": 0.92,
+      "yaw": 45.831363208025714,
+      "prefix": "EG Oasis Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        5.027517145268256,
+        0,
+        95.36581421804375
+      ],
+      "height": 0.9550000000000001,
+      "yaw": 48.25408874391469,
+      "prefix": "EG Oasis Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        4.301994236392717,
+        0,
+        56.513636921173934
+      ],
+      "height": 0.99,
+      "yaw": 50.702664420320225,
+      "prefix": "EG Oasis Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        5.910962607461194,
+        0,
+        28.13921150186878
+      ],
+      "height": 1.0250000000000001,
+      "yaw": 52.655851828432624,
+      "prefix": "EG Oasis Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        6.820091336358805,
+        0,
+        2.0052568203593237
+      ],
+      "height": 1.06,
+      "yaw": 55.52520610434504,
+      "prefix": "EG Oasis Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        4.368391766576588,
+        0,
+        -21.23336818176008
+      ],
+      "height": 0.92,
+      "yaw": 57.57067092868359,
+      "prefix": "EG Oasis Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        5.073922345695513,
+        0,
+        -47.938686058089154
+      ],
+      "height": 0.9550000000000001,
+      "yaw": 59.92455725457987,
+      "prefix": "EG Oasis Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        7.124562349526157,
+        0,
+        -75.35206243843058
+      ],
+      "height": 0.99,
+      "yaw": 61.75930358815342,
+      "prefix": "EG Oasis Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        6.130269583570162,
+        0,
+        -100.06893761807831
+      ],
+      "height": 1.0250000000000001,
+      "yaw": 64.4935006749596,
+      "prefix": "EG Oasis Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        7.217115380238667,
+        0,
+        -125.04795916063699
+      ],
+      "height": 1.06,
+      "yaw": 66.38121323348861,
+      "prefix": "EG Oasis Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        19.384189770812856,
+        0,
+        121.7049814836642
+      ],
+      "height": 0.92,
+      "yaw": 68.87727674445757,
+      "prefix": "EG Oasis Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        17.757319542168386,
+        0,
+        95.63449834323686
+      ],
+      "height": 0.9550000000000001,
+      "yaw": 71.16964096690238,
+      "prefix": "EG Oasis Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        19.708675399690645,
+        0,
+        56.34133384155449
+      ],
+      "height": 0.99,
+      "yaw": 73.47842486818668,
+      "prefix": "EG Oasis Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        19.76613916535885,
+        0,
+        27.39724693129271
+      ],
+      "height": 1.0250000000000001,
+      "yaw": 76.23512120659197,
+      "prefix": "EG Oasis Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        17.163600482667142,
+        0,
+        4.184886042459551
+      ],
+      "height": 1.06,
+      "yaw": 77.83532861105283,
+      "prefix": "EG Oasis Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        16.864307723817046,
+        0,
+        -21.66275637053863
+      ],
+      "height": 0.92,
+      "yaw": 80.14874626180723,
+      "prefix": "EG Oasis Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        19.37888794056157,
+        0,
+        -45.82786186209546
+      ],
+      "height": 0.9550000000000001,
+      "yaw": 82.6629619676064,
+      "prefix": "EG Oasis Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        18,
+        0,
+        -74
+      ],
+      "height": 0.99,
+      "yaw": 85.1,
+      "prefix": "EG Oasis Palm Photo"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        17.097953906151304,
+        0,
+        -98.69347609917321
+      ],
+      "height": 1.0250000000000001,
+      "yaw": 87.329508007113,
+      "prefix": "EG Oasis Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        18.290360499318563,
+        0,
+        -126.5847931328821
+      ],
+      "height": 1.06,
+      "yaw": 89.5727456727077,
+      "prefix": "EG Oasis Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        34.63797940616562,
+        0,
+        121.76308707944568
+      ],
+      "height": 0.92,
+      "yaw": 91.61006686741602,
+      "prefix": "EG Oasis Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        34.44105787597821,
+        0,
+        96.6306283306123
+      ],
+      "height": 0.9550000000000001,
+      "yaw": 94.23639831576462,
+      "prefix": "EG Oasis Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        34.279110922829574,
+        0,
+        54.318564277235986
+      ],
+      "height": 0.99,
+      "yaw": 96.58567907810587,
+      "prefix": "EG Oasis Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        33.337463931578796,
+        0,
+        29.777138546564025
+      ],
+      "height": 1.0250000000000001,
+      "yaw": 99.12210325190037,
+      "prefix": "EG Oasis Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        34.1582978559998,
+        0,
+        3.3598766306848304
+      ],
+      "height": 1.06,
+      "yaw": 100.93857152154585,
+      "prefix": "EG Oasis Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        33.214888177353885,
+        0,
+        -21.912705376897293
+      ],
+      "height": 0.92,
+      "yaw": 103.31869828862531,
+      "prefix": "EG Oasis Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        33.38397907862611,
+        0,
+        -49.07601242848813
+      ],
+      "height": 0.9550000000000001,
+      "yaw": 105.43043272995935,
+      "prefix": "EG Oasis Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        35.19008877535055,
+        0,
+        -72.12564679615542
+      ],
+      "height": 0.99,
+      "yaw": 107.90775126615551,
+      "prefix": "EG Oasis Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        34.63299267579638,
+        0,
+        -102.11440988809082
+      ],
+      "height": 1.0250000000000001,
+      "yaw": 110.41131845415742,
+      "prefix": "EG Oasis Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        34.04967052067227,
+        0,
+        -124.41332457688438
+      ],
+      "height": 1.06,
+      "yaw": 112.33848937765156,
+      "prefix": "EG Oasis Palm"
+    },
+    {
+      "slug": "olive-tree",
+      "position": [
+        -33.68691611763163,
+        0,
+        15.001506012945152
+      ],
+      "height": 1,
+      "yaw": -0.033027452984629835,
+      "prefix": "EG Oasis Olive"
+    },
+    {
+      "slug": "olive-tree",
+      "position": [
+        -31.110920861927653,
+        0,
+        -38.09152159681883
+      ],
+      "height": 1,
+      "yaw": 1.3709938066314185,
+      "prefix": "EG Oasis Olive"
+    },
+    {
+      "slug": "olive-tree",
+      "position": [
+        6.286025644377594,
+        0,
+        -27.317768639017903
+      ],
+      "height": 1,
+      "yaw": 2.2984158383020494,
+      "prefix": "EG Oasis Olive"
+    },
+    {
+      "slug": "olive-tree",
+      "position": [
+        36.15840623915964,
+        0,
+        -34.77089834426197
+      ],
+      "height": 1,
+      "yaw": 3.268982626953845,
+      "prefix": "EG Oasis Olive"
+    },
+    {
+      "slug": "olive-tree",
+      "position": [
+        10.179733109836583,
+        0,
+        38.48664375803874
+      ],
+      "height": 1,
+      "yaw": 3.934074227220174,
+      "prefix": "EG Oasis Olive"
+    },
+    {
+      "slug": "olive-tree",
+      "position": [
+        35.29514705454405,
+        0,
+        11.04045739730351
+      ],
+      "height": 1,
+      "yaw": 4.757678939993794,
+      "prefix": "EG Oasis Olive"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -53.33215697834663,
+        0,
+        -149.1969943330014
+      ],
+      "height": 0.9897255379773569,
+      "yaw": -0.0604739793625072,
+      "prefix": "EG Oasis Background Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -49.827259519068264,
+        0,
+        -169.53795397033213
+      ],
+      "height": 0.8826475718783203,
+      "yaw": 1.5568450429719225,
+      "prefix": "EG Oasis Background Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -38.010381324441234,
+        0,
+        -149.79416410717278
+      ],
+      "height": 0.8961379490160533,
+      "yaw": 3.2722511114823853,
+      "prefix": "EG Oasis Background Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -36.14881654991227,
+        0,
+        -167.9835001067327
+      ],
+      "height": 0.9203404164835618,
+      "yaw": 5.045785164062631,
+      "prefix": "EG Oasis Background Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -20.932919752172147,
+        0,
+        -149.89433792371346
+      ],
+      "height": 1.014727931159276,
+      "yaw": 6.487635976371635,
+      "prefix": "EG Oasis Background Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -22.55726937734707,
+        0,
+        -166.48216657150888
+      ],
+      "height": 0.8676529376510567,
+      "yaw": 8.681144020339765,
+      "prefix": "EG Oasis Background Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -8.847868247187339,
+        0,
+        -150.9266284740066
+      ],
+      "height": 0.9411179874659077,
+      "yaw": 10.508885567838048,
+      "prefix": "EG Oasis Background Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -7.067736315066003,
+        0,
+        -168.19243706402645
+      ],
+      "height": 0.9795682786757544,
+      "yaw": 12.289131285464256,
+      "prefix": "EG Oasis Background Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        9.252359074597921,
+        0,
+        -148.33331588838436
+      ],
+      "height": 0.8764389766464069,
+      "yaw": 13.540996714732707,
+      "prefix": "EG Oasis Background Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        7.826306405165454,
+        0,
+        -170.81888379614784
+      ],
+      "height": 1.090645707287822,
+      "yaw": 15.009290305496222,
+      "prefix": "EG Oasis Background Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        25.3876338988925,
+        0,
+        -152.0069745064575
+      ],
+      "height": 0.8756565790094466,
+      "yaw": 16.676220991295246,
+      "prefix": "EG Oasis Background Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        24.227839353996966,
+        0,
+        -169.4929503379575
+      ],
+      "height": 0.9879835703013531,
+      "yaw": 18.7910888723224,
+      "prefix": "EG Oasis Background Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        41.57483049573679,
+        0,
+        -145.75397175415662
+      ],
+      "height": 1.0894850465984547,
+      "yaw": 20.112150450275657,
+      "prefix": "EG Oasis Background Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        39.71632305091579,
+        0,
+        -172.1893602261296
+      ],
+      "height": 0.9778121310243009,
+      "yaw": 22.23529769687071,
+      "prefix": "EG Oasis Background Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        51.90989202639159,
+        0,
+        -148.12705458217707
+      ],
+      "height": 1.0073196471879564,
+      "yaw": 24.137060091364816,
+      "prefix": "EG Oasis Background Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        57.551535059898505,
+        0,
+        -167.83096042266484
+      ],
+      "height": 0.9493069333549995,
+      "yaw": 25.205752438614248,
+      "prefix": "EG Oasis Background Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -42.80301992609334,
+        0,
+        45.26282308509996
+      ],
+      "height": 1.0776992942342052,
+      "yaw": 26.95039697710848,
+      "prefix": "EG Oasis Background Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -42.55695953980011,
+        0,
+        12.42046426127648
+      ],
+      "height": 1.0393537649642801,
+      "yaw": 29.13924174162508,
+      "prefix": "EG Oasis Background Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -42.32367999101797,
+        0,
+        -14.463467448996186
+      ],
+      "height": 0.9250011917441945,
+      "yaw": 30.548533333995916,
+      "prefix": "EG Oasis Background Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -40.04868497101289,
+        0,
+        -38.70977499530758
+      ],
+      "height": 1.0322364257911856,
+      "yaw": 32.695500439691656,
+      "prefix": "EG Oasis Background Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -43.1710215112226,
+        0,
+        -65.51363998815253
+      ],
+      "height": 1.032715445091869,
+      "yaw": 33.74718487790258,
+      "prefix": "EG Oasis Background Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -41.24281656783717,
+        0,
+        -104.83912018941488
+      ],
+      "height": 0.9463447839893515,
+      "yaw": 35.66736309076824,
+      "prefix": "EG Oasis Background Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        44.261096758199706,
+        0,
+        46.17537106752185
+      ],
+      "height": 0.980968697240318,
+      "yaw": 37.00106172187681,
+      "prefix": "EG Oasis Background Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        43.09101296352367,
+        0,
+        18.397641429916234
+      ],
+      "height": 1.0031791409384807,
+      "yaw": 39.19311771648221,
+      "prefix": "EG Oasis Background Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        44.50791134996689,
+        0,
+        -9.917362832036888
+      ],
+      "height": 1.0314150063368956,
+      "yaw": 40.7064037477621,
+      "prefix": "EG Oasis Background Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        42.727786486324156,
+        0,
+        -40.363137092986534
+      ],
+      "height": 0.8938834556106009,
+      "yaw": 42.49127839390065,
+      "prefix": "EG Oasis Background Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        45.49418450389784,
+        0,
+        -67.68183096288719
+      ],
+      "height": 1.0987438302871382,
+      "yaw": 44.34702822222745,
+      "prefix": "EG Oasis Background Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        45.23780381287792,
+        0,
+        -102.06402654727505
+      ],
+      "height": 0.9633185879014114,
+      "yaw": 45.74196172688558,
+      "prefix": "EG Oasis Background Palm"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        28.227920275745248,
+        0,
+        114.80851820382199
+      ],
+      "height": 0.9503758414933258,
+      "yaw": 4.068828511580899,
+      "prefix": "EG Oasis Village Grove"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -36.81889460727452,
+        0,
+        102.16435342608912
+      ],
+      "height": 0.8324182293774323,
+      "yaw": 5.899919365519503,
+      "prefix": "EG Oasis Village Grove"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        33.30914417861146,
+        0,
+        112.1545458178242
+      ],
+      "height": 1.05813976442959,
+      "yaw": 1.1120691820968067,
+      "prefix": "EG Oasis Village Grove"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -40.13850943074752,
+        0,
+        96.30511224682925
+      ],
+      "height": 1.0561141033173422,
+      "yaw": 0.5797525988858028,
+      "prefix": "EG Oasis Village Grove"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        26.966328396498646,
+        0,
+        112.45261422872736
+      ],
+      "height": 1.0362071424384733,
+      "yaw": 3.9867215504873683,
+      "prefix": "EG Oasis Village Grove"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -31.459646802750182,
+        0,
+        92.46371190663757
+      ],
+      "height": 1.049413777285773,
+      "yaw": 4.820058436963829,
+      "prefix": "EG Oasis Village Grove"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        27.786100548358625,
+        0,
+        112.66880825649642
+      ],
+      "height": 0.8642350411411687,
+      "yaw": 6.218717663331577,
+      "prefix": "EG Oasis Village Grove"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -41.60019134398486,
+        0,
+        91.35349140982174
+      ],
+      "height": 0.9715980913247513,
+      "yaw": 3.1507811682014433,
+      "prefix": "EG Oasis Village Grove"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        37.74190533858325,
+        0,
+        108.03115045703618
+      ],
+      "height": 0.9434280115179667,
+      "yaw": 0.7919880704251072,
+      "prefix": "EG Oasis Village Grove"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -29.012426369787285,
+        0,
+        96.27702632745721
+      ],
+      "height": 0.824832152083904,
+      "yaw": 3.791992022692098,
+      "prefix": "EG Oasis Village Grove"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        28.263761485227732,
+        0,
+        83.83584952988812
+      ],
+      "height": 1.0477431552662833,
+      "yaw": 0.8920372716866442,
+      "prefix": "EG Oasis Village Grove"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -33.445237045415844,
+        0,
+        100.62630730948547
+      ],
+      "height": 0.9183968348034747,
+      "yaw": 0.7226144148299415,
+      "prefix": "EG Oasis Village Grove"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        27.718048093257337,
+        0,
+        110.73947748038086
+      ],
+      "height": 1.039071025588968,
+      "yaw": 0.8940637218923807,
+      "prefix": "EG Oasis Village Grove"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -28.755397778839853,
+        0,
+        97.8431925024454
+      ],
+      "height": 1.0058480891101762,
+      "yaw": 4.998014898531556,
+      "prefix": "EG Oasis Village Grove"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        28.859460722589713,
+        0,
+        90.52494635346612
+      ],
+      "height": 0.9241129031908218,
+      "yaw": 3.128062178960976,
+      "prefix": "EG Oasis Village Grove"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -36.393872109930236,
+        0,
+        111.29056248422827
+      ],
+      "height": 0.8204140451307073,
+      "yaw": 4.149271363319886,
+      "prefix": "EG Oasis Village Grove"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        41.61994371196776,
+        0,
+        105.77985175837159
+      ],
+      "height": 1.0125070171270234,
+      "yaw": 0.5822723481319557,
+      "prefix": "EG Oasis Village Grove"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -31.40637213556683,
+        0,
+        98.43015921660975
+      ],
+      "height": 0.9908482082244994,
+      "yaw": 2.628378677611374,
+      "prefix": "EG Oasis Village Grove"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        32.64994326673743,
+        0,
+        98.86125218468057
+      ],
+      "height": 0.9245075323602296,
+      "yaw": 2.7627103281179757,
+      "prefix": "EG Oasis Village Grove"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -34.74930447405701,
+        0,
+        112.17178518349175
+      ],
+      "height": 0.975564906542342,
+      "yaw": 1.9683842739498036,
+      "prefix": "EG Oasis Village Grove"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        26.876805445146353,
+        0,
+        109.95393780766184
+      ],
+      "height": 0.8293015348472579,
+      "yaw": 5.141319838489556,
+      "prefix": "EG Oasis Village Grove"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -37.233868198717445,
+        0,
+        80.63114766279924
+      ],
+      "height": 0.9459037149169176,
+      "yaw": 5.107998482870924,
+      "prefix": "EG Oasis Village Grove"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        26.401666686439548,
+        0,
+        90.75154851840989
+      ],
+      "height": 0.9626104592453696,
+      "yaw": 5.876195550557498,
+      "prefix": "EG Oasis Village Grove"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -30.96547317317605,
+        0,
+        80.44239223615497
+      ],
+      "height": 0.91310139010359,
+      "yaw": 5.413600737459685,
+      "prefix": "EG Oasis Village Grove"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        31.883958157251417,
+        0,
+        105.07899870401151
+      ],
+      "height": 1.0238110311846413,
+      "yaw": 0.8146019372916883,
+      "prefix": "EG Oasis Village Grove"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -27.16046727038279,
+        0,
+        109.04768980707608
+      ],
+      "height": 0.9817540148206035,
+      "yaw": 5.303639619221933,
+      "prefix": "EG Oasis Village Grove"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        31.694692567198025,
+        0,
+        96.91208931652031
+      ],
+      "height": 0.827497188692731,
+      "yaw": 2.9955891597462965,
+      "prefix": "EG Oasis Village Grove"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -38.367380490890845,
+        0,
+        98.68149516758962
+      ],
+      "height": 0.8216616528299361,
+      "yaw": 2.5584700885928324,
+      "prefix": "EG Oasis Village Grove"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        26.15953125417144,
+        0,
+        82.35522694871732
+      ],
+      "height": 1.0023042376675702,
+      "yaw": 5.296134985704155,
+      "prefix": "EG Oasis Village Grove"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -33.71112914752024,
+        0,
+        90.51219086344801
+      ],
+      "height": 0.9915064283253848,
+      "yaw": 5.374389127514554,
+      "prefix": "EG Oasis Village Grove"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        108.16334155975315,
+        0,
+        -28.244769711928257
+      ],
+      "height": 1.0126291287852431,
+      "yaw": 3.849403044946574,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -138.08511585527557,
+        0,
+        -58.90834070248107
+      ],
+      "height": 0.922957665739172,
+      "yaw": 2.3900217968889974,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        125.86787726974705,
+        0,
+        -178.8965422613429
+      ],
+      "height": 0.8317889929509964,
+      "yaw": 2.3152567127232144,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -88.72213279302285,
+        0,
+        -176.41949243261485
+      ],
+      "height": 0.9049880468490901,
+      "yaw": 4.128417066859373,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        130.30817996347668,
+        0,
+        -160.893216135053
+      ],
+      "height": 0.9132362831984224,
+      "yaw": 1.487000897120923,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -111.32270766715172,
+        0,
+        -53.31526652367603
+      ],
+      "height": 0.8031606081038842,
+      "yaw": 0.5622722201963786,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        86.23045457694474,
+        0,
+        49.087182317968654
+      ],
+      "height": 0.8373889649776061,
+      "yaw": 5.219427254230801,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -85.84168423142921,
+        0,
+        91.41417339459065
+      ],
+      "height": 1.0197850032471936,
+      "yaw": 3.053798226269649,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        117.38008006988917,
+        0,
+        -165.93604738321673
+      ],
+      "height": 0.8513966415387696,
+      "yaw": 3.6202367283244206,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -121.6607406718955,
+        0,
+        -197.12281760649927
+      ],
+      "height": 0.8394386521083057,
+      "yaw": 3.203805892938836,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        136.6321125840608,
+        0,
+        -4.97800271909847
+      ],
+      "height": 0.9397296630794711,
+      "yaw": 1.310610056626802,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -91.8349495510729,
+        0,
+        -95.52174473963392
+      ],
+      "height": 0.8722299946519467,
+      "yaw": 2.431782533524842,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        107.24811349669059,
+        0,
+        42.82231462017225
+      ],
+      "height": 0.8342964219141096,
+      "yaw": 0.8551259028027106,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -90.00902660169474,
+        0,
+        32.44461582404301
+      ],
+      "height": 0.9331984905520122,
+      "yaw": 4.083518020114171,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        127.70561408922703,
+        0,
+        64.15973081839792
+      ],
+      "height": 0.8424547478731826,
+      "yaw": 5.80150466117789,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -136.94762739943025,
+        0,
+        -142.33916759069723
+      ],
+      "height": 1.019599923222268,
+      "yaw": 4.867559369953014,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        72.98108830930182,
+        0,
+        23.703096282682992
+      ],
+      "height": 0.8317889927954016,
+      "yaw": 2.035277491031108,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -101.08115229025678,
+        0,
+        -198.19482915479094
+      ],
+      "height": 0.9568704012380193,
+      "yaw": 0.37164988995241155,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        138.20302092059032,
+        0,
+        140.0060631676319
+      ],
+      "height": 0.9928883979123435,
+      "yaw": 0.9251413554725137,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -79.7004650187068,
+        0,
+        -46.966097431222295
+      ],
+      "height": 0.805211899520426,
+      "yaw": 3.1403373007988082,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        84.8904319707829,
+        0,
+        34.04556939542883
+      ],
+      "height": 0.9536770738384405,
+      "yaw": 3.2553857038768417,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -127.9836316047043,
+        0,
+        70.0082623964322
+      ],
+      "height": 0.9623735957679792,
+      "yaw": 1.2311470424126905,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        119.73353019820995,
+        0,
+        -68.16864571199247
+      ],
+      "height": 0.8655272542927646,
+      "yaw": 4.9173700644577805,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -78.84447908295407,
+        0,
+        -56.61706316330404
+      ],
+      "height": 0.830609980478996,
+      "yaw": 4.393798084483087,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        101.06756964166817,
+        0,
+        139.8702469477122
+      ],
+      "height": 0.9786710203148716,
+      "yaw": 1.0087793742256754,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -98.61121646855173,
+        0,
+        22.590106693945643
+      ],
+      "height": 0.9418672186687521,
+      "yaw": 2.736319689119686,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        135.54166480287506,
+        0,
+        94.90974628437698
+      ],
+      "height": 0.8267374465637017,
+      "yaw": 0.6742965848832038,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -115.99123013826082,
+        0,
+        31.96864139985476
+      ],
+      "height": 1.0098787245415426,
+      "yaw": 1.3407758952169364,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        81.80703390914528,
+        0,
+        -193.28712012923464
+      ],
+      "height": 0.9366655503844927,
+      "yaw": 4.187765838872943,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -100.96117429450487,
+        0,
+        42.68614698613487
+      ],
+      "height": 0.9034442085577896,
+      "yaw": 1.3076595649497171,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        87.79691396131962,
+        0,
+        -144.23804640371287
+      ],
+      "height": 0.9083413657137782,
+      "yaw": 1.299899006976332,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -140.2209512159082,
+        0,
+        103.71254030508061
+      ],
+      "height": 0.9719081793327239,
+      "yaw": 0.7083046141477382,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        95.47934365942442,
+        0,
+        -116.92363458284612
+      ],
+      "height": 1.0326703617723867,
+      "yaw": 3.9774348664621355,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -113.92246220876515,
+        0,
+        30.632247502244212
+      ],
+      "height": 0.9619450878654101,
+      "yaw": 0.6317279942808479,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        141.22740079713213,
+        0,
+        141.01777194069064
+      ],
+      "height": 0.9648192266053399,
+      "yaw": 2.873029052008848,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -126.00631936345032,
+        0,
+        -198.650417495082
+      ],
+      "height": 0.8359839660980233,
+      "yaw": 3.739767360254807,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        106.42200347555607,
+        0,
+        128.25254989173436
+      ],
+      "height": 1.0147449972524505,
+      "yaw": 2.918650546867026,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -101.7178205381088,
+        0,
+        4.7743657016093834
+      ],
+      "height": 0.936069664590638,
+      "yaw": 6.0415969421713855,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        82.3086592766125,
+        0,
+        -73.61074569035927
+      ],
+      "height": 0.9436366075134299,
+      "yaw": 1.5367512427258059,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -99.2951077484224,
+        0,
+        -111.88673445393506
+      ],
+      "height": 0.8402866043209423,
+      "yaw": 5.472784195550575,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        70.99614742215141,
+        0,
+        137.30645401504125
+      ],
+      "height": 1.0463059649909918,
+      "yaw": 2.928484169438465,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -86.11450442508703,
+        0,
+        -86.53764433289139
+      ],
+      "height": 0.8733600559685528,
+      "yaw": 5.894981022238214,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        97.71940165234581,
+        0,
+        -121.65803173604601
+      ],
+      "height": 0.9775345678102191,
+      "yaw": 3.0000210140938615,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -91.5265721027781,
+        0,
+        -96.80800101131875
+      ],
+      "height": 0.9595866663109437,
+      "yaw": 3.1443659097499337,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        125.0009333575506,
+        0,
+        -175.03536446938804
+      ],
+      "height": 0.909911691129752,
+      "yaw": 1.193814911221958,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -126.65794308142682,
+        0,
+        -8.94845583033711
+      ],
+      "height": 0.8240486732799209,
+      "yaw": 1.6752526605205962,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        120.11626004539346,
+        0,
+        88.31796173032996
+      ],
+      "height": 0.8946882411803214,
+      "yaw": 5.558534334580865,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -92.90464218723162,
+        0,
+        -152.87545749373115
+      ],
+      "height": 0.9063903816382629,
+      "yaw": 5.290678237397723,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        128.09106753688982,
+        0,
+        90.16700939681323
+      ],
+      "height": 0.9725071936122479,
+      "yaw": 2.929670175015487,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -80.75660986135023,
+        0,
+        98.21134546496268
+      ],
+      "height": 0.8985293081742819,
+      "yaw": 4.110601238882349,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        141.1101095295212,
+        0,
+        134.6364465303522
+      ],
+      "height": 0.9281036060147208,
+      "yaw": 4.894051803926587,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -73.21204218920111,
+        0,
+        143.65177588241602
+      ],
+      "height": 1.0155583060542082,
+      "yaw": 0.6389513716840987,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        92.52050815573878,
+        0,
+        18.959486346484965
+      ],
+      "height": 0.8512886986286679,
+      "yaw": 3.075207697928226,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -107.8487237508935,
+        0,
+        114.64462877298496
+      ],
+      "height": 0.8610051391725178,
+      "yaw": 3.7502502501289707,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        85.06088305833552,
+        0,
+        -19.634115818529835
+      ],
+      "height": 0.8083412278182729,
+      "yaw": 1.90581330882781,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -117.02642376337647,
+        0,
+        -15.632987864691415
+      ],
+      "height": 1.0276345509570386,
+      "yaw": 2.9358920769771255,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        133.08951752695938,
+        0,
+        36.47022025514315
+      ],
+      "height": 1.0475254013615403,
+      "yaw": 3.8149337241110377,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -136.16057068467944,
+        0,
+        -13.061238521915584
+      ],
+      "height": 0.8598232997625492,
+      "yaw": 5.372484592453926,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        108.68446321267459,
+        0,
+        -20.958065563882798
+      ],
+      "height": 0.8642255981440541,
+      "yaw": 3.0416600173555968,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -76.62622309532665,
+        0,
+        45.68301481959978
+      ],
+      "height": 0.8787204409142532,
+      "yaw": 0.3399002293841736,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        125.78735040053076,
+        0,
+        -56.88485963792655
+      ],
+      "height": 0.8903970637420896,
+      "yaw": 2.4852540306845823,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -112.81768881077963,
+        0,
+        -108.42251773298909
+      ],
+      "height": 0.881355935686743,
+      "yaw": 3.607945665185879,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        133.23563144070295,
+        0,
+        136.49663346163828
+      ],
+      "height": 0.871899236453288,
+      "yaw": 3.0930699131775774,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -116.16060352798935,
+        0,
+        -135.76711030332837
+      ],
+      "height": 0.9159717495734999,
+      "yaw": 4.610372874254859,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        108.30524286927914,
+        0,
+        -149.29162128897548
+      ],
+      "height": 0.9725929571914997,
+      "yaw": 1.1137151560421492,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -78.56255626437299,
+        0,
+        112.80752627523026
+      ],
+      "height": 1.003422485069359,
+      "yaw": 0.2565797699050826,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        78.72799617456491,
+        0,
+        -155.79905604618034
+      ],
+      "height": 0.9909122844106947,
+      "yaw": 3.54545492612865,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -118.53343049874732,
+        0,
+        129.62085609997644
+      ],
+      "height": 0.8334334847757097,
+      "yaw": 5.756026808841827,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        82.26307018209287,
+        0,
+        83.61524305958551
+      ],
+      "height": 0.8061797178946929,
+      "yaw": 1.6373212521327019,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -107.33591720776938,
+        0,
+        14.502738283809691
+      ],
+      "height": 0.801109528404534,
+      "yaw": 1.7944872612037144,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        120.37446664987422,
+        0,
+        58.79965807593311
+      ],
+      "height": 0.96654457408814,
+      "yaw": 0.6831933824122156,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -84.62751947273068,
+        0,
+        -100.10163194173808
+      ],
+      "height": 0.9253351566492458,
+      "yaw": 1.7563403619528313,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        128.77027042641618,
+        0,
+        -92.44465033628813
+      ],
+      "height": 1.0017682965306502,
+      "yaw": 0.23877943054820136,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -122.73434527649704,
+        0,
+        -34.788611526520214
+      ],
+      "height": 0.8713480918830738,
+      "yaw": 0.8950081565157094,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        114.16272889897549,
+        0,
+        -97.35734799620734
+      ],
+      "height": 0.8200132404677529,
+      "yaw": 5.7998228525054465,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -118.36906857503998,
+        0,
+        66.76639807779617
+      ],
+      "height": 1.0078595482797974,
+      "yaw": 3.8124611583459167,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        81.5861392368875,
+        0,
+        117.96911227282237
+      ],
+      "height": 0.9841243305225398,
+      "yaw": 0.9890186620136023,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -88.20162514487868,
+        0,
+        20.164723166887427
+      ],
+      "height": 0.8621418534747213,
+      "yaw": 0.07612861694820001,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        83.76819079683582,
+        0,
+        40.83894741177656
+      ],
+      "height": 0.8456390480622701,
+      "yaw": 4.402176391633301,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -127.02725182532839,
+        0,
+        -9.960805806772754
+      ],
+      "height": 0.9028550837430778,
+      "yaw": 5.775285226373356,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        129.98278023521667,
+        0,
+        -54.91341011037011
+      ],
+      "height": 1.0412057636532521,
+      "yaw": 5.3320869632526,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -98.18297225007223,
+        0,
+        -126.67394247898041
+      ],
+      "height": 0.9970788620494645,
+      "yaw": 0.3183364162931047,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        130.9888821018191,
+        0,
+        113.38568934565706
+      ],
+      "height": 0.8100398427109893,
+      "yaw": 3.332999093246062,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -95.9841003840887,
+        0,
+        137.27095255750766
+      ],
+      "height": 0.817771736462441,
+      "yaw": 0.9867937699949436,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        103.72075936663515,
+        0,
+        -77.76035494700187
+      ],
+      "height": 1.0467925549424943,
+      "yaw": 4.486042046730334,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -144.2816808420066,
+        0,
+        123.8940318780896
+      ],
+      "height": 0.8025494838858078,
+      "yaw": 1.8913982436296022,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        100.82616791717433,
+        0,
+        85.55310683168022
+      ],
+      "height": 0.8408643591431012,
+      "yaw": 0.9808047502357193,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -125.73013577053757,
+        0,
+        23.406591316908504
+      ],
+      "height": 0.8707985581130782,
+      "yaw": 1.7519057622122807,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        93.94178340672546,
+        0,
+        -133.5954371110481
+      ],
+      "height": 1.0264883735907389,
+      "yaw": 0.9990036924027996,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -107.88995046009872,
+        0,
+        -76.09512085491974
+      ],
+      "height": 0.8189428828942469,
+      "yaw": 6.278394662641292,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        117.9306125829553,
+        0,
+        -67.359731655882
+      ],
+      "height": 0.920994840127257,
+      "yaw": 3.6455193624005404,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -76.76817323537342,
+        0,
+        -27.125565220819738
+      ],
+      "height": 1.03747131148754,
+      "yaw": 5.268323885609515,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        127.12258226239753,
+        0,
+        -97.21492922603767
+      ],
+      "height": 0.8403588629786388,
+      "yaw": 0.2676864968224056,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -134.01832093706125,
+        0,
+        111.1495963403159
+      ],
+      "height": 0.9709653582573904,
+      "yaw": 1.6158986133649624,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        123.88337562804088,
+        0,
+        -190.59567152387564
+      ],
+      "height": 0.8666973276047021,
+      "yaw": 3.700603381516852,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -124.52917211575382,
+        0,
+        -1.1221807269203907
+      ],
+      "height": 1.0054754531829246,
+      "yaw": 0.7378217410309957,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        132.9912469727094,
+        0,
+        141.5162832673028
+      ],
+      "height": 1.0330950358144424,
+      "yaw": 4.662583609852105,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -109.95278695664403,
+        0,
+        -52.905991856971525
+      ],
+      "height": 0.9486112062243159,
+      "yaw": 5.08607732904357,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        117.0895511061961,
+        0,
+        -104.40213788682027
+      ],
+      "height": 1.0080536665877506,
+      "yaw": 2.5217289707633164,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -101.417480873701,
+        0,
+        49.061886298222134
+      ],
+      "height": 0.9340006490280669,
+      "yaw": 0.03763131373812498,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        88.47608373033486,
+        0,
+        -209.96517256427026
+      ],
+      "height": 0.8109324731900501,
+      "yaw": 3.975345614823738,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -84.67451181228577,
+        0,
+        -77.35264008678135
+      ],
+      "height": 0.9478938417160522,
+      "yaw": 5.973453913145452,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        102.69314309329937,
+        0,
+        -127.95523747004641
+      ],
+      "height": 0.8918845907079546,
+      "yaw": 0.1936111403368755,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -140.55036995958858,
+        0,
+        -18.41898843745429
+      ],
+      "height": 0.8970493126606642,
+      "yaw": 1.681762560176916,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        135.32791356688244,
+        0,
+        119.95865806051125
+      ],
+      "height": 0.9649370696566786,
+      "yaw": 0.3375173378721942,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -99.8991352030792,
+        0,
+        -20.29796318072198
+      ],
+      "height": 0.9900389283245971,
+      "yaw": 3.856907638987012,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        134.54010183221413,
+        0,
+        -6.714418550877895
+      ],
+      "height": 0.8390025963260574,
+      "yaw": 6.037341037877339,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        -117.79412681780244,
+        0,
+        -26.396710381684215
+      ],
+      "height": 0.8354710670416923,
+      "yaw": 2.8730615100277963,
+      "prefix": "EG Oasis Deep Grove",
+      "detail": "background"
+    }
+  ],
+  "views": [
+    {
+      "id": "source",
+      "position": [
+        -12,
+        1.6,
+        46
+      ],
+      "target": [
+        -16,
+        0.8,
+        42
+      ]
+    },
+    {
+      "id": "farm",
+      "position": [
+        24,
+        1.6,
+        -45
+      ],
+      "target": [
+        18,
+        6,
+        -65
+      ]
+    }
+  ],
+  "revision": "egypt-scenery-v3",
+  "egyptResidents": [
+    {
+      "id": "siwa-01",
+      "model": 4,
+      "role": "resident",
+      "at": [
+        11,
+        120
+      ],
+      "yaw": 3.141592653589793,
+      "behavior": "look"
+    },
+    {
+      "id": "siwa-02",
+      "model": 5,
+      "role": "worker",
+      "at": [
+        -19,
+        43
+      ],
+      "yaw": 3.141592653589793,
+      "behavior": "work"
+    },
+    {
+      "id": "siwa-03",
+      "model": 2,
+      "role": "resident",
+      "at": [
+        -9,
+        53
+      ],
+      "yaw": 3.141592653589793,
+      "behavior": "look"
+    },
+    {
+      "id": "siwa-04",
+      "model": 3,
+      "role": "resident",
+      "at": [
+        34,
+        40
+      ],
+      "yaw": 3.141592653589793,
+      "behavior": "walk",
+      "route": [
+        [
+          34,
+          40
+        ],
+        [
+          34,
+          52
+        ]
+      ]
+    },
+    {
+      "id": "siwa-05",
+      "model": 4,
+      "role": "worker",
+      "at": [
+        39,
+        -31
+      ],
+      "yaw": 3.141592653589793,
+      "behavior": "work"
+    },
+    {
+      "id": "siwa-06",
+      "model": 5,
+      "role": "worker",
+      "at": [
+        12,
+        -40
+      ],
+      "yaw": 3.141592653589793,
+      "behavior": "work"
+    },
+    {
+      "id": "siwa-07",
+      "model": 3,
+      "role": "resident",
+      "at": [
+        31,
+        -104
+      ],
+      "yaw": 3.141592653589793,
+      "behavior": "look"
+    },
+    {
+      "id": "siwa-08",
+      "model": 4,
+      "role": "resident",
+      "at": [
+        29.5,
+        -47.55
+      ],
+      "yaw": 0,
+      "behavior": "look"
+    },
+    {
+      "id": "siwa-09",
+      "model": 1,
+      "role": "resident",
+      "at": [
+        -37,
+        -84
+      ],
+      "yaw": 3.141592653589793,
+      "behavior": "walk",
+      "route": [
+        [
+          -37,
+          -84
+        ],
+        [
+          -37,
+          -72
+        ]
+      ]
+    },
+    {
+      "id": "siwa-palm-weaver",
+      "model": 4,
+      "role": "worker",
+      "at": [
+        27.25,
+        -37.0
+      ],
+      "yaw": -1.5707963267948966,
+      "behavior": "work"
+    }
+  ],
+  "sceneryVersion": 3,
+  "referenceLedger": "data/sources/egypt-scenery-photos-v3.json",
+  "targetLedger": "data/sources/egypt-scenery-imagegen-v3.json",
+  "newMeshyRequests": 0,
+  "id": "eg_siwa",
+  "glb": "/assets/egypt/siwa-nondegenerate-4051a8399a9a.glb",
+  "floorY": 0,
+  "collisionPolygons": [],
+  "signs": [],
+  "provenance": {
+    "geography": "OpenStreetMap recorded 2026-10-01; ODbL; landmark footprint placement only",
+    "layout": "Authored educational corridor; facilities and generic facades are not measured reconstructions",
+    "referenceLedger": "data/sources/egypt-photo-ledger.json",
+    "surfaceLedger": "reports/EGYPT_SURFACES.json"
+  },
+  "cropTopology": {
+    "sourcePath": "public/assets/egypt/siwa.glb",
+    "sourceSha256": "cc3d9bbca8cd66d6945d04f337c1c6984e5b79a9e96f2ee67eee1f3ec757a226",
+    "removedTriangles": 13824
+  },
+  "contentSha256": "4051a8399a9aad0bb4a3e0fbc7fc71520a5c519df6192603191b4da8bb0be467"
+}

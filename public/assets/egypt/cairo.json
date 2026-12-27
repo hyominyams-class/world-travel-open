@@ -1,0 +1,871 @@
+{
+  "spawn": [
+    0,
+    0,
+    72
+  ],
+  "lookAt": [
+    0,
+    2,
+    10
+  ],
+  "walkBounds": {
+    "minX": -13,
+    "maxX": 13,
+    "minZ": -136,
+    "maxZ": 145
+  },
+  "colliders": [
+    {
+      "x": -13.8,
+      "z": -135,
+      "width": 12,
+      "depth": 15.2
+    },
+    {
+      "x": -15.75,
+      "z": -117,
+      "width": 12,
+      "depth": 15.85
+    },
+    {
+      "x": -14.45,
+      "z": -99,
+      "width": 12,
+      "depth": 16.5
+    },
+    {
+      "x": -16.4,
+      "z": -81,
+      "width": 12,
+      "depth": 15.2
+    },
+    {
+      "x": -15.1,
+      "z": -63,
+      "width": 12,
+      "depth": 15.85
+    },
+    {
+      "x": -13.8,
+      "z": -45,
+      "width": 12,
+      "depth": 16.5
+    },
+    {
+      "x": -18,
+      "z": -27,
+      "width": 12,
+      "depth": 15.2
+    },
+    {
+      "x": -18,
+      "z": -9,
+      "width": 12,
+      "depth": 15.85
+    },
+    {
+      "x": -18,
+      "z": 9,
+      "width": 12,
+      "depth": 16.5
+    },
+    {
+      "x": -18,
+      "z": 27,
+      "width": 12,
+      "depth": 15.2
+    },
+    {
+      "x": -18,
+      "z": 45,
+      "width": 12,
+      "depth": 15.85
+    },
+    {
+      "x": -15.75,
+      "z": 63,
+      "width": 12,
+      "depth": 16.5
+    },
+    {
+      "x": -14.45,
+      "z": 81,
+      "width": 12,
+      "depth": 15.2
+    },
+    {
+      "x": -16.4,
+      "z": 99,
+      "width": 12,
+      "depth": 15.85
+    },
+    {
+      "x": -15.1,
+      "z": 117,
+      "width": 12,
+      "depth": 16.5
+    },
+    {
+      "x": -13.8,
+      "z": 135,
+      "width": 12,
+      "depth": 15.2
+    },
+    {
+      "x": 15.1,
+      "z": -135,
+      "width": 12,
+      "depth": 15.2
+    },
+    {
+      "x": 13.8,
+      "z": -117,
+      "width": 12,
+      "depth": 15.85
+    },
+    {
+      "x": 15.75,
+      "z": -99,
+      "width": 12,
+      "depth": 16.5
+    },
+    {
+      "x": 14.45,
+      "z": -81,
+      "width": 12,
+      "depth": 15.2
+    },
+    {
+      "x": 16.4,
+      "z": -63,
+      "width": 12,
+      "depth": 15.85
+    },
+    {
+      "x": 15.1,
+      "z": -45,
+      "width": 12,
+      "depth": 16.5
+    },
+    {
+      "x": 13.8,
+      "z": -27,
+      "width": 12,
+      "depth": 15.2
+    },
+    {
+      "x": 15.75,
+      "z": -9,
+      "width": 12,
+      "depth": 15.85
+    },
+    {
+      "x": 14.45,
+      "z": 9,
+      "width": 12,
+      "depth": 16.5
+    },
+    {
+      "x": 16.4,
+      "z": 27,
+      "width": 12,
+      "depth": 15.2
+    },
+    {
+      "x": 15.1,
+      "z": 45,
+      "width": 12,
+      "depth": 15.85
+    },
+    {
+      "x": 13.8,
+      "z": 63,
+      "width": 12,
+      "depth": 16.5
+    },
+    {
+      "x": 15.75,
+      "z": 81,
+      "width": 12,
+      "depth": 15.2
+    },
+    {
+      "x": 14.45,
+      "z": 99,
+      "width": 12,
+      "depth": 15.85
+    },
+    {
+      "x": 16.4,
+      "z": 117,
+      "width": 12,
+      "depth": 16.5
+    },
+    {
+      "x": 15.1,
+      "z": 135,
+      "width": 12,
+      "depth": 15.2
+    },
+    {
+      "x": -10.8,
+      "z": 12,
+      "width": 1.8,
+      "depth": 2
+    },
+    {
+      "x": -26,
+      "z": 32,
+      "width": 20,
+      "depth": 28
+    }
+  ],
+  "meterPosition": [
+    0,
+    1.65,
+    110
+  ],
+  "egyptTrees": [
+    {
+      "slug": "date-palm",
+      "position": [
+        6.840000000000001,
+        0.4,
+        92
+      ],
+      "height": 0.8,
+      "yaw": 0,
+      "prefix": "EG Cairo Street Tree"
+    },
+    {
+      "slug": "olive-tree",
+      "position": [
+        -8.14,
+        0.4,
+        60
+      ],
+      "height": 0.75,
+      "yaw": 2.2,
+      "prefix": "EG Cairo Street Tree"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        8.79,
+        0.4,
+        32
+      ],
+      "height": 0.8,
+      "yaw": 4.4,
+      "prefix": "EG Cairo Street Tree"
+    },
+    {
+      "slug": "olive-tree",
+      "position": [
+        -6.190000000000001,
+        0.4,
+        -38
+      ],
+      "height": 0.75,
+      "yaw": 6.6000000000000005,
+      "prefix": "EG Cairo Street Tree"
+    },
+    {
+      "slug": "date-palm",
+      "position": [
+        6.840000000000001,
+        0.4,
+        -72
+      ],
+      "height": 0.8,
+      "yaw": 8.8,
+      "prefix": "EG Cairo Street Tree"
+    },
+    {
+      "slug": "olive-tree",
+      "position": [
+        -6.840000000000001,
+        0.4,
+        -105
+      ],
+      "height": 0.75,
+      "yaw": 11,
+      "prefix": "EG Cairo Street Tree"
+    }
+  ],
+  "frontages": [
+    {
+      "side": -1,
+      "z": -135,
+      "x": -7.740000000000001,
+      "height": 8.7
+    },
+    {
+      "side": -1,
+      "z": -117,
+      "x": -9.690000000000001,
+      "height": 13.2
+    },
+    {
+      "side": -1,
+      "z": -99,
+      "x": -8.39,
+      "height": 10.6
+    },
+    {
+      "side": -1,
+      "z": -81,
+      "x": -10.34,
+      "height": 15
+    },
+    {
+      "side": -1,
+      "z": -63,
+      "x": -9.04,
+      "height": 9.4
+    },
+    {
+      "side": -1,
+      "z": -45,
+      "x": -7.740000000000001,
+      "height": 11.8
+    },
+    {
+      "side": -1,
+      "z": -27,
+      "x": -11.940000000000001,
+      "height": 14.1
+    },
+    {
+      "side": -1,
+      "z": -9,
+      "x": -11.940000000000001,
+      "height": 8.7
+    },
+    {
+      "side": -1,
+      "z": 9,
+      "x": -11.940000000000001,
+      "height": 13.2
+    },
+    {
+      "side": -1,
+      "z": 27,
+      "x": -11.940000000000001,
+      "height": 10.6
+    },
+    {
+      "side": -1,
+      "z": 45,
+      "x": -11.940000000000001,
+      "height": 15
+    },
+    {
+      "side": -1,
+      "z": 63,
+      "x": -9.690000000000001,
+      "height": 9.4
+    },
+    {
+      "side": -1,
+      "z": 81,
+      "x": -8.39,
+      "height": 11.8
+    },
+    {
+      "side": -1,
+      "z": 99,
+      "x": -10.34,
+      "height": 14.1
+    },
+    {
+      "side": -1,
+      "z": 117,
+      "x": -9.04,
+      "height": 8.7
+    },
+    {
+      "side": -1,
+      "z": 135,
+      "x": -7.740000000000001,
+      "height": 13.2
+    },
+    {
+      "side": 1,
+      "z": -135,
+      "x": 9.04,
+      "height": 8.7
+    },
+    {
+      "side": 1,
+      "z": -117,
+      "x": 7.740000000000001,
+      "height": 13.2
+    },
+    {
+      "side": 1,
+      "z": -99,
+      "x": 9.690000000000001,
+      "height": 10.6
+    },
+    {
+      "side": 1,
+      "z": -81,
+      "x": 8.39,
+      "height": 15
+    },
+    {
+      "side": 1,
+      "z": -63,
+      "x": 10.34,
+      "height": 9.4
+    },
+    {
+      "side": 1,
+      "z": -45,
+      "x": 9.04,
+      "height": 11.8
+    },
+    {
+      "side": 1,
+      "z": -27,
+      "x": 7.740000000000001,
+      "height": 14.1
+    },
+    {
+      "side": 1,
+      "z": -9,
+      "x": 9.690000000000001,
+      "height": 8.7
+    },
+    {
+      "side": 1,
+      "z": 9,
+      "x": 8.39,
+      "height": 13.2
+    },
+    {
+      "side": 1,
+      "z": 27,
+      "x": 10.34,
+      "height": 10.6
+    },
+    {
+      "side": 1,
+      "z": 45,
+      "x": 9.04,
+      "height": 15
+    },
+    {
+      "side": 1,
+      "z": 63,
+      "x": 7.740000000000001,
+      "height": 9.4
+    },
+    {
+      "side": 1,
+      "z": 81,
+      "x": 9.690000000000001,
+      "height": 11.8
+    },
+    {
+      "side": 1,
+      "z": 99,
+      "x": 8.39,
+      "height": 14.1
+    },
+    {
+      "side": 1,
+      "z": 117,
+      "x": 10.34,
+      "height": 8.7
+    },
+    {
+      "side": 1,
+      "z": 135,
+      "x": 9.04,
+      "height": 13.2
+    }
+  ],
+  "views": [
+    {
+      "id": "street",
+      "position": [
+        0,
+        1.6,
+        52
+      ],
+      "target": [
+        -5,
+        2,
+        10
+      ]
+    },
+    {
+      "id": "meal",
+      "position": [
+        -5,
+        1.6,
+        -4
+      ],
+      "target": [
+        -8,
+        0.9,
+        -6
+      ]
+    }
+  ],
+  "authoredStreet": "Contemporary everyday Cairo lane inspired by photographic material; not a measured Al-Muizz reconstruction",
+  "revision": "egypt-scenery-v3",
+  "egyptResidents": [
+    {
+      "id": "cairo-00",
+      "model": 4,
+      "role": "resident",
+      "at": [
+        -6,
+        102
+      ],
+      "yaw": 3.141592653589793,
+      "behavior": "look"
+    },
+    {
+      "id": "cairo-01",
+      "model": 3,
+      "role": "resident",
+      "at": [
+        6,
+        101
+      ],
+      "yaw": 3.141592653589793,
+      "behavior": "look"
+    },
+    {
+      "id": "cairo-02",
+      "model": 0,
+      "role": "resident",
+      "at": [
+        4,
+        113
+      ],
+      "yaw": 3.141592653589793,
+      "behavior": "walk",
+      "route": [
+        [
+          4,
+          113
+        ],
+        [
+          4,
+          121
+        ]
+      ]
+    },
+    {
+      "id": "cairo-03",
+      "model": 1,
+      "role": "resident",
+      "at": [
+        -4,
+        88
+      ],
+      "yaw": 3.141592653589793,
+      "behavior": "walk",
+      "route": [
+        [
+          -4,
+          88
+        ],
+        [
+          -4,
+          96
+        ]
+      ]
+    },
+    {
+      "id": "cairo-04",
+      "model": 2,
+      "role": "resident",
+      "at": [
+        -6,
+        73
+      ],
+      "yaw": 3.141592653589793,
+      "behavior": "look"
+    },
+    {
+      "id": "cairo-05",
+      "model": 5,
+      "role": "resident",
+      "at": [
+        5,
+        75
+      ],
+      "yaw": 3.141592653589793,
+      "behavior": "look"
+    },
+    {
+      "id": "cairo-06",
+      "model": 3,
+      "role": "worker",
+      "at": [
+        -7,
+        55
+      ],
+      "yaw": 1.5707963267948966,
+      "behavior": "serve"
+    },
+    {
+      "id": "cairo-07",
+      "model": 4,
+      "role": "resident",
+      "at": [
+        5,
+        54
+      ],
+      "yaw": 3.141592653589793,
+      "behavior": "look"
+    },
+    {
+      "id": "cairo-08",
+      "model": 1,
+      "role": "resident",
+      "at": [
+        -8,
+        32
+      ],
+      "yaw": 3.141592653589793,
+      "behavior": "look"
+    },
+    {
+      "id": "cairo-09",
+      "model": 3,
+      "role": "worker",
+      "at": [
+        -13.7,
+        -8.5
+      ],
+      "yaw": 1.5707963267948966,
+      "behavior": "serve"
+    },
+    {
+      "id": "cairo-10",
+      "model": 5,
+      "role": "resident",
+      "at": [
+        4,
+        41
+      ],
+      "yaw": 3.141592653589793,
+      "behavior": "walk",
+      "route": [
+        [
+          4,
+          41
+        ],
+        [
+          4,
+          49
+        ]
+      ]
+    },
+    {
+      "id": "cairo-11",
+      "model": 2,
+      "role": "resident",
+      "at": [
+        5,
+        24
+      ],
+      "yaw": 3.141592653589793,
+      "behavior": "look"
+    },
+    {
+      "id": "cairo-12",
+      "model": 3,
+      "role": "worker",
+      "at": [
+        -11.8,
+        12
+      ],
+      "yaw": 1.5707963267948966,
+      "behavior": "serve"
+    },
+    {
+      "id": "cairo-13",
+      "model": 5,
+      "role": "resident",
+      "at": [
+        -7,
+        -17
+      ],
+      "yaw": -1.5707963267948966,
+      "behavior": "sit",
+      "seatHeight": 0.49
+    },
+    {
+      "id": "cairo-14",
+      "model": 4,
+      "role": "resident",
+      "at": [
+        -9,
+        -17
+      ],
+      "yaw": 1.5707963267948966,
+      "behavior": "sit",
+      "seatHeight": 0.49
+    },
+    {
+      "id": "cairo-15",
+      "model": 0,
+      "role": "resident",
+      "at": [
+        4,
+        -8
+      ],
+      "yaw": 3.141592653589793,
+      "behavior": "walk",
+      "route": [
+        [
+          4,
+          -8
+        ],
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "cairo-16",
+      "model": 1,
+      "role": "resident",
+      "at": [
+        6,
+        -25
+      ],
+      "yaw": 3.141592653589793,
+      "behavior": "look"
+    },
+    {
+      "id": "cairo-17",
+      "model": 2,
+      "role": "resident",
+      "at": [
+        -5,
+        -37
+      ],
+      "yaw": 3.141592653589793,
+      "behavior": "look"
+    },
+    {
+      "id": "cairo-18",
+      "model": 3,
+      "role": "worker",
+      "at": [
+        5,
+        -54
+      ],
+      "yaw": 3.141592653589793,
+      "behavior": "serve"
+    },
+    {
+      "id": "cairo-19",
+      "model": 4,
+      "role": "resident",
+      "at": [
+        -4,
+        -70
+      ],
+      "yaw": 3.141592653589793,
+      "behavior": "walk",
+      "route": [
+        [
+          -4,
+          -70
+        ],
+        [
+          -4,
+          -62
+        ]
+      ]
+    },
+    {
+      "id": "cairo-20",
+      "model": 5,
+      "role": "resident",
+      "at": [
+        4,
+        -84
+      ],
+      "yaw": 3.141592653589793,
+      "behavior": "look"
+    },
+    {
+      "id": "cairo-21",
+      "model": 1,
+      "role": "resident",
+      "at": [
+        -6,
+        -97
+      ],
+      "yaw": 3.141592653589793,
+      "behavior": "look"
+    },
+    {
+      "id": "cairo-22",
+      "model": 0,
+      "role": "resident",
+      "at": [
+        4,
+        -114
+      ],
+      "yaw": 3.141592653589793,
+      "behavior": "walk",
+      "route": [
+        [
+          4,
+          -114
+        ],
+        [
+          4,
+          -106
+        ]
+      ]
+    },
+    {
+      "id": "cairo-23",
+      "model": 2,
+      "role": "resident",
+      "at": [
+        -5,
+        -118
+      ],
+      "yaw": 3.141592653589793,
+      "behavior": "look"
+    }
+  ],
+  "sceneryVersion": 3,
+  "referenceLedger": "data/sources/egypt-scenery-photos-v3.json",
+  "targetLedger": "data/sources/egypt-scenery-imagegen-v3.json",
+  "newMeshyRequests": 0,
+  "id": "eg_cairo",
+  "glb": "/assets/egypt/cairo.glb",
+  "floorY": 0,
+  "collisionPolygons": [],
+  "signs": [],
+  "provenance": {
+    "geography": "OpenStreetMap recorded 2026-10-01; ODbL; landmark footprint placement only",
+    "layout": "Authored educational corridor; facilities and generic facades are not measured reconstructions",
+    "referenceLedger": "data/sources/egypt-photo-ledger.json",
+    "surfaceLedger": "reports/EGYPT_SURFACES.json"
+  },
+  "exactTopology": {
+    "sourceUrl": "/assets/egypt/cairo.glb",
+    "sourceSha256": "df1888fc6eec77341de6bda9aa2c9b0672f5da73b6f830c2a9bd50c1a4ca9e51",
+    "url": "/assets/egypt/cairo-nondegenerate-aa4612b7539a.glb",
+    "sha256": "aa4612b7539a1bb67180b685cb6c7cfaf3095c0fb8b0fdd904d641008e0017eb",
+    "removedTriangles": 6232
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "version": 2,
+  "assets": [
+    {
+      "kind": "rubble",
+      "urls": [
+        "/assets/egypt/props-v1/rubble-v1.glb",
+        "/assets/egypt/props-v1/rubble-lod1.glb",
+        "/assets/egypt/props-v1/rubble-lod2.glb"
+      ],
+      "triangles": [
+        3787,
+        1704,
+        255
+      ],
+      "source": "Meshy T2; normalized in Blender"
+    },
+    {
+      "kind": "basket",
+      "urls": [
+        "/assets/egypt/props-v1/basket-v1.glb",
+        "/assets/egypt/props-v1/basket-lod1.glb",
+        "/assets/egypt/props-v1/basket-lod2.glb"
+      ],
+      "triangles": [
+        4256,
+        1914,
+        287
+      ],
+      "source": "Meshy T2; normalized in Blender"
+    },
+    {
+      "kind": "canopy",
+      "urls": [
+        "/assets/egypt/props-v1/canopy-v1.glb",
+        "/assets/egypt/props-v1/canopy-lod1.glb",
+        "/assets/egypt/props-v1/canopy-lod2.glb"
+      ],
+      "triangles": [
+        1984,
+        892,
+        279
+      ],
+      "source": "Blender authored"
+    }
+  ],
+  "shareTexturesAcrossLods": true,
+  "newMeshyCredits": 30,
+  "archivedUnusedKinds": [
+    "jar"
+  ]
+}

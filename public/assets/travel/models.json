@@ -1,0 +1,17 @@
+{
+  "winter-truck": {
+    "url": "/assets/travel/models/winter-truck.glb",
+    "length": 4.5,
+    "yaw": -1.5707963267948966
+  },
+  "bungeoppang": {
+    "url": "/assets/travel/models/bungeoppang.glb",
+    "length": 0.15,
+    "yaw": 0
+  },
+  "bungeoppang-bitten": {
+    "url": "/assets/travel/models/bungeoppang-bitten.glb",
+    "length": 0.13475473205073615,
+    "yaw": 0
+  }
+}

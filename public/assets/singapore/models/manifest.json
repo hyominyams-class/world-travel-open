@@ -1,0 +1,263 @@
+{
+  "merlion": {
+    "url": "/assets/map-render-v1/custom-sg-merlion-roughness-73ea2e09b788.glb",
+    "heightM": 8.6,
+    "lodDistances": [
+      24,
+      65
+    ],
+    "bytes": 1933904,
+    "sha256": "73ea2e09b788efb9fe85b8b2968125842244483b24948f2f2782d6b554f5c347",
+    "sourceTask": "01a0db42-a269-7186-883c-9903fc769a48",
+    "reference": "assets-src/references/singapore/generated/merlion-studio-v2.png",
+    "foliageFaces": 0,
+    "lodTriangles": {
+      "SG merlion LOD0": 20630,
+      "SG merlion LOD1": 9489,
+      "SG merlion LOD2": 3713
+    },
+    "sharedTextures": [
+      "/assets/map-render-v1/c96c121d55c444c3c3afbe95841da033ee52fdba38d68bfe54176104679fd6d8.webp",
+      "/assets/map-render-v1/cd16b454049897cce724b289660fe9edef30e731b048c26d97c7692c072b58c0.webp",
+      "/assets/map-render-v1/1811a54727b73b7d1056134afe50f45decce077b89e2009683fc0dc9f924ffed.webp",
+      "/assets/map-render-v1/dd18d939d789c92c50b216b191ec8c2213957584cc02c60d4b3aff20071c7371.ktx2",
+      "/assets/map-render-v1/6dc040d853f08d9c1fd6fc861f550a5c617d3407e0424d72507230686bc58bfd.ktx2"
+    ],
+    "ktx2": {
+      "version": 1,
+      "sourceSha256": "73673e44628ce698dfcfbeac92c153136a04ab3a4cbf72c7c03ef78151e3793e",
+      "originalPackedPath": "public/assets/singapore/models/merlion.glb"
+    },
+    "textureProfiles": {
+      "/assets/map-render-v1/6dc040d853f08d9c1fd6fc861f550a5c617d3407e0424d72507230686bc58bfd.ktx2": {
+        "width": 1024,
+        "height": 1024,
+        "codec": "etc1s"
+      }
+    }
+  },
+  "rain-tree": {
+    "url": "/assets/map-render-v1/custom-sg-rain-tree-roughness-4a3f6e3de52a.glb",
+    "heightM": 12,
+    "lodDistances": [
+      24,
+      65
+    ],
+    "bytes": 5193508,
+    "sha256": "4a3f6e3de52a0977ca310b44c7a8f78b34c8fac5febb3224b27fd81c90abd4bb",
+    "sourceTask": "01a0db42-a9d5-7012-89e3-08059aad4f04",
+    "reference": "assets-src/references/singapore/generated/rain-tree-samanea-saman-studio-v1.png",
+    "foliageFaces": 26041,
+    "lodTriangles": {
+      "SG rain-tree LOD0": 36176,
+      "SG rain-tree LOD1": 16640,
+      "SG rain-tree LOD2": 6511
+    },
+    "sharedTextures": [
+      "/assets/map-render-v1/e4bd3e5d9472e38392b65279b797308e3eff400c8100ca7294391cf8454738b6.webp",
+      "/assets/map-render-v1/6b2147735bc593597901e0e5ef7520dee3ad832ec73d4a9322eb3799a85cab0e.webp",
+      "/assets/map-render-v1/1e342b6634c7a1c23279799c1484d5a022e22c0920c0573372e853aea83c2134.webp",
+      "/assets/map-render-v1/9a6f7b60d111876a5726d70900b08bde4dc8da984a2070907a1fdf7670a2d13c.ktx2",
+      "/assets/map-render-v1/d00a63bdb2fc0b1f848af3227f5524d0a9f5b13ee39dbd14ecd0f2f06b6a1a84.ktx2"
+    ],
+    "ktx2": {
+      "version": 1,
+      "sourceSha256": "e24449b301fb427fb06e521d051ccb5cf5620e293f8e712bf0e3e081dbada909",
+      "originalPackedPath": "public/assets/singapore/models/rain-tree.glb"
+    },
+    "textureProfiles": {
+      "/assets/map-render-v1/d00a63bdb2fc0b1f848af3227f5524d0a9f5b13ee39dbd14ecd0f2f06b6a1a84.ktx2": {
+        "width": 2048,
+        "height": 2048,
+        "codec": "etc1s"
+      }
+    }
+  },
+  "buttress-tree": {
+    "url": "/assets/map-render-v1/custom-sg-buttress-tree-roughness-71921722aa38.glb",
+    "heightM": 18,
+    "lodDistances": [
+      24,
+      65
+    ],
+    "bytes": 6076268,
+    "sha256": "71921722aa383a2b447e06b187f37d14acde7eaa69aa581a7acf54513373c9ab",
+    "sourceTask": "01a0db42-b2da-76ab-ac76-6b02e822b0b3",
+    "reference": "assets-src/references/singapore/generated/lowland-rainforest-buttress-tree-studio-v1.png",
+    "foliageFaces": 25929,
+    "lodTriangles": {
+      "SG buttress-tree LOD0": 42215,
+      "SG buttress-tree LOD1": 19418,
+      "SG buttress-tree LOD2": 7598
+    },
+    "sharedTextures": [
+      "/assets/map-render-v1/d26593981a970f76803e3169594ae91fa024c0d36ff60fb7cc06758a9d372175.webp",
+      "/assets/map-render-v1/bfa7c82920ac917f01b92ffc7794159e5fee936a214c63d46c2b7b01998f46b9.webp",
+      "/assets/map-render-v1/5216d2eadd241713be289ec964443b998dc64b7f4960384b01b8eb48d58b13a2.webp",
+      "/assets/map-render-v1/5f54711a7d3a295718bea3529bdbba2e0fda7a8ddf4d483c7e47ba62d392f1a5.ktx2",
+      "/assets/map-render-v1/e2fda73fe342bafb4d572189271633c58f11c434c9239666ba96b283e0421c70.ktx2"
+    ],
+    "ktx2": {
+      "version": 1,
+      "sourceSha256": "7a767fa747ea95d5e40851e44cc1a02479932bc46a4c102361e4b6ef6a4615e7",
+      "originalPackedPath": "public/assets/singapore/models/buttress-tree.glb"
+    },
+    "textureProfiles": {
+      "/assets/map-render-v1/e2fda73fe342bafb4d572189271633c58f11c434c9239666ba96b283e0421c70.ktx2": {
+        "width": 2048,
+        "height": 2048,
+        "codec": "etc1s"
+      }
+    }
+  },
+  "palm": {
+    "url": "/assets/map-render-v1/custom-sg-palm-roughness-24e5980c79f5.glb",
+    "heightM": 10,
+    "lodDistances": [
+      24,
+      65
+    ],
+    "bytes": 1306924,
+    "sha256": "24e5980c79f5624bbc435eafb3fa0c16e466403c7e68d8b98edea5f4537a59fa",
+    "sourceTask": "01a0db42-bac8-7044-902e-636febb7479a",
+    "reference": "assets-src/references/singapore/generated/tropical-palm-studio-v1.png",
+    "foliageFaces": 6809,
+    "lodTriangles": {
+      "SG palm LOD0": 9557,
+      "SG palm LOD1": 4396,
+      "SG palm LOD2": 1720
+    },
+    "normalResolution": 1024,
+    "sharedTextures": [
+      "/assets/map-render-v1/d508855c9251d0a7e1fe9fbd9b10d5048e00a55fb1efc0e502697b7f92c0eb73.webp",
+      "/assets/map-render-v1/5ac5e24981480ad5b17bf5653b9b4ed79cef2eae955c050235a6869bc37ba73a.webp",
+      "/assets/map-render-v1/088af0b57d9738b2342f4cc8b7a4b6aeae3088528a434964d90f62c18400fcde.webp",
+      "/assets/map-render-v1/ea99f6751ed4857dfaa69a917b638fd58599fc0dacd2be9073127cad837a491e.ktx2",
+      "/assets/map-render-v1/b7c0ad93077311e663994f1e9e6a6a0a9440f713d7ea6e1911557d7630661714.ktx2"
+    ],
+    "ktx2": {
+      "version": 1,
+      "sourceSha256": "0b7de04748923650030d58adc211b75da4f067887ce5933af21b7e15a573bcca",
+      "originalPackedPath": "public/assets/singapore/models/palm.glb"
+    },
+    "textureProfiles": {
+      "/assets/map-render-v1/b7c0ad93077311e663994f1e9e6a6a0a9440f713d7ea6e1911557d7630661714.ktx2": {
+        "width": 2048,
+        "height": 2048,
+        "codec": "etc1s"
+      }
+    }
+  },
+  "broadleaf-shrub": {
+    "url": "/assets/map-render-v1/custom-sg-broadleaf-shrub-roughness-58e8d808ee60.glb",
+    "heightM": 1.5,
+    "lodDistances": [
+      24,
+      65
+    ],
+    "bytes": 1005772,
+    "sha256": "58e8d808ee60b12d73932b03d8b01f9333d1df5f0e216e58bd663b791dcadb5d",
+    "sourceTask": "01a0db42-c32f-7771-bc24-67faab092718",
+    "reference": "assets-src/references/singapore/generated/tropical-broadleaf-understory-shrub-studio-v1.png",
+    "foliageFaces": 5345,
+    "lodTriangles": {
+      "SG broadleaf-shrub LOD0": 6939,
+      "SG broadleaf-shrub LOD1": 3191,
+      "SG broadleaf-shrub LOD2": 1249
+    },
+    "normalResolution": 1024,
+    "sharedTextures": [
+      "/assets/map-render-v1/f6d5af403265dc8dc163eaaca581a39bec43eb5a23358e409859c6ea9b5c77fe.webp",
+      "/assets/map-render-v1/6f54904844491908a3e0e0c09726cf77b023a47a282266bfec9bfc882f193d39.webp",
+      "/assets/map-render-v1/4f0b59963e0169202111ea58af19d7c2bdd4018d2d0ae3771f53b121886d94c0.webp",
+      "/assets/map-render-v1/83f0f00fa25a0c9e5fff871d625478f3caee6fac74346775447162d0794280ae.ktx2",
+      "/assets/map-render-v1/81b4b82bef746b197a3c6966652cb841242379c0023d5623e9450331f1239b31.ktx2"
+    ],
+    "ktx2": {
+      "version": 1,
+      "sourceSha256": "e311672bb0b11a39294cd1d38fa76351d6d5015c506b60dfba3aef97d9f4077c",
+      "originalPackedPath": "public/assets/singapore/models/broadleaf-shrub.glb"
+    },
+    "textureProfiles": {
+      "/assets/map-render-v1/81b4b82bef746b197a3c6966652cb841242379c0023d5623e9450331f1239b31.ktx2": {
+        "width": 2048,
+        "height": 2048,
+        "codec": "etc1s"
+      }
+    }
+  },
+  "fern": {
+    "url": "/assets/map-render-v1/custom-sg-fern-roughness-95309f081ffa.glb",
+    "heightM": 1.2,
+    "lodDistances": [
+      24,
+      65
+    ],
+    "bytes": 878772,
+    "sha256": "95309f081ffa83f24b012005531b056871e10a6aa7fbf588b661170fbf15067e",
+    "sourceTask": "01a0db42-cb63-7237-bb7a-7a3c89d13768",
+    "reference": "assets-src/references/singapore/generated/tropical-fern-clump-studio-v1.png",
+    "foliageFaces": 5069,
+    "lodTriangles": {
+      "SG fern LOD0": 5829,
+      "SG fern LOD1": 2681,
+      "SG fern LOD2": 1049
+    },
+    "normalResolution": 1024,
+    "sharedTextures": [
+      "/assets/map-render-v1/8421d42dbbc89418bbdf77a9fed7863bb3012bbc5389451c0992abe9d7b4969d.webp",
+      "/assets/map-render-v1/d5553870758459fc43f574539bf13744aa3f9ae613038e8b8bbd1ac5a0ec193b.webp",
+      "/assets/map-render-v1/c399537be54832f89d6fcb975b63b5b97f971afaf443446437b3259d8909703f.webp",
+      "/assets/map-render-v1/e3c13ae5dfa908fd69263e7c8f5e2e254f4eab64f98f46e52fd800d293ea08f4.ktx2",
+      "/assets/map-render-v1/fe266d94a9715c945299cfbac145879bc8115941699d7336180aa46694855d55.ktx2"
+    ],
+    "ktx2": {
+      "version": 1,
+      "sourceSha256": "632a116b397636f57e06ee7c3e4b5a673f06da5b52190f254ca818ff266103e6",
+      "originalPackedPath": "public/assets/singapore/models/fern.glb"
+    },
+    "textureProfiles": {
+      "/assets/map-render-v1/fe266d94a9715c945299cfbac145879bc8115941699d7336180aa46694855d55.ktx2": {
+        "width": 2048,
+        "height": 2048,
+        "codec": "etc1s"
+      }
+    }
+  },
+  "curry-puff": {
+    "url": "/assets/singapore/models/curry-puff.glb",
+    "heightM": 0.16,
+    "lodDistances": [
+      24,
+      65
+    ],
+    "bytes": 616024,
+    "sha256": "4a0218488acbbcf8701f50ed4d79549303028aa24c40ca2d7751578f772117fe",
+    "sourceTask": "01a0db42-d37b-7269-bbcc-c6b6800ab588",
+    "reference": "assets-src/references/singapore/generated/singapore-curry-puff-studio-v1.png",
+    "foliageFaces": 0,
+    "lodTriangles": {
+      "SG curry-puff LOD0": 6270,
+      "SG curry-puff LOD1": 2884,
+      "SG curry-puff LOD2": 1128
+    }
+  },
+  "curry-puff-bitten": {
+    "url": "/assets/singapore/models/curry-puff-bitten.glb",
+    "heightM": 0.16,
+    "lodDistances": [
+      24,
+      65
+    ],
+    "bytes": 470584,
+    "sha256": "f1904c887b514015f33fa05950090e6353233b37bfc9d478bcf452950456405f",
+    "sourceTask": "01a0db42-d37b-7269-bbcc-c6b6800ab588",
+    "reference": "assets-src/references/singapore/generated/singapore-curry-puff-studio-v1.png",
+    "foliageFaces": 0,
+    "lodTriangles": {
+      "SG curry-puff LOD0": 6270,
+      "SG curry-puff LOD1": 2884,
+      "SG curry-puff LOD2": 1128
+    }
+  }
+}

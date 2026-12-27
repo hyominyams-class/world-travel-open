@@ -1,0 +1,883 @@
+{
+  "id": "sg_kampong",
+  "glb": "/assets/singapore/kampong-meshopt-shared-722ee8eff9c0.glb",
+  "floorY": 0.08,
+  "walkBounds": {
+    "minX": -13,
+    "maxX": 7,
+    "minZ": -62,
+    "maxZ": 65
+  },
+  "colliders": [
+    {
+      "x": -14,
+      "z": -55,
+      "width": 8,
+      "depth": 10
+    },
+    {
+      "x": -6.2,
+      "z": -59.5,
+      "width": 0.32,
+      "depth": 0.32
+    },
+    {
+      "x": -6.2,
+      "z": -50.5,
+      "width": 0.32,
+      "depth": 0.32
+    },
+    {
+      "x": 14,
+      "z": -55,
+      "width": 8,
+      "depth": 10
+    },
+    {
+      "x": 6.2,
+      "z": -59.5,
+      "width": 0.32,
+      "depth": 0.32
+    },
+    {
+      "x": 6.2,
+      "z": -50.5,
+      "width": 0.32,
+      "depth": 0.32
+    },
+    {
+      "x": -14,
+      "z": -44,
+      "width": 8,
+      "depth": 10
+    },
+    {
+      "x": -6.2,
+      "z": -48.5,
+      "width": 0.32,
+      "depth": 0.32
+    },
+    {
+      "x": -6.2,
+      "z": -39.5,
+      "width": 0.32,
+      "depth": 0.32
+    },
+    {
+      "x": 14,
+      "z": -44,
+      "width": 8,
+      "depth": 10
+    },
+    {
+      "x": 6.2,
+      "z": -48.5,
+      "width": 0.32,
+      "depth": 0.32
+    },
+    {
+      "x": 6.2,
+      "z": -39.5,
+      "width": 0.32,
+      "depth": 0.32
+    },
+    {
+      "x": -14,
+      "z": -33,
+      "width": 8,
+      "depth": 10
+    },
+    {
+      "x": -6.2,
+      "z": -37.5,
+      "width": 0.32,
+      "depth": 0.32
+    },
+    {
+      "x": -6.2,
+      "z": -28.5,
+      "width": 0.32,
+      "depth": 0.32
+    },
+    {
+      "x": 14,
+      "z": -33,
+      "width": 8,
+      "depth": 10
+    },
+    {
+      "x": 6.2,
+      "z": -37.5,
+      "width": 0.32,
+      "depth": 0.32
+    },
+    {
+      "x": 6.2,
+      "z": -28.5,
+      "width": 0.32,
+      "depth": 0.32
+    },
+    {
+      "x": -14,
+      "z": -22,
+      "width": 8,
+      "depth": 10
+    },
+    {
+      "x": -6.2,
+      "z": -26.5,
+      "width": 0.32,
+      "depth": 0.32
+    },
+    {
+      "x": -6.2,
+      "z": -17.5,
+      "width": 0.32,
+      "depth": 0.32
+    },
+    {
+      "x": 14,
+      "z": -22,
+      "width": 8,
+      "depth": 10
+    },
+    {
+      "x": 6.2,
+      "z": -26.5,
+      "width": 0.32,
+      "depth": 0.32
+    },
+    {
+      "x": 6.2,
+      "z": -17.5,
+      "width": 0.32,
+      "depth": 0.32
+    },
+    {
+      "x": 14,
+      "z": -11,
+      "width": 8,
+      "depth": 10
+    },
+    {
+      "x": 6.2,
+      "z": -15.5,
+      "width": 0.32,
+      "depth": 0.32
+    },
+    {
+      "x": 6.2,
+      "z": -6.5,
+      "width": 0.32,
+      "depth": 0.32
+    },
+    {
+      "x": 14,
+      "z": 0,
+      "width": 8,
+      "depth": 10
+    },
+    {
+      "x": 6.2,
+      "z": -4.5,
+      "width": 0.32,
+      "depth": 0.32
+    },
+    {
+      "x": 6.2,
+      "z": 4.5,
+      "width": 0.32,
+      "depth": 0.32
+    },
+    {
+      "x": 14,
+      "z": 11,
+      "width": 8,
+      "depth": 10
+    },
+    {
+      "x": 6.2,
+      "z": 6.5,
+      "width": 0.32,
+      "depth": 0.32
+    },
+    {
+      "x": 6.2,
+      "z": 15.5,
+      "width": 0.32,
+      "depth": 0.32
+    },
+    {
+      "x": 14,
+      "z": 22,
+      "width": 8,
+      "depth": 10
+    },
+    {
+      "x": 6.2,
+      "z": 17.5,
+      "width": 0.32,
+      "depth": 0.32
+    },
+    {
+      "x": 6.2,
+      "z": 26.5,
+      "width": 0.32,
+      "depth": 0.32
+    },
+    {
+      "x": -14,
+      "z": 33,
+      "width": 8,
+      "depth": 10
+    },
+    {
+      "x": -6.2,
+      "z": 28.5,
+      "width": 0.32,
+      "depth": 0.32
+    },
+    {
+      "x": -6.2,
+      "z": 37.5,
+      "width": 0.32,
+      "depth": 0.32
+    },
+    {
+      "x": 14,
+      "z": 33,
+      "width": 8,
+      "depth": 10
+    },
+    {
+      "x": 6.2,
+      "z": 28.5,
+      "width": 0.32,
+      "depth": 0.32
+    },
+    {
+      "x": 6.2,
+      "z": 37.5,
+      "width": 0.32,
+      "depth": 0.32
+    },
+    {
+      "x": -14,
+      "z": 44,
+      "width": 8,
+      "depth": 10
+    },
+    {
+      "x": -6.2,
+      "z": 39.5,
+      "width": 0.32,
+      "depth": 0.32
+    },
+    {
+      "x": -6.2,
+      "z": 48.5,
+      "width": 0.32,
+      "depth": 0.32
+    },
+    {
+      "x": 14,
+      "z": 44,
+      "width": 8,
+      "depth": 10
+    },
+    {
+      "x": 6.2,
+      "z": 39.5,
+      "width": 0.32,
+      "depth": 0.32
+    },
+    {
+      "x": 6.2,
+      "z": 48.5,
+      "width": 0.32,
+      "depth": 0.32
+    },
+    {
+      "x": -14,
+      "z": 55,
+      "width": 8,
+      "depth": 10
+    },
+    {
+      "x": -6.2,
+      "z": 50.5,
+      "width": 0.32,
+      "depth": 0.32
+    },
+    {
+      "x": -6.2,
+      "z": 59.5,
+      "width": 0.32,
+      "depth": 0.32
+    },
+    {
+      "x": 14,
+      "z": 55,
+      "width": 8,
+      "depth": 10
+    },
+    {
+      "x": 6.2,
+      "z": 50.5,
+      "width": 0.32,
+      "depth": 0.32
+    },
+    {
+      "x": 6.2,
+      "z": 59.5,
+      "width": 0.32,
+      "depth": 0.32
+    },
+    {
+      "x": -13,
+      "z": 5,
+      "width": 0.3,
+      "depth": 36
+    },
+    {
+      "x": -10,
+      "z": -13,
+      "width": 6,
+      "depth": 0.22
+    },
+    {
+      "x": -10,
+      "z": 24,
+      "width": 6,
+      "depth": 0.22
+    },
+    {
+      "x": -5.85,
+      "z": -11,
+      "width": 0.28,
+      "depth": 0.28
+    },
+    {
+      "x": -5.85,
+      "z": 0,
+      "width": 0.28,
+      "depth": 0.28
+    },
+    {
+      "x": -5.85,
+      "z": 11,
+      "width": 0.28,
+      "depth": 0.28
+    },
+    {
+      "x": -5.85,
+      "z": 22,
+      "width": 0.28,
+      "depth": 0.28
+    },
+    {
+      "x": -11.1,
+      "z": 11,
+      "width": 1.3,
+      "depth": 7.1
+    },
+    {
+      "x": -9.5,
+      "z": 1,
+      "width": 1.15,
+      "depth": 1.15
+    },
+    {
+      "x": -8.65,
+      "z": -9,
+      "width": 0.45,
+      "depth": 0.5
+    },
+    {
+      "x": 5,
+      "z": 43,
+      "width": 0.7,
+      "depth": 0.7
+    },
+    {
+      "x": 5,
+      "z": -35,
+      "width": 0.7,
+      "depth": 0.7
+    },
+    {
+      "x": -6.7,
+      "z": 38,
+      "width": 0.7,
+      "depth": 0.7
+    },
+    {
+      "x": 5,
+      "z": 3,
+      "width": 0.7,
+      "depth": 0.7
+    },
+    {
+      "x": -4.9,
+      "z": -47,
+      "width": 0.23,
+      "depth": 0.23
+    },
+    {
+      "x": 4.9,
+      "z": -47,
+      "width": 0.23,
+      "depth": 0.23
+    },
+    {
+      "x": -4.9,
+      "z": -25,
+      "width": 0.23,
+      "depth": 0.23
+    },
+    {
+      "x": 4.9,
+      "z": -25,
+      "width": 0.23,
+      "depth": 0.23
+    },
+    {
+      "x": -4.9,
+      "z": -3,
+      "width": 0.23,
+      "depth": 0.23
+    },
+    {
+      "x": 4.9,
+      "z": -3,
+      "width": 0.23,
+      "depth": 0.23
+    },
+    {
+      "x": -4.9,
+      "z": 31,
+      "width": 0.23,
+      "depth": 0.23
+    },
+    {
+      "x": 4.9,
+      "z": 31,
+      "width": 0.23,
+      "depth": 0.23
+    },
+    {
+      "x": -4.9,
+      "z": 53,
+      "width": 0.23,
+      "depth": 0.23
+    },
+    {
+      "x": 4.9,
+      "z": 53,
+      "width": 0.23,
+      "depth": 0.23
+    }
+  ],
+  "collisionPolygons": [],
+  "sceneryAssets": {},
+  "weather": {
+    "roofs": [
+      {
+        "minX": -14,
+        "maxX": -5.55,
+        "minZ": -62,
+        "maxZ": 68,
+        "height": 3.4
+      },
+      {
+        "minX": 5.7,
+        "maxX": 12,
+        "minZ": -62,
+        "maxZ": 68,
+        "height": 3.4
+      }
+    ],
+    "puddles": [
+      [
+        1,
+        28,
+        2
+      ],
+      [
+        -2,
+        12,
+        1.6
+      ],
+      [
+        2,
+        -10,
+        2.3
+      ],
+      [
+        -1,
+        -32,
+        1.7
+      ],
+      [
+        1,
+        -45,
+        2.5
+      ]
+    ],
+    "runoff": [
+      [
+        -5.6,
+        -8
+      ],
+      [
+        -5.6,
+        15
+      ],
+      [
+        5.6,
+        -20
+      ]
+    ]
+  },
+  "authored": true,
+  "timezone": "Asia/Singapore",
+  "climate": "Af",
+  "source": "© OpenStreetMap contributors; authored compressed foreground",
+  "sourceProjection": "EPSG:32648",
+  "cameraBlockers": [],
+  "spawn": [
+    0,
+    1.53,
+    58
+  ],
+  "lookAt": [
+    0,
+    2,
+    10
+  ],
+  "heroAssets": [
+    {
+      "slug": "palm",
+      "position": [
+        5.8,
+        0.08,
+        -41
+      ],
+      "height": 7
+    },
+    {
+      "slug": "palm",
+      "position": [
+        5.8,
+        0.08,
+        -18
+      ],
+      "height": 7
+    },
+    {
+      "slug": "palm",
+      "position": [
+        5.8,
+        0.08,
+        26
+      ],
+      "height": 7
+    },
+    {
+      "slug": "palm",
+      "position": [
+        5.8,
+        0.08,
+        48
+      ],
+      "height": 7
+    },
+    {
+      "slug": "broadleaf-shrub",
+      "position": [
+        5.4,
+        0.08,
+        -26
+      ],
+      "height": 1.2
+    },
+    {
+      "slug": "broadleaf-shrub",
+      "position": [
+        -6.6,
+        0.08,
+        34
+      ],
+      "height": 1.2
+    },
+    {
+      "slug": "broadleaf-shrub",
+      "position": [
+        5.4,
+        0.08,
+        8
+      ],
+      "height": 1.2
+    },
+    {
+      "slug": "broadleaf-shrub",
+      "position": [
+        -6.6,
+        0.08,
+        -39
+      ],
+      "height": 1.2
+    },
+    {
+      "slug": "fern",
+      "position": [
+        -6.6,
+        0.08,
+        23
+      ],
+      "height": 1.1
+    },
+    {
+      "slug": "rain-tree",
+      "position": [
+        9,
+        0.08,
+        59
+      ],
+      "height": 10
+    }
+  ],
+  "shopSigns": [
+    {
+      "position": [
+        -7.2,
+        2.3,
+        -50.96
+      ],
+      "kind": "food"
+    },
+    {
+      "position": [
+        7.2,
+        2.3,
+        -50.96
+      ],
+      "kind": "food"
+    },
+    {
+      "position": [
+        -7.2,
+        2.3,
+        -39.96
+      ],
+      "kind": "textiles"
+    },
+    {
+      "position": [
+        7.2,
+        2.3,
+        -39.96
+      ],
+      "kind": "textiles"
+    },
+    {
+      "position": [
+        -7.2,
+        2.3,
+        -28.96
+      ],
+      "kind": "crafts"
+    },
+    {
+      "position": [
+        7.2,
+        2.3,
+        -28.96
+      ],
+      "kind": "crafts"
+    },
+    {
+      "position": [
+        -7.2,
+        2.3,
+        -17.96
+      ],
+      "kind": "food"
+    },
+    {
+      "position": [
+        7.2,
+        2.3,
+        -17.96
+      ],
+      "kind": "food"
+    },
+    {
+      "position": [
+        -7.2,
+        2.3,
+        -6.96
+      ],
+      "kind": "textiles"
+    },
+    {
+      "position": [
+        7.2,
+        2.3,
+        -6.96
+      ],
+      "kind": "textiles"
+    },
+    {
+      "position": [
+        -7.2,
+        2.3,
+        4.04
+      ],
+      "kind": "crafts"
+    },
+    {
+      "position": [
+        7.2,
+        2.3,
+        4.04
+      ],
+      "kind": "crafts"
+    },
+    {
+      "position": [
+        -7.2,
+        2.3,
+        15.04
+      ],
+      "kind": "food"
+    },
+    {
+      "position": [
+        7.2,
+        2.3,
+        15.04
+      ],
+      "kind": "food"
+    },
+    {
+      "position": [
+        -7.2,
+        2.3,
+        26.04
+      ],
+      "kind": "textiles"
+    },
+    {
+      "position": [
+        7.2,
+        2.3,
+        26.04
+      ],
+      "kind": "textiles"
+    },
+    {
+      "position": [
+        -7.2,
+        2.3,
+        37.04
+      ],
+      "kind": "crafts"
+    },
+    {
+      "position": [
+        7.2,
+        2.3,
+        37.04
+      ],
+      "kind": "crafts"
+    },
+    {
+      "position": [
+        -7.2,
+        2.3,
+        48.04
+      ],
+      "kind": "food"
+    },
+    {
+      "position": [
+        7.2,
+        2.3,
+        48.04
+      ],
+      "kind": "food"
+    },
+    {
+      "position": [
+        -7.2,
+        2.3,
+        59.04
+      ],
+      "kind": "textiles"
+    },
+    {
+      "position": [
+        7.2,
+        2.3,
+        59.04
+      ],
+      "kind": "textiles"
+    }
+  ],
+  "contextStatus": "OSM-loaded",
+  "projection": {
+    "epsg": 32648,
+    "originWgs84": [
+      103.8593,
+      1.3014
+    ],
+    "originEN": [
+      373092.74023750087,
+      143872.7449579112
+    ],
+    "webAxes": "X=east;Y=height;Z=south"
+  },
+  "sourceFeatureCount": 1290,
+  "views": [
+    {
+      "id": "start",
+      "position": [
+        0,
+        1.53,
+        58
+      ],
+      "target": [
+        0,
+        2,
+        10
+      ]
+    },
+    {
+      "id": "target",
+      "position": [
+        0,
+        1.7,
+        28
+      ],
+      "target": [
+        0,
+        3,
+        -35
+      ]
+    },
+    {
+      "id": "stall",
+      "position": [
+        -6.8,
+        1.7,
+        18
+      ],
+      "target": [
+        -11,
+        1.2,
+        6
+      ]
+    }
+  ]
+}

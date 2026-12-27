@@ -1,0 +1,84 @@
+{
+  "version": 3,
+  "maps": [
+    {
+      "kind": "clear",
+      "bytes": 92678,
+      "size": 256,
+      "filterSamples": 4096,
+      "linear": true,
+      "invertZ": true,
+      "source": "Authored project atmosphere shader, frozen at 30 seconds; neutral lower hemisphere. No external HDR image.",
+      "zone": "giza",
+      "palette": {
+        "horizon": "#b6cddd",
+        "zenith": "#72a6ce",
+        "ground": "#c5ad87",
+        "sun": "#fff6e2",
+        "exposure": 1.04,
+        "fogDensity": 0.00042,
+        "environment": "/assets/egypt/environment/giza.env",
+        "sunDirection": [
+          0.48,
+          -0.87,
+          -0.12
+        ]
+      },
+      "path": "public/assets/egypt/environment/giza.env",
+      "sha256": "d0e6f4c697b014dea25231e7eea95d077ed01f0d4855e673f00712d806c8c9a2"
+    },
+    {
+      "kind": "clear",
+      "bytes": 104303,
+      "size": 256,
+      "filterSamples": 4096,
+      "linear": true,
+      "invertZ": true,
+      "source": "Authored project atmosphere shader, frozen at 30 seconds; neutral lower hemisphere. No external HDR image.",
+      "zone": "siwa",
+      "palette": {
+        "horizon": "#c5d2d5",
+        "zenith": "#7dacce",
+        "ground": "#aa986d",
+        "sun": "#fff0d2",
+        "exposure": 1.03,
+        "fogDensity": 0.00068,
+        "environment": "/assets/egypt/environment/siwa.env",
+        "sunDirection": [
+          0.72,
+          -0.66,
+          -0.22
+        ]
+      },
+      "path": "public/assets/egypt/environment/siwa.env",
+      "sha256": "b24d8c77e3776f7204e87c543052ccfdd4cd10e918dd32c18d5367a44589e3fb"
+    },
+    {
+      "kind": "clear",
+      "bytes": 99444,
+      "size": 256,
+      "filterSamples": 4096,
+      "linear": true,
+      "invertZ": true,
+      "source": "Authored project atmosphere shader, frozen at 30 seconds; neutral lower hemisphere. No external HDR image.",
+      "zone": "cairo",
+      "palette": {
+        "horizon": "#ccd5d7",
+        "zenith": "#89b8d0",
+        "ground": "#b1a791",
+        "sun": "#fff2d7",
+        "exposure": 1.06,
+        "fogDensity": 0.00062,
+        "environment": "/assets/egypt/environment/cairo.env",
+        "sunDirection": [
+          -0.58,
+          -0.55,
+          -0.6
+        ]
+      },
+      "path": "public/assets/egypt/environment/cairo.env",
+      "sha256": "1c4b7fb2baaed8b4c8a3c8b785d96f806f28a7413cd30495eda791ac4bdb76df"
+    }
+  ],
+  "source": "Project-authored sky and ground radiance; not measured HDR photography"
+}

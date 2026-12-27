@@ -1,0 +1,211 @@
+{
+  "coordinateSpace": "gltf-rh-y-up-meters",
+  "sourceLedger": "data/sources/egypt-photo-ledger.json",
+  "assets": [
+    {
+      "file": "public/assets/egypt/cairo.glb",
+      "url": "/assets/egypt/cairo.glb",
+      "bytes": 6239572,
+      "sha256": "df1888fc6eec77341de6bda9aa2c9b0672f5da73b6f830c2a9bd50c1a4ca9e51",
+      "triangles": 117340,
+      "images": 10,
+      "animations": []
+    },
+    {
+      "file": "public/assets/egypt/giza.glb",
+      "url": "/assets/egypt/giza.glb",
+      "bytes": 14617208,
+      "sha256": "ff415c6ec61772548adba35e1743eb6f1e20e437a3b4b4e2c4c93666dd85c73e",
+      "triangles": 229620,
+      "images": 21,
+      "animations": []
+    },
+    {
+      "file": "public/assets/egypt/siwa.glb",
+      "url": "/assets/egypt/siwa.glb",
+      "bytes": 5575824,
+      "sha256": "cc3d9bbca8cd66d6945d04f337c1c6984e5b79a9e96f2ee67eee1f3ec757a226",
+      "triangles": 67466,
+      "images": 8,
+      "animations": []
+    },
+    {
+      "file": "public/assets/egypt/models/baladi-v1.glb",
+      "url": "/assets/egypt/models/baladi-v1.glb",
+      "bytes": 265144,
+      "sha256": "06bc3003895d039594d5d49c5e5f4ffc36063c9467e8e76376cd86b6b3b40fda",
+      "triangles": 5088,
+      "images": 3,
+      "animations": []
+    },
+    {
+      "file": "public/assets/egypt/models/camel-v1.glb",
+      "url": "/assets/egypt/models/camel-v1.glb",
+      "bytes": 1586792,
+      "sha256": "6142e0287e025110e7a996b607ca3525c9fe0afc87574dc01789fd1dcc3b3e16",
+      "triangles": 28326,
+      "images": 3,
+      "animations": [
+        "Idle",
+        "Walk",
+        "KneelDown",
+        "StandUp"
+      ]
+    },
+    {
+      "file": "public/assets/egypt/models/date-palm-lod1.glb",
+      "url": "/assets/egypt/models/date-palm-lod1.glb",
+      "bytes": 573304,
+      "sha256": "35f3e0c6f81bd6fd7bb14db7fc113ad0cbf36320dff8f351ff0e0bc9bc58b854",
+      "triangles": 5962,
+      "images": 3,
+      "animations": []
+    },
+    {
+      "file": "public/assets/egypt/models/date-palm-lod2.glb",
+      "url": "/assets/egypt/models/date-palm-lod2.glb",
+      "bytes": 227040,
+      "sha256": "7a9ca2915b383b276d9d6139213ffcb9c787141c3d84cfe7086d7397f10dd606",
+      "triangles": 2271,
+      "images": 3,
+      "animations": []
+    },
+    {
+      "file": "public/assets/egypt/models/date-palm-v1.glb",
+      "url": "/assets/egypt/models/date-palm-v1.glb",
+      "bytes": 1137804,
+      "sha256": "39d82d6ee31bc4f5f4adbf26a31d05012510373eb9d9fdf12039973f794a03ca",
+      "triangles": 14197,
+      "images": 3,
+      "animations": []
+    },
+    {
+      "file": "public/assets/egypt/models/dates-v1.glb",
+      "url": "/assets/egypt/models/dates-v1.glb",
+      "bytes": 298228,
+      "sha256": "ca8f888ccf6cefe08762f57f45989f197e08038cb228f8d5a7b59ec1ccfef2e4",
+      "triangles": 5227,
+      "images": 3,
+      "animations": []
+    },
+    {
+      "file": "public/assets/egypt/models/ful-v1.glb",
+      "url": "/assets/egypt/models/ful-v1.glb",
+      "bytes": 515036,
+      "sha256": "ff41b05b3ed38710d55965843f785472479ec560a04c11327ab5d40815328262",
+      "triangles": 8350,
+      "images": 3,
+      "animations": []
+    },
+    {
+      "file": "public/assets/egypt/models/olive-tree-lod1.glb",
+      "url": "/assets/egypt/models/olive-tree-lod1.glb",
+      "bytes": 344860,
+      "sha256": "d6cd165b8066cefb54d7c41b0b09e31654e013d96e62372c3783c7928a26a096",
+      "triangles": 3487,
+      "images": 3,
+      "animations": []
+    },
+    {
+      "file": "public/assets/egypt/models/olive-tree-lod2.glb",
+      "url": "/assets/egypt/models/olive-tree-lod2.glb",
+      "bytes": 138860,
+      "sha256": "965e78d432aaa3737c5a925790797dc6b11aed38b77a8c60a9034d5ea6f7ad1e",
+      "triangles": 1328,
+      "images": 3,
+      "animations": []
+    },
+    {
+      "file": "public/assets/egypt/models/olive-tree-v1.glb",
+      "url": "/assets/egypt/models/olive-tree-v1.glb",
+      "bytes": 703504,
+      "sha256": "bdda849b08d6c1a078a48d5101eed1f9fea03ac5a4dcc83a597bfd8820590cf0",
+      "triangles": 8303,
+      "images": 3,
+      "animations": []
+    },
+    {
+      "file": "public/assets/egypt/clothing/man-shirt-v1.glb",
+      "url": "/assets/egypt/clothing/man-shirt-v1.glb",
+      "bytes": 338420,
+      "sha256": "c89bb1da581583534100ad369eeae83baf6174218f5b40c4821c367a5c079921",
+      "triangles": 7939,
+      "images": 0,
+      "animations": []
+    },
+    {
+      "file": "public/assets/egypt/clothing/woman-outfit-v2.glb",
+      "url": "/assets/egypt/clothing/woman-outfit-v2.glb",
+      "bytes": 316936,
+      "sha256": "fd01e1d5a4910e8ccba402304285dc8b5f826f9e83fa96db907a330f994c5fe2",
+      "triangles": 16582,
+      "images": 1,
+      "animations": []
+    },
+    {
+      "file": "public/assets/egypt/clothing/woman-shirt-v1.glb",
+      "url": "/assets/egypt/clothing/woman-shirt-v1.glb",
+      "bytes": 2550032,
+      "sha256": "5da7f37227b2f0a263e25e7caef4636d20d6477c54f84b95e51746478c649214",
+      "triangles": 47755,
+      "images": 0,
+      "animations": []
+    },
+    {
+      "file": "public/assets/egypt/visitors/resident-man-linen.glb",
+      "url": "/assets/egypt/visitors/resident-man-linen.glb",
+      "bytes": 157600,
+      "sha256": "1361964a45332aaa261eee3572e1ce535abe87fe2eb71c7cd571db5789fcfbda",
+      "triangles": 5624,
+      "images": 0,
+      "animations": []
+    },
+    {
+      "file": "public/assets/egypt/visitors/resident-man-olive.glb",
+      "url": "/assets/egypt/visitors/resident-man-olive.glb",
+      "bytes": 162412,
+      "sha256": "6c372cc7a02b56f2a7c89a01ee207cc3b0007f545a2a6965ea548bc6f9cc7177",
+      "triangles": 5856,
+      "images": 0,
+      "animations": []
+    },
+    {
+      "file": "public/assets/egypt/visitors/resident-woman-indigo.glb",
+      "url": "/assets/egypt/visitors/resident-woman-indigo.glb",
+      "bytes": 169656,
+      "sha256": "4381d8d9268182cc02b97e5252e88e2dfb3a71d25f184a1d3a3c173bfe5f3543",
+      "triangles": 6212,
+      "images": 0,
+      "animations": []
+    },
+    {
+      "file": "public/assets/egypt/visitors/visitor-man-blue.glb",
+      "url": "/assets/egypt/visitors/visitor-man-blue.glb",
+      "bytes": 170516,
+      "sha256": "1e07e05caae2e8716769dd01ab573bf229171349267a53efecc58bbb6edbf89f",
+      "triangles": 6084,
+      "images": 0,
+      "animations": []
+    },
+    {
+      "file": "public/assets/egypt/visitors/visitor-woman-sage.glb",
+      "url": "/assets/egypt/visitors/visitor-woman-sage.glb",
+      "bytes": 177040,
+      "sha256": "22eff25473941835bbfc105a2b8a6c5feea498a39acf37d49822f4ee085124de",
+      "triangles": 6524,
+      "images": 0,
+      "animations": []
+    },
+    {
+      "file": "public/assets/egypt/visitors/visitor-woman-scarf.glb",
+      "url": "/assets/egypt/visitors/visitor-woman-scarf.glb",
+      "bytes": 170428,
+      "sha256": "eb0f8d9aa6c73a4db0ccd0d8d276e2ede466bb9605d6b65ad8c41b210859e746",
+      "triangles": 6212,
+      "images": 0,
+      "animations": []
+    }
+  ],
+  "sharedTextureBytes": 31208200,
+  "uniqueSharedTextures": 41
+}

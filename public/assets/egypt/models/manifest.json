@@ -1,0 +1,252 @@
+{
+  "baladi-v1": {
+    "url": "/assets/egypt/models/baladi-v1.glb",
+    "bytes": 265144,
+    "sha256": "06bc3003895d039594d5d49c5e5f4ffc36063c9467e8e76376cd86b6b3b40fda",
+    "triangles": 5088,
+    "textures": [
+      "/assets/egypt/models/textures/b66ecb84c473ef4b-512-lossless.webp",
+      "/assets/egypt/models/textures/ccbd56afd416d1bb-1024-q92.webp",
+      "/assets/egypt/models/textures/2bed4185ece19a4f-256-lossless.webp"
+    ],
+    "animations": [],
+    "sourceLedger": "assets-src/meshy/egypt-v1/baladi/result.json",
+    "sourceKind": "Meshy 7.1; Blender authored cleanup/rig/LOD",
+    "meshopt": true,
+    "sourceTask": "01a0f526-4369-70dd-94d0-dc58261440cb",
+    "reference": "assets-src/references/egypt/models/baladi-studio-v1.png",
+    "sourceTextureResolution": [
+      2048,
+      2048
+    ],
+    "widthM": 0.21
+  },
+  "camel-v1": {
+    "url": "/assets/egypt/models/camel-v1.glb",
+    "bytes": 1586792,
+    "sha256": "6142e0287e025110e7a996b607ca3525c9fe0afc87574dc01789fd1dcc3b3e16",
+    "triangles": 28326,
+    "textures": [
+      "/assets/egypt/models/textures/c9d0fe4f07c1ae80-1024-lossless.webp",
+      "/assets/egypt/models/textures/161be3479fc99e6c-2048-q92.webp",
+      "/assets/egypt/models/textures/a8f33e6a65b94a57-512-lossless.webp"
+    ],
+    "animations": [
+      "Idle",
+      "Walk",
+      "KneelDown",
+      "StandUp"
+    ],
+    "sourceLedger": "assets-src/meshy/egypt-v1/camel/result.json",
+    "sourceKind": "Meshy 7.1; Blender authored cleanup/rig/LOD",
+    "meshopt": true,
+    "sourceTask": "01a0f51f-a002-7665-9e3d-a1b8e811c53a",
+    "reference": "assets-src/references/egypt/models/camel-studio-v1.png",
+    "sourceTextureResolution": [
+      2048,
+      2048
+    ],
+    "heightM": 2.6,
+    "skinJoints": 18
+  },
+  "date-palm-lod1": {
+    "url": "/assets/egypt/models/date-palm-lod1.glb",
+    "bytes": 573304,
+    "sha256": "35f3e0c6f81bd6fd7bb14db7fc113ad0cbf36320dff8f351ff0e0bc9bc58b854",
+    "triangles": 5962,
+    "textures": [
+      "/assets/egypt/models/textures/a62dd55da5997a0d-1024-lossless.webp",
+      "/assets/egypt/models/textures/1d2816e162549b2b-2048-q92.webp",
+      "/assets/egypt/models/textures/96dc6f2c5bc95a29-512-lossless.webp"
+    ],
+    "animations": [],
+    "sourceLedger": "assets-src/meshy/egypt-v1/date-palm/result.json",
+    "sourceKind": "Meshy 7.1; Blender authored cleanup/rig/LOD",
+    "meshopt": true,
+    "sourceTask": "01a0f526-206c-7261-8694-326c4f257978",
+    "reference": "assets-src/references/egypt/models/date-palm-studio-v1.png",
+    "sourceTextureResolution": [
+      2048,
+      2048
+    ],
+    "heightM": 8.5,
+    "lodDistances": [
+      24,
+      60
+    ]
+  },
+  "date-palm-lod2": {
+    "url": "/assets/egypt/models/date-palm-lod2.glb",
+    "bytes": 227040,
+    "sha256": "7a9ca2915b383b276d9d6139213ffcb9c787141c3d84cfe7086d7397f10dd606",
+    "triangles": 2271,
+    "textures": [
+      "/assets/egypt/models/textures/a62dd55da5997a0d-1024-lossless.webp",
+      "/assets/egypt/models/textures/1d2816e162549b2b-2048-q92.webp",
+      "/assets/egypt/models/textures/96dc6f2c5bc95a29-512-lossless.webp"
+    ],
+    "animations": [],
+    "sourceLedger": "assets-src/meshy/egypt-v1/date-palm/result.json",
+    "sourceKind": "Meshy 7.1; Blender authored cleanup/rig/LOD",
+    "meshopt": true,
+    "sourceTask": "01a0f526-206c-7261-8694-326c4f257978",
+    "reference": "assets-src/references/egypt/models/date-palm-studio-v1.png",
+    "sourceTextureResolution": [
+      2048,
+      2048
+    ],
+    "heightM": 8.5,
+    "lodDistances": [
+      24,
+      60
+    ]
+  },
+  "date-palm-v1": {
+    "url": "/assets/egypt/models/date-palm-v1.glb",
+    "bytes": 1137804,
+    "sha256": "39d82d6ee31bc4f5f4adbf26a31d05012510373eb9d9fdf12039973f794a03ca",
+    "triangles": 14197,
+    "textures": [
+      "/assets/egypt/models/textures/a62dd55da5997a0d-1024-lossless.webp",
+      "/assets/egypt/models/textures/1d2816e162549b2b-2048-q92.webp",
+      "/assets/egypt/models/textures/96dc6f2c5bc95a29-512-lossless.webp"
+    ],
+    "animations": [],
+    "sourceLedger": "assets-src/meshy/egypt-v1/date-palm/result.json",
+    "sourceKind": "Meshy 7.1; Blender authored cleanup/rig/LOD",
+    "meshopt": true,
+    "sourceTask": "01a0f526-206c-7261-8694-326c4f257978",
+    "reference": "assets-src/references/egypt/models/date-palm-studio-v1.png",
+    "sourceTextureResolution": [
+      2048,
+      2048
+    ],
+    "heightM": 8.5,
+    "lodDistances": [
+      24,
+      60
+    ]
+  },
+  "dates-v1": {
+    "url": "/assets/egypt/models/dates-v1.glb",
+    "bytes": 298228,
+    "sha256": "ca8f888ccf6cefe08762f57f45989f197e08038cb228f8d5a7b59ec1ccfef2e4",
+    "triangles": 5227,
+    "textures": [
+      "/assets/egypt/models/textures/05b2f6c8ee779e6f-512-lossless.webp",
+      "/assets/egypt/models/textures/196db29951b8c0cf-1024-q92.webp",
+      "/assets/egypt/models/textures/8a17461b4bcedfab-256-lossless.webp"
+    ],
+    "animations": [],
+    "sourceLedger": "assets-src/meshy/egypt-v1/dates/result.json",
+    "sourceKind": "Meshy 7.1; Blender authored cleanup/rig/LOD",
+    "meshopt": true,
+    "sourceTask": "01a0f526-3296-71df-8766-b715fb2881c9",
+    "reference": "assets-src/references/egypt/models/dates-studio-v1.png",
+    "sourceTextureResolution": [
+      2048,
+      2048
+    ],
+    "widthM": 0.16
+  },
+  "ful-v1": {
+    "url": "/assets/egypt/models/ful-v1.glb",
+    "bytes": 515036,
+    "sha256": "ff41b05b3ed38710d55965843f785472479ec560a04c11327ab5d40815328262",
+    "triangles": 8350,
+    "textures": [
+      "/assets/egypt/models/textures/9932b9d865440806-512-lossless.webp",
+      "/assets/egypt/models/textures/377a5628afae62c4-1024-q92.webp",
+      "/assets/egypt/models/textures/ad704262a8473a7c-256-lossless.webp"
+    ],
+    "animations": [],
+    "sourceLedger": "assets-src/meshy/egypt-v1/ful/result.json",
+    "sourceKind": "Meshy 7.1; Blender authored cleanup/rig/LOD",
+    "meshopt": true,
+    "sourceTask": "01a0f526-3a9a-70bf-8924-9a88bbc45107",
+    "reference": "assets-src/references/egypt/models/ful-studio-v1.png",
+    "sourceTextureResolution": [
+      2048,
+      2048
+    ],
+    "widthM": 0.23
+  },
+  "olive-tree-lod1": {
+    "url": "/assets/egypt/models/olive-tree-lod1.glb",
+    "bytes": 344860,
+    "sha256": "d6cd165b8066cefb54d7c41b0b09e31654e013d96e62372c3783c7928a26a096",
+    "triangles": 3487,
+    "textures": [
+      "/assets/egypt/models/textures/d92407503c9206a8-1024-lossless.webp",
+      "/assets/egypt/models/textures/8341cc834cfe0590-2048-q92.webp",
+      "/assets/egypt/models/textures/cd05c2b6d87f1fdf-512-lossless.webp"
+    ],
+    "animations": [],
+    "sourceLedger": "assets-src/meshy/egypt-v1/olive-tree/result.json",
+    "sourceKind": "Meshy 7.1; Blender authored cleanup/rig/LOD",
+    "meshopt": true,
+    "sourceTask": "01a0f526-2966-73b7-a54f-dbf98955b89f",
+    "reference": "assets-src/references/egypt/models/olive-tree-studio-v1.png",
+    "sourceTextureResolution": [
+      2048,
+      2048
+    ],
+    "heightM": 4.2,
+    "lodDistances": [
+      24,
+      60
+    ]
+  },
+  "olive-tree-lod2": {
+    "url": "/assets/egypt/models/olive-tree-lod2.glb",
+    "bytes": 138860,
+    "sha256": "965e78d432aaa3737c5a925790797dc6b11aed38b77a8c60a9034d5ea6f7ad1e",
+    "triangles": 1328,
+    "textures": [
+      "/assets/egypt/models/textures/d92407503c9206a8-1024-lossless.webp",
+      "/assets/egypt/models/textures/8341cc834cfe0590-2048-q92.webp",
+      "/assets/egypt/models/textures/cd05c2b6d87f1fdf-512-lossless.webp"
+    ],
+    "animations": [],
+    "sourceLedger": "assets-src/meshy/egypt-v1/olive-tree/result.json",
+    "sourceKind": "Meshy 7.1; Blender authored cleanup/rig/LOD",
+    "meshopt": true,
+    "sourceTask": "01a0f526-2966-73b7-a54f-dbf98955b89f",
+    "reference": "assets-src/references/egypt/models/olive-tree-studio-v1.png",
+    "sourceTextureResolution": [
+      2048,
+      2048
+    ],
+    "heightM": 4.2,
+    "lodDistances": [
+      24,
+      60
+    ]
+  },
+  "olive-tree-v1": {
+    "url": "/assets/egypt/models/olive-tree-v1.glb",
+    "bytes": 703504,
+    "sha256": "bdda849b08d6c1a078a48d5101eed1f9fea03ac5a4dcc83a597bfd8820590cf0",
+    "triangles": 8303,
+    "textures": [
+      "/assets/egypt/models/textures/d92407503c9206a8-1024-lossless.webp",
+      "/assets/egypt/models/textures/8341cc834cfe0590-2048-q92.webp",
+      "/assets/egypt/models/textures/cd05c2b6d87f1fdf-512-lossless.webp"
+    ],
+    "animations": [],
+    "sourceLedger": "assets-src/meshy/egypt-v1/olive-tree/result.json",
+    "sourceKind": "Meshy 7.1; Blender authored cleanup/rig/LOD",
+    "meshopt": true,
+    "sourceTask": "01a0f526-2966-73b7-a54f-dbf98955b89f",
+    "reference": "assets-src/references/egypt/models/olive-tree-studio-v1.png",
+    "sourceTextureResolution": [
+      2048,
+      2048
+    ],
+    "heightM": 4.2,
+    "lodDistances": [
+      24,
+      60
+    ]
+  }
+}

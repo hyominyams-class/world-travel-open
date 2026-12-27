@@ -1,0 +1,62 @@
+[
+  {
+    "avatar": "woman",
+    "kind": "coat",
+    "source": "public/assets/characters/player-cardigan-hair-v2.glb",
+    "sourceSha256": "28e73a54c78a61f65b9c1b0023e769c76cb5b2caab79ffc82e3c207441ca9b01",
+    "runtime": "public/assets/travel/clothing/woman-coat.glb",
+    "sha256": "8ce532c07063011f8f9d8249269b242390ec3da06d587f7abed1dd3bf4493dde",
+    "bytes": 203036,
+    "sourcePreserved": true,
+    "change": "Clothing surfaces only, outward padded shell, closed hems, independent fabric material; no animation exported",
+    "raw": "assets-src/travel/clothing/woman-coat.glb",
+    "triangles": 19992,
+    "optimization": "Clothing only: meshoptimizer error-limited reduction (.006), target 20k coat / 6k gloves, then Meshopt packaging; avatar geometry untouched",
+    "reduction": "Previously packaged output retained"
+  },
+  {
+    "avatar": "woman",
+    "kind": "gloves",
+    "source": "public/assets/characters/player-cardigan-hair-v2.glb",
+    "sourceSha256": "28e73a54c78a61f65b9c1b0023e769c76cb5b2caab79ffc82e3c207441ca9b01",
+    "runtime": "public/assets/travel/clothing/woman-gloves.glb",
+    "sha256": "a22a86314da751680db8baecf870ff2bbf36ed8c7806a99b95998b24d33103fd",
+    "bytes": 43648,
+    "sourcePreserved": true,
+    "change": "Clothing surfaces only, outward padded shell, closed hems, independent fabric material; no animation exported",
+    "raw": "assets-src/travel/clothing/woman-gloves.glb",
+    "triangles": 5990,
+    "optimization": "Clothing only: meshoptimizer error-limited reduction (.006), target 20k coat / 6k gloves, then Meshopt packaging; avatar geometry untouched",
+    "reduction": "Previously packaged output retained"
+  },
+  {
+    "avatar": "man",
+    "kind": "coat",
+    "source": "public/assets/characters/player-man-combined.glb",
+    "sourceSha256": "6766fbbac9bb84b0beeb023edc517f136984a76a5916bbf6ca355d94999ed193",
+    "runtime": "public/assets/travel/clothing/man-coat.glb",
+    "sha256": "30dfad4d0c64a0ecb003608963c70492c0a196b2b288d6eed18ff534de0b5927",
+    "bytes": 152100,
+    "sourcePreserved": true,
+    "change": "Clothing surfaces only, outward padded shell, closed hems, independent fabric material; no animation exported",
+    "raw": "assets-src/travel/clothing/man-coat.glb",
+    "triangles": 20000,
+    "optimization": "Clothing only: meshoptimizer error-limited reduction (.006), target 20k coat / 6k gloves, then Meshopt packaging; avatar geometry untouched",
+    "reduction": "Previously packaged output retained"
+  },
+  {
+    "avatar": "man",
+    "kind": "gloves",
+    "source": "public/assets/characters/player-man-combined.glb",
+    "sourceSha256": "6766fbbac9bb84b0beeb023edc517f136984a76a5916bbf6ca355d94999ed193",
+    "runtime": "public/assets/travel/clothing/man-gloves.glb",
+    "sha256": "d553e8333d5a55f10e6fcef855e7e7e3518732fb682c062c76b7f74b9d0fb418",
+    "bytes": 22388,
+    "sourcePreserved": true,
+    "change": "Clothing surfaces only, outward padded shell, closed hems, independent fabric material; no animation exported",
+    "raw": "assets-src/travel/clothing/man-gloves.glb",
+    "triangles": 2472,
+    "optimization": "Clothing only: meshoptimizer error-limited reduction (.006), target 20k coat / 6k gloves, then Meshopt packaging; avatar geometry untouched",
+    "reduction": "Already below target: 2472"
+  }
+]
