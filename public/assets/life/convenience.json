@@ -1,0 +1,175 @@
+{
+  "id": "convenience",
+  "glb": "/assets/life/convenience-v2/convenience-shelves-aa515eeb9237.glb",
+  "views": [
+    {
+      "id": "display",
+      "position": [
+        0,
+        1.462,
+        2.85
+      ],
+      "target": [
+        -2.72,
+        1,
+        2.72
+      ]
+    },
+    {
+      "id": "exit",
+      "position": [
+        0,
+        1.462,
+        3.4
+      ],
+      "target": [
+        0,
+        1.4,
+        7
+      ]
+    },
+    {
+      "id": "aisle",
+      "position": [
+        0,
+        1.462,
+        1.6
+      ],
+      "target": [
+        0,
+        1.4,
+        -4
+      ]
+    }
+  ],
+  "lights": [
+    {
+      "position": [
+        -2.5,
+        2.85,
+        -2.5
+      ],
+      "intensity": 16,
+      "color": [
+        0.94,
+        0.97,
+        1
+      ]
+    },
+    {
+      "position": [
+        -2.5,
+        2.85,
+        2.5
+      ],
+      "intensity": 16,
+      "color": [
+        0.94,
+        0.97,
+        1
+      ]
+    },
+    {
+      "position": [
+        2.5,
+        2.85,
+        -2.5
+      ],
+      "intensity": 16,
+      "color": [
+        0.94,
+        0.97,
+        1
+      ]
+    },
+    {
+      "position": [
+        2.5,
+        2.85,
+        2.5
+      ],
+      "intensity": 16,
+      "color": [
+        0.94,
+        0.97,
+        1
+      ]
+    }
+  ],
+  "bounds": [
+    -4.4,
+    4.4,
+    -4.85,
+    4.85
+  ],
+  "interiorRevision": "convenience-v2",
+  "floorY": 0.012,
+  "walkBounds": {
+    "minX": -4.4,
+    "maxX": 4.4,
+    "minZ": -4.85,
+    "maxZ": 4.85
+  },
+  "colliders": [
+    {
+      "x": -1.35,
+      "z": 0.1,
+      "width": 0.9,
+      "depth": 4
+    },
+    {
+      "x": 1.35,
+      "z": 0.1,
+      "width": 0.9,
+      "depth": 4
+    },
+    {
+      "x": 0,
+      "z": -4.46,
+      "width": 8.6,
+      "depth": 1.02
+    },
+    {
+      "x": -4.12,
+      "z": -0.5,
+      "width": 0.6,
+      "depth": 5.5
+    },
+    {
+      "x": 3.95,
+      "z": -0.75,
+      "width": 1,
+      "depth": 4.4
+    },
+    {
+      "x": 3.1,
+      "z": 3.22,
+      "width": 2.3,
+      "depth": 1.3
+    },
+    {
+      "x": -3.08,
+      "z": 4.54,
+      "width": 2.4,
+      "depth": 0.55
+    },
+    {
+      "x": -2.72,
+      "z": 2.72,
+      "width": 0.6,
+      "depth": 0.6
+    },
+    {
+      "x": -3.8,
+      "z": 3.85,
+      "width": 0.5,
+      "depth": 0.5
+    },
+    {
+      "x": -2.45,
+      "z": 3.85,
+      "width": 0.5,
+      "depth": 0.5
+    }
+  ]
+}

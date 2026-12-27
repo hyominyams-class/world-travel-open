@@ -1,0 +1,1550 @@
+{
+  "id": "myeongdong",
+  "glb": "/assets/map-render-v1/life-myeongdong-ktx2-025722be8722.glb",
+  "views": [
+    {
+      "id": "street",
+      "position": [
+        0,
+        1.45,
+        36
+      ],
+      "target": [
+        0,
+        3,
+        0
+      ],
+      "fov": 0.9272952180016123
+    },
+    {
+      "id": "cafe",
+      "position": [
+        1.4,
+        1.45,
+        15
+      ],
+      "target": [
+        5.3,
+        1.9,
+        12
+      ],
+      "fov": 0.7610127542247298
+    }
+  ],
+  "lights": [
+    {
+      "position": [
+        -5.3300001907348635,
+        2.65,
+        19.049999237060547
+      ],
+      "target": [
+        -3.980000190734864,
+        0.4,
+        19.049999237060547
+      ],
+      "intensity": 8,
+      "color": [
+        1,
+        0.8,
+        0.56
+      ],
+      "range": 9
+    },
+    {
+      "position": [
+        5.3300001907348635,
+        2.65,
+        19.149999618530273
+      ],
+      "target": [
+        3.980000190734864,
+        0.4,
+        19.149999618530273
+      ],
+      "intensity": 8,
+      "color": [
+        1,
+        0.8,
+        0.56
+      ],
+      "range": 9
+    },
+    {
+      "position": [
+        5.729999809265137,
+        2.65,
+        14.300000190734863
+      ],
+      "target": [
+        4.379999809265137,
+        0.4,
+        14.300000190734863
+      ],
+      "intensity": 8,
+      "color": [
+        1,
+        0.8,
+        0.56
+      ],
+      "range": 9
+    },
+    {
+      "position": [
+        -5.729999809265137,
+        2.65,
+        14
+      ],
+      "target": [
+        -4.379999809265137,
+        0.4,
+        14
+      ],
+      "intensity": 8,
+      "color": [
+        1,
+        0.8,
+        0.56
+      ],
+      "range": 9
+    }
+  ],
+  "bounds": [
+    -3.6,
+    3.6,
+    -46,
+    30
+  ],
+  "spawn": [
+    0,
+    1.45,
+    36
+  ],
+  "lookAt": [
+    0,
+    2.4,
+    0
+  ],
+  "signs": [
+    {
+      "position": [
+        -4.850999809265137,
+        3.43,
+        44.599998474121094
+      ],
+      "key": "life.md.shop.00",
+      "side": -1,
+      "width": 4.279999809265137,
+      "height": 0.56,
+      "color": "#f4ebd6",
+      "background": "#17392d",
+      "font": "sans",
+      "weight": 500
+    },
+    {
+      "position": [
+        -4.451000190734864,
+        3.31,
+        39.45000076293945
+      ],
+      "key": "life.md.shop.01",
+      "side": -1,
+      "width": 4.980000095367432,
+      "height": 0.7,
+      "color": "#f4ebd6",
+      "background": "#642530",
+      "font": "serif",
+      "weight": 650
+    },
+    {
+      "position": [
+        -3.8200001907348637,
+        5.1825,
+        41.3820007982254
+      ],
+      "side": 0,
+      "key": "life.md.shop.01",
+      "width": 0.64,
+      "height": 1.79,
+      "color": "#f1e6d3",
+      "background": "#642530",
+      "font": "serif"
+    },
+    {
+      "position": [
+        -3.7200001907348637,
+        6.2,
+        37.41300072956085
+      ],
+      "side": 0,
+      "key": "life.md.tenant.sowol",
+      "width": 0.67,
+      "height": 2.34,
+      "color": "#303d35",
+      "background": "#ded5ba",
+      "font": "sans"
+    },
+    {
+      "position": [
+        -4.554000190734864,
+        4.2,
+        39.45000076293945
+      ],
+      "side": -1,
+      "key": "life.md.tenant.sowol",
+      "width": 5.050000095367431,
+      "height": 0.35,
+      "color": "#26302f",
+      "background": "#ded5ba",
+      "font": "serif",
+      "weight": 650
+    },
+    {
+      "position": [
+        -4.451000190734864,
+        3.31,
+        34.599998474121094
+      ],
+      "key": "life.md.shop.02",
+      "side": -1,
+      "width": 3.679999904632568,
+      "height": 0.33,
+      "color": "#f4ebd6",
+      "background": "#1f344c",
+      "font": "serif",
+      "weight": 650
+    },
+    {
+      "position": [
+        -4.850999809265137,
+        3.43,
+        29.399999618530273
+      ],
+      "key": "life.md.shop.03",
+      "side": -1,
+      "width": 5.679999904632568,
+      "height": 0.56,
+      "color": "#26302f",
+      "background": "#ded5ba",
+      "font": "sans",
+      "weight": 500
+    },
+    {
+      "position": [
+        -4.219999809265137,
+        5.3925,
+        31.590999583244322
+      ],
+      "side": 0,
+      "key": "life.md.shop.03",
+      "width": 0.54,
+      "height": 2.3899999999999997,
+      "color": "#27382f",
+      "background": "#ded5ba",
+      "font": "sans"
+    },
+    {
+      "position": [
+        -4.119999809265137,
+        8.4,
+        27.117999651908878
+      ],
+      "side": 0,
+      "key": "life.md.tenant.onbit",
+      "width": 0.67,
+      "height": 2.34,
+      "color": "#f6eddb",
+      "background": "#244b7a",
+      "font": "sans"
+    },
+    {
+      "position": [
+        -4.953999809265137,
+        4.2,
+        29.399999618530273
+      ],
+      "side": -1,
+      "key": "life.md.tenant.onbit",
+      "width": 5.749999904632568,
+      "height": 0.35,
+      "color": "#f4ebd6",
+      "background": "#244b7a",
+      "font": "sans",
+      "weight": 500
+    },
+    {
+      "position": [
+        -4.451000190734864,
+        3.43,
+        24
+      ],
+      "key": "life.md.shop.04",
+      "side": -1,
+      "width": 4.08,
+      "height": 0.56,
+      "color": "#f4ebd6",
+      "background": "#20272b",
+      "font": "sans",
+      "weight": 500
+    },
+    {
+      "position": [
+        -3.8200001907348637,
+        5.0775,
+        22.195
+      ],
+      "side": 0,
+      "key": "life.md.shop.04",
+      "width": 0.64,
+      "height": 1.49,
+      "color": "#f1e6d3",
+      "background": "#20272b",
+      "font": "sans"
+    },
+    {
+      "position": [
+        -3.7200001907348637,
+        9,
+        22.278000000000002
+      ],
+      "side": 0,
+      "key": "life.md.tenant.yeoul",
+      "width": 0.67,
+      "height": 2.34,
+      "color": "#f6eddb",
+      "background": "#642530",
+      "font": "sans"
+    },
+    {
+      "position": [
+        -4.554000190734864,
+        4.2,
+        24
+      ],
+      "side": -1,
+      "key": "life.md.tenant.yeoul",
+      "width": 4.1499999999999995,
+      "height": 0.35,
+      "color": "#f4ebd6",
+      "background": "#642530",
+      "font": "sans",
+      "weight": 500
+    },
+    {
+      "position": [
+        -4.451000190734864,
+        3.31,
+        19.049999237060547
+      ],
+      "key": "life.md.shop.05",
+      "side": -1,
+      "width": 4.779999809265137,
+      "height": 0.7,
+      "color": "#f4ebd6",
+      "background": "#8b622a",
+      "font": "serif",
+      "weight": 650
+    },
+    {
+      "position": [
+        -4.850999809265137,
+        3.31,
+        14
+      ],
+      "key": "life.md.shop.06",
+      "side": -1,
+      "width": 4.279999809265137,
+      "height": 0.33,
+      "color": "#f4ebd6",
+      "background": "#244b7a",
+      "font": "sans",
+      "weight": 650
+    },
+    {
+      "position": [
+        -4.219999809265137,
+        5.2875,
+        12.1210000705719
+      ],
+      "side": 0,
+      "key": "life.md.shop.06",
+      "width": 0.54,
+      "height": 2.09,
+      "color": "#f1e6d3",
+      "background": "#244b7a",
+      "font": "sans"
+    },
+    {
+      "position": [
+        -4.119999809265137,
+        6.3,
+        12.208000066757203
+      ],
+      "side": 0,
+      "key": "life.md.tenant.goun",
+      "width": 0.67,
+      "height": 2.34,
+      "color": "#f6eddb",
+      "background": "#17392d",
+      "font": "sans"
+    },
+    {
+      "position": [
+        -4.953999809265137,
+        4.2,
+        14
+      ],
+      "side": -1,
+      "key": "life.md.tenant.goun",
+      "width": 4.349999809265136,
+      "height": 0.35,
+      "color": "#f4ebd6",
+      "background": "#17392d",
+      "font": "sans",
+      "weight": 650
+    },
+    {
+      "position": [
+        -4.451000190734864,
+        3.31,
+        8.850000381469727
+      ],
+      "key": "life.md.shop.07",
+      "side": -1,
+      "width": 4.980000095367432,
+      "height": 0.7,
+      "color": "#f4ebd6",
+      "background": "#914a32",
+      "font": "serif",
+      "weight": 650
+    },
+    {
+      "position": [
+        -4.451000190734864,
+        3.43,
+        4
+      ],
+      "key": "life.md.shop.08",
+      "side": -1,
+      "width": 3.679999904632568,
+      "height": 0.56,
+      "color": "#f4ebd6",
+      "background": "#17392d",
+      "font": "serif",
+      "weight": 500
+    },
+    {
+      "position": [
+        -3.8200001907348637,
+        5.0775,
+        2.3430000352859497
+      ],
+      "side": 0,
+      "key": "life.md.shop.08",
+      "width": 0.7400000000000001,
+      "height": 1.49,
+      "color": "#f1e6d3",
+      "background": "#17392d",
+      "font": "sans"
+    },
+    {
+      "position": [
+        -4.850999809265137,
+        3.31,
+        -1.2000000476837158
+      ],
+      "key": "life.md.shop.09",
+      "side": -1,
+      "width": 5.679999904632568,
+      "height": 0.33,
+      "color": "#f4ebd6",
+      "background": "#88565c",
+      "font": "sans",
+      "weight": 650
+    },
+    {
+      "position": [
+        -4.451000190734864,
+        3.43,
+        -6.599999904632568
+      ],
+      "key": "life.md.shop.10",
+      "side": -1,
+      "width": 4.08,
+      "height": 0.56,
+      "color": "#f4ebd6",
+      "background": "#1f344c",
+      "font": "sans",
+      "weight": 500
+    },
+    {
+      "position": [
+        -3.8200001907348637,
+        5.2875,
+        -8.404999904632568
+      ],
+      "side": 0,
+      "key": "life.md.shop.10",
+      "width": 0.64,
+      "height": 2.09,
+      "color": "#f1e6d3",
+      "background": "#1f344c",
+      "font": "sans"
+    },
+    {
+      "position": [
+        -3.7200001907348637,
+        7,
+        -8.321999904632568
+      ],
+      "side": 0,
+      "key": "life.md.tenant.nuri",
+      "width": 0.67,
+      "height": 2.34,
+      "color": "#f6eddb",
+      "background": "#8b622a",
+      "font": "sans"
+    },
+    {
+      "position": [
+        -4.554000190734864,
+        4.2,
+        -6.599999904632568
+      ],
+      "side": -1,
+      "key": "life.md.tenant.nuri",
+      "width": 4.1499999999999995,
+      "height": 0.35,
+      "color": "#f4ebd6",
+      "background": "#8b622a",
+      "font": "sans",
+      "weight": 500
+    },
+    {
+      "position": [
+        -4.451000190734864,
+        3.31,
+        -11.550000190734863
+      ],
+      "key": "life.md.shop.11",
+      "side": -1,
+      "width": 4.779999809265137,
+      "height": 0.7,
+      "color": "#f4ebd6",
+      "background": "#17392d",
+      "font": "sans",
+      "weight": 650
+    },
+    {
+      "position": [
+        -4.850999809265137,
+        3.31,
+        -16.600000381469727
+      ],
+      "key": "life.md.shop.12",
+      "side": -1,
+      "width": 4.279999809265137,
+      "height": 0.33,
+      "color": "#f4ebd6",
+      "background": "#642530",
+      "font": "sans",
+      "weight": 650
+    },
+    {
+      "position": [
+        -4.219999809265137,
+        5.0775,
+        -18.479000310897828
+      ],
+      "side": 0,
+      "key": "life.md.shop.12",
+      "width": 0.54,
+      "height": 1.49,
+      "color": "#f1e6d3",
+      "background": "#642530",
+      "font": "sans"
+    },
+    {
+      "position": [
+        -4.451000190734864,
+        3.31,
+        -21.75
+      ],
+      "key": "life.md.shop.13",
+      "side": -1,
+      "width": 4.980000095367432,
+      "height": 0.7,
+      "color": "#26302f",
+      "background": "#ded5ba",
+      "font": "serif",
+      "weight": 650
+    },
+    {
+      "position": [
+        -3.8200001907348637,
+        5.1825,
+        -19.81799996471405
+      ],
+      "side": 0,
+      "key": "life.md.shop.13",
+      "width": 0.64,
+      "height": 1.79,
+      "color": "#27382f",
+      "background": "#ded5ba",
+      "font": "serif"
+    },
+    {
+      "position": [
+        -4.451000190734864,
+        3.43,
+        -26.600000381469727
+      ],
+      "key": "life.md.shop.14",
+      "side": -1,
+      "width": 3.679999904632568,
+      "height": 0.56,
+      "color": "#f4ebd6",
+      "background": "#914a32",
+      "font": "serif",
+      "weight": 500
+    },
+    {
+      "position": [
+        4.850999809265137,
+        3.43,
+        44.900001525878906
+      ],
+      "key": "life.md.shop.15",
+      "side": 1,
+      "width": 3.679999904632568,
+      "height": 0.56,
+      "color": "#f4ebd6",
+      "background": "#88565c",
+      "font": "sans",
+      "weight": 500
+    },
+    {
+      "position": [
+        4.451000190734864,
+        3.31,
+        39.70000076293945
+      ],
+      "key": "life.md.shop.16",
+      "side": 1,
+      "width": 5.679999904632568,
+      "height": 0.33,
+      "color": "#f4ebd6",
+      "background": "#244b7a",
+      "font": "sans",
+      "weight": 650
+    },
+    {
+      "position": [
+        3.8200001907348637,
+        5.0775,
+        37.303000798225405
+      ],
+      "side": 0,
+      "key": "life.md.shop.16",
+      "width": 0.64,
+      "height": 1.49,
+      "color": "#f1e6d3",
+      "background": "#244b7a",
+      "font": "sans"
+    },
+    {
+      "position": [
+        3.7200001907348637,
+        7.8,
+        37.418000796318054
+      ],
+      "side": 0,
+      "key": "life.md.tenant.byeol",
+      "width": 0.67,
+      "height": 2.34,
+      "color": "#f6eddb",
+      "background": "#20272b",
+      "font": "sans"
+    },
+    {
+      "position": [
+        4.554000190734864,
+        4.2,
+        39.70000076293945
+      ],
+      "side": 1,
+      "key": "life.md.tenant.byeol",
+      "width": 5.749999904632568,
+      "height": 0.35,
+      "color": "#f4ebd6",
+      "background": "#20272b",
+      "font": "sans",
+      "weight": 650
+    },
+    {
+      "position": [
+        4.451000190734864,
+        3.31,
+        34.29999923706055
+      ],
+      "key": "life.md.shop.17",
+      "side": 1,
+      "width": 4.08,
+      "height": 0.7,
+      "color": "#f4ebd6",
+      "background": "#17392d",
+      "font": "sans",
+      "weight": 650
+    },
+    {
+      "position": [
+        3.8200001907348637,
+        5.1825,
+        35.89899923706054
+      ],
+      "side": 0,
+      "key": "life.md.shop.17",
+      "width": 0.7400000000000001,
+      "height": 1.79,
+      "color": "#f1e6d3",
+      "background": "#17392d",
+      "font": "sans"
+    },
+    {
+      "position": [
+        4.850999809265137,
+        3.43,
+        29.350000381469727
+      ],
+      "key": "life.md.shop.18",
+      "side": 1,
+      "width": 4.779999809265137,
+      "height": 0.56,
+      "color": "#f4ebd6",
+      "background": "#20272b",
+      "font": "sans",
+      "weight": 500
+    },
+    {
+      "position": [
+        4.219999809265137,
+        5.2875,
+        27.286000452041623
+      ],
+      "side": 0,
+      "key": "life.md.shop.18",
+      "width": 0.54,
+      "height": 2.09,
+      "color": "#f1e6d3",
+      "background": "#20272b",
+      "font": "sans"
+    },
+    {
+      "position": [
+        4.119999809265137,
+        6.4,
+        27.38300044822693
+      ],
+      "side": 0,
+      "key": "life.md.tenant.haedam",
+      "width": 0.67,
+      "height": 2.34,
+      "color": "#f6eddb",
+      "background": "#914a32",
+      "font": "sans"
+    },
+    {
+      "position": [
+        4.953999809265137,
+        4.2,
+        29.350000381469727
+      ],
+      "side": 1,
+      "key": "life.md.tenant.haedam",
+      "width": 4.849999809265136,
+      "height": 0.35,
+      "color": "#f4ebd6",
+      "background": "#914a32",
+      "font": "sans",
+      "weight": 500
+    },
+    {
+      "position": [
+        4.451000190734864,
+        3.31,
+        24.299999237060547
+      ],
+      "key": "life.md.shop.19",
+      "side": 1,
+      "width": 4.279999809265137,
+      "height": 0.7,
+      "color": "#f4ebd6",
+      "background": "#8b622a",
+      "font": "serif",
+      "weight": 650
+    },
+    {
+      "position": [
+        4.451000190734864,
+        3.31,
+        19.149999618530273
+      ],
+      "key": "life.md.shop.20",
+      "side": 1,
+      "width": 4.980000095367432,
+      "height": 0.33,
+      "color": "#f4ebd6",
+      "background": "#1f344c",
+      "font": "serif",
+      "weight": 650
+    },
+    {
+      "position": [
+        3.8200001907348637,
+        5.0775,
+        17.01199958324432
+      ],
+      "side": 0,
+      "key": "life.md.shop.20",
+      "width": 0.7400000000000001,
+      "height": 1.49,
+      "color": "#f1e6d3",
+      "background": "#1f344c",
+      "font": "sans"
+    },
+    {
+      "position": [
+        3.7200001907348637,
+        8,
+        17.112999585151673
+      ],
+      "side": 0,
+      "key": "life.md.tenant.moru",
+      "width": 0.67,
+      "height": 2.34,
+      "color": "#f6eddb",
+      "background": "#1f344c",
+      "font": "sans"
+    },
+    {
+      "position": [
+        4.554000190734864,
+        4.2,
+        19.149999618530273
+      ],
+      "side": 1,
+      "key": "life.md.tenant.moru",
+      "width": 5.050000095367431,
+      "height": 0.35,
+      "color": "#f4ebd6",
+      "background": "#1f344c",
+      "font": "serif",
+      "weight": 650
+    },
+    {
+      "position": [
+        4.850999809265137,
+        3.31,
+        14.300000190734863
+      ],
+      "key": "life.place.cafe",
+      "side": 1,
+      "width": 3.679999904632568,
+      "height": 0.7,
+      "color": "#f4ebd6",
+      "background": "#17392d",
+      "font": "sans",
+      "weight": 650
+    },
+    {
+      "position": [
+        4.219999809265137,
+        5.1825,
+        15.751000155448914
+      ],
+      "side": 0,
+      "key": "life.place.cafe",
+      "width": 0.54,
+      "height": 1.79,
+      "color": "#f1e6d3",
+      "background": "#17392d",
+      "font": "sans"
+    },
+    {
+      "position": [
+        4.451000190734864,
+        3.43,
+        9.100000381469727
+      ],
+      "key": "life.md.shop.22",
+      "side": 1,
+      "width": 5.679999904632568,
+      "height": 0.56,
+      "color": "#26302f",
+      "background": "#ded5ba",
+      "font": "sans",
+      "weight": 500
+    },
+    {
+      "position": [
+        3.8200001907348637,
+        5.2875,
+        6.7030004167556765
+      ],
+      "side": 0,
+      "key": "life.md.shop.22",
+      "width": 0.64,
+      "height": 2.09,
+      "color": "#27382f",
+      "background": "#ded5ba",
+      "font": "sans"
+    },
+    {
+      "position": [
+        4.451000190734864,
+        3.31,
+        3.700000047683716
+      ],
+      "key": "life.md.shop.23",
+      "side": 1,
+      "width": 4.08,
+      "height": 0.33,
+      "color": "#f4ebd6",
+      "background": "#642530",
+      "font": "sans",
+      "weight": 650
+    },
+    {
+      "position": [
+        3.7200001907348637,
+        7.2,
+        1.9780000476837158
+      ],
+      "side": 0,
+      "key": "life.md.tenant.dalon",
+      "width": 0.67,
+      "height": 2.34,
+      "color": "#303d35",
+      "background": "#ded5ba",
+      "font": "sans"
+    },
+    {
+      "position": [
+        4.554000190734864,
+        4.2,
+        3.700000047683716
+      ],
+      "side": 1,
+      "key": "life.md.tenant.dalon",
+      "width": 4.1499999999999995,
+      "height": 0.35,
+      "color": "#26302f",
+      "background": "#ded5ba",
+      "font": "sans",
+      "weight": 650
+    },
+    {
+      "position": [
+        4.850999809265137,
+        3.43,
+        -1.25
+      ],
+      "key": "life.md.shop.24",
+      "side": 1,
+      "width": 4.779999809265137,
+      "height": 0.56,
+      "color": "#f4ebd6",
+      "background": "#914a32",
+      "font": "sans",
+      "weight": 500
+    },
+    {
+      "position": [
+        4.451000190734864,
+        3.31,
+        -6.300000190734863
+      ],
+      "key": "life.md.shop.25",
+      "side": 1,
+      "width": 4.279999809265137,
+      "height": 0.7,
+      "color": "#f4ebd6",
+      "background": "#244b7a",
+      "font": "serif",
+      "weight": 650
+    },
+    {
+      "position": [
+        3.8200001907348637,
+        5.1825,
+        -4.627000261306763
+      ],
+      "side": 0,
+      "key": "life.md.shop.25",
+      "width": 0.64,
+      "height": 1.79,
+      "color": "#f1e6d3",
+      "background": "#244b7a",
+      "font": "serif"
+    },
+    {
+      "position": [
+        4.451000190734864,
+        3.31,
+        -11.449999809265137
+      ],
+      "key": "life.md.shop.26",
+      "side": 1,
+      "width": 4.980000095367432,
+      "height": 0.33,
+      "color": "#f4ebd6",
+      "background": "#8b622a",
+      "font": "serif",
+      "weight": 650
+    },
+    {
+      "position": [
+        4.850999809265137,
+        3.43,
+        -16.299999237060547
+      ],
+      "key": "life.md.shop.27",
+      "side": 1,
+      "width": 3.679999904632568,
+      "height": 0.56,
+      "color": "#f4ebd6",
+      "background": "#88565c",
+      "font": "sans",
+      "weight": 500
+    },
+    {
+      "position": [
+        4.219999809265137,
+        5.3925,
+        -14.848999272346497
+      ],
+      "side": 0,
+      "key": "life.md.shop.27",
+      "width": 0.54,
+      "height": 2.3899999999999997,
+      "color": "#f1e6d3",
+      "background": "#88565c",
+      "font": "sans"
+    },
+    {
+      "position": [
+        4.451000190734864,
+        3.31,
+        -21.5
+      ],
+      "key": "life.md.shop.28",
+      "side": 1,
+      "width": 5.679999904632568,
+      "height": 0.7,
+      "color": "#f4ebd6",
+      "background": "#1f344c",
+      "font": "sans",
+      "weight": 650
+    },
+    {
+      "position": [
+        4.451000190734864,
+        3.43,
+        -26.899999618530273
+      ],
+      "key": "life.md.shop.29",
+      "side": 1,
+      "width": 4.08,
+      "height": 0.56,
+      "color": "#f4ebd6",
+      "background": "#17392d",
+      "font": "sans",
+      "weight": 500
+    },
+    {
+      "position": [
+        3.8200001907348637,
+        5.1825,
+        -25.300999618530277
+      ],
+      "side": 0,
+      "key": "life.md.shop.29",
+      "width": 0.7400000000000001,
+      "height": 1.79,
+      "color": "#f1e6d3",
+      "background": "#17392d",
+      "font": "sans"
+    },
+    {
+      "position": [
+        3.7200001907348637,
+        9.4,
+        -28.62199961853027
+      ],
+      "side": 0,
+      "key": "life.md.tenant.seori",
+      "width": 0.67,
+      "height": 2.34,
+      "color": "#f6eddb",
+      "background": "#88565c",
+      "font": "sans"
+    },
+    {
+      "position": [
+        4.554000190734864,
+        4.2,
+        -26.899999618530273
+      ],
+      "side": 1,
+      "key": "life.md.tenant.seori",
+      "width": 4.1499999999999995,
+      "height": 0.35,
+      "color": "#f4ebd6",
+      "background": "#88565c",
+      "font": "sans",
+      "weight": 500
+    },
+    {
+      "position": [
+        -3.8200001907348637,
+        5.1825,
+        41.5880007982254
+      ],
+      "side": 0,
+      "key": "life.md.shop.01",
+      "width": 0.64,
+      "height": 1.79,
+      "color": "#f1e6d3",
+      "background": "#642530",
+      "font": "serif"
+    },
+    {
+      "position": [
+        -3.7200001907348637,
+        6.2,
+        37.637000729560846
+      ],
+      "side": 0,
+      "key": "life.md.tenant.sowol",
+      "width": 0.67,
+      "height": 2.34,
+      "color": "#303d35",
+      "background": "#ded5ba",
+      "font": "sans"
+    },
+    {
+      "position": [
+        -4.219999809265137,
+        5.3925,
+        31.79699958324432
+      ],
+      "side": 0,
+      "key": "life.md.shop.03",
+      "width": 0.54,
+      "height": 2.3899999999999997,
+      "color": "#27382f",
+      "background": "#ded5ba",
+      "font": "sans"
+    },
+    {
+      "position": [
+        -4.119999809265137,
+        8.4,
+        27.34199965190888
+      ],
+      "side": 0,
+      "key": "life.md.tenant.onbit",
+      "width": 0.67,
+      "height": 2.34,
+      "color": "#f6eddb",
+      "background": "#244b7a",
+      "font": "sans"
+    },
+    {
+      "position": [
+        -3.8200001907348637,
+        5.0775,
+        22.401
+      ],
+      "side": 0,
+      "key": "life.md.shop.04",
+      "width": 0.64,
+      "height": 1.49,
+      "color": "#f1e6d3",
+      "background": "#20272b",
+      "font": "sans"
+    },
+    {
+      "position": [
+        -3.7200001907348637,
+        9,
+        22.502000000000002
+      ],
+      "side": 0,
+      "key": "life.md.tenant.yeoul",
+      "width": 0.67,
+      "height": 2.34,
+      "color": "#f6eddb",
+      "background": "#642530",
+      "font": "sans"
+    },
+    {
+      "position": [
+        -4.219999809265137,
+        5.2875,
+        12.3270000705719
+      ],
+      "side": 0,
+      "key": "life.md.shop.06",
+      "width": 0.54,
+      "height": 2.09,
+      "color": "#f1e6d3",
+      "background": "#244b7a",
+      "font": "sans"
+    },
+    {
+      "position": [
+        -4.119999809265137,
+        6.3,
+        12.432000066757203
+      ],
+      "side": 0,
+      "key": "life.md.tenant.goun",
+      "width": 0.67,
+      "height": 2.34,
+      "color": "#f6eddb",
+      "background": "#17392d",
+      "font": "sans"
+    },
+    {
+      "position": [
+        -3.8200001907348637,
+        5.0775,
+        2.5490000352859497
+      ],
+      "side": 0,
+      "key": "life.md.shop.08",
+      "width": 0.7400000000000001,
+      "height": 1.49,
+      "color": "#f1e6d3",
+      "background": "#17392d",
+      "font": "sans"
+    },
+    {
+      "position": [
+        -3.8200001907348637,
+        5.2875,
+        -8.198999904632569
+      ],
+      "side": 0,
+      "key": "life.md.shop.10",
+      "width": 0.64,
+      "height": 2.09,
+      "color": "#f1e6d3",
+      "background": "#1f344c",
+      "font": "sans"
+    },
+    {
+      "position": [
+        -3.7200001907348637,
+        7,
+        -8.097999904632568
+      ],
+      "side": 0,
+      "key": "life.md.tenant.nuri",
+      "width": 0.67,
+      "height": 2.34,
+      "color": "#f6eddb",
+      "background": "#8b622a",
+      "font": "sans"
+    },
+    {
+      "position": [
+        -4.219999809265137,
+        5.0775,
+        -18.273000310897828
+      ],
+      "side": 0,
+      "key": "life.md.shop.12",
+      "width": 0.54,
+      "height": 1.49,
+      "color": "#f1e6d3",
+      "background": "#642530",
+      "font": "sans"
+    },
+    {
+      "position": [
+        -3.8200001907348637,
+        5.1825,
+        -19.61199996471405
+      ],
+      "side": 0,
+      "key": "life.md.shop.13",
+      "width": 0.64,
+      "height": 1.79,
+      "color": "#27382f",
+      "background": "#ded5ba",
+      "font": "serif"
+    },
+    {
+      "position": [
+        3.8200001907348637,
+        5.0775,
+        37.50900079822541
+      ],
+      "side": 0,
+      "key": "life.md.shop.16",
+      "width": 0.64,
+      "height": 1.49,
+      "color": "#f1e6d3",
+      "background": "#244b7a",
+      "font": "sans"
+    },
+    {
+      "position": [
+        3.7200001907348637,
+        7.8,
+        37.64200079631805
+      ],
+      "side": 0,
+      "key": "life.md.tenant.byeol",
+      "width": 0.67,
+      "height": 2.34,
+      "color": "#f6eddb",
+      "background": "#20272b",
+      "font": "sans"
+    },
+    {
+      "position": [
+        3.8200001907348637,
+        5.1825,
+        36.10499923706055
+      ],
+      "side": 0,
+      "key": "life.md.shop.17",
+      "width": 0.7400000000000001,
+      "height": 1.79,
+      "color": "#f1e6d3",
+      "background": "#17392d",
+      "font": "sans"
+    },
+    {
+      "position": [
+        4.219999809265137,
+        5.2875,
+        27.492000452041623
+      ],
+      "side": 0,
+      "key": "life.md.shop.18",
+      "width": 0.54,
+      "height": 2.09,
+      "color": "#f1e6d3",
+      "background": "#20272b",
+      "font": "sans"
+    },
+    {
+      "position": [
+        4.119999809265137,
+        6.4,
+        27.60700044822693
+      ],
+      "side": 0,
+      "key": "life.md.tenant.haedam",
+      "width": 0.67,
+      "height": 2.34,
+      "color": "#f6eddb",
+      "background": "#914a32",
+      "font": "sans"
+    },
+    {
+      "position": [
+        3.8200001907348637,
+        5.0775,
+        17.21799958324432
+      ],
+      "side": 0,
+      "key": "life.md.shop.20",
+      "width": 0.7400000000000001,
+      "height": 1.49,
+      "color": "#f1e6d3",
+      "background": "#1f344c",
+      "font": "sans"
+    },
+    {
+      "position": [
+        3.7200001907348637,
+        8,
+        17.336999585151673
+      ],
+      "side": 0,
+      "key": "life.md.tenant.moru",
+      "width": 0.67,
+      "height": 2.34,
+      "color": "#f6eddb",
+      "background": "#1f344c",
+      "font": "sans"
+    },
+    {
+      "position": [
+        4.219999809265137,
+        5.1825,
+        15.957000155448913
+      ],
+      "side": 0,
+      "key": "life.place.cafe",
+      "width": 0.54,
+      "height": 1.79,
+      "color": "#f1e6d3",
+      "background": "#17392d",
+      "font": "sans"
+    },
+    {
+      "position": [
+        3.8200001907348637,
+        5.2875,
+        6.909000416755677
+      ],
+      "side": 0,
+      "key": "life.md.shop.22",
+      "width": 0.64,
+      "height": 2.09,
+      "color": "#27382f",
+      "background": "#ded5ba",
+      "font": "sans"
+    },
+    {
+      "position": [
+        3.7200001907348637,
+        7.2,
+        2.202000047683716
+      ],
+      "side": 0,
+      "key": "life.md.tenant.dalon",
+      "width": 0.67,
+      "height": 2.34,
+      "color": "#303d35",
+      "background": "#ded5ba",
+      "font": "sans"
+    },
+    {
+      "position": [
+        3.8200001907348637,
+        5.1825,
+        -4.421000261306762
+      ],
+      "side": 0,
+      "key": "life.md.shop.25",
+      "width": 0.64,
+      "height": 1.79,
+      "color": "#f1e6d3",
+      "background": "#244b7a",
+      "font": "serif"
+    },
+    {
+      "position": [
+        4.219999809265137,
+        5.3925,
+        -14.642999272346497
+      ],
+      "side": 0,
+      "key": "life.md.shop.27",
+      "width": 0.54,
+      "height": 2.3899999999999997,
+      "color": "#f1e6d3",
+      "background": "#88565c",
+      "font": "sans"
+    },
+    {
+      "position": [
+        3.8200001907348637,
+        5.1825,
+        -25.094999618530277
+      ],
+      "side": 0,
+      "key": "life.md.shop.29",
+      "width": 0.7400000000000001,
+      "height": 1.79,
+      "color": "#f1e6d3",
+      "background": "#17392d",
+      "font": "sans"
+    },
+    {
+      "position": [
+        3.7200001907348637,
+        9.4,
+        -28.39799961853027
+      ],
+      "side": 0,
+      "key": "life.md.tenant.seori",
+      "width": 0.67,
+      "height": 2.34,
+      "color": "#f6eddb",
+      "background": "#88565c",
+      "font": "sans"
+    }
+  ],
+  "source": {
+    "quality": {
+      "script": "tools/blender/refine_life_exteriors.py",
+      "editable": "assets-src/blender/life/myeongdong-quality.blend",
+      "authored": "2026-09-12",
+      "scope": "Fictional open storefront bays"
+    }
+  },
+  "architectureAssets": [],
+  "frontageRevision": "myeongdong-street-v3",
+  "frontageBake": {
+    "texture": "/assets/life/myeongdong-street-v3/irradiance-clean.png",
+    "scale": 9
+  },
+  "colliders": [
+    {
+      "x": -4.1,
+      "z": 30.8,
+      "width": 0.94,
+      "depth": 1.72,
+      "tag": "v3-cart"
+    },
+    {
+      "x": 4.12,
+      "z": -9,
+      "width": 0.94,
+      "depth": 1.72,
+      "tag": "v3-cart"
+    },
+    {
+      "x": -4.08,
+      "z": -19.6,
+      "width": 0.94,
+      "depth": 1.72,
+      "tag": "v3-cart"
+    }
+  ],
+  "facadeTextures": {
+    "stone": "/assets/life/myeongdong-street-v3/facade-stone.jpg",
+    "plaster": "/assets/life/myeongdong-street-v3/facade-plaster.jpg"
+  },
+  "contentSha256": "025722be87227afdeb1155f4ecfbc265628d59bf93b5c485548e36f9c605b42a",
+  "sharedTextures": [
+    "/assets/map-render-v1/5321d9d56c62956a39bd1028bc956697830887a2359dab900dc896a744a60d05.webp",
+    "/assets/map-render-v1/371794fe78ed17da8a9501e0d7f6780194847f89f705c89964e6796bd08cb9ff.webp",
+    "/assets/map-render-v1/200b3236c38f6c45e77159faca3759259dff2d7ea21995f7522b49b607436c30.webp",
+    "/assets/map-render-v1/8926a6675eb33994a59848461ad08e5f2c6e4df4a7c16650a32c4025339d6e82.webp",
+    "/assets/map-render-v1/1e5f9fec96ae5bc5c6492f5201e7ad9335a4991feed51261418bb7aa9144b60c.webp",
+    "/assets/map-render-v1/32ffb1a11e9d9e965350594615f45586e7df424fe0f2439db4b4636646c38047.webp",
+    "/assets/map-render-v1/e306610b7d06261fc1c20fcd56796d758bcbdb029be1bb1ec14fc62bb93baf03.webp",
+    "/assets/map-render-v1/23bc73ae0b4b7af1b68db8bcee305bd3dfef2bf72e80d9c067ab50983f5898fe.webp",
+    "/assets/map-render-v1/811696e8275ba3a381baf368ee77ab92fcb124692364b262876662cf968bec1b.ktx2",
+    "/assets/map-render-v1/56c6265a088117aa53ec2e6e97a72162516d04788b309260ede2a402b87df42d.ktx2",
+    "/assets/map-render-v1/3dc08dd933457da3ddee30bdff1ad8915d6626ecb6d4e3b29a8516afff693b72.ktx2",
+    "/assets/map-render-v1/b8275878a020043503150476e673a44baed403aeb3b49fe9597974c544090186.ktx2",
+    "/assets/map-render-v1/33ca42b79a5bfbb536c0a718f89741fc018a01e15583b640d6b089f18ba20ede.ktx2",
+    "/assets/map-render-v1/325f30815e384f3631b3552d65601c306f46a0b0cddbc063c62bf371699b57d0.ktx2",
+    "/assets/map-render-v1/46278b01665d38c6c1ee762d4b4933d13442b32a91f1c5206322bdb55f858565.ktx2"
+  ],
+  "ktx2": {
+    "version": 1,
+    "sourceSha256": "e603c62d062bcb6b033dd6d8cfa21fa6eaa3bfe7d71155fa4256e918b3688882",
+    "originalPackedPath": "public/assets/life/myeongdong-street-v3/myeongdong.glb"
+  }
+}

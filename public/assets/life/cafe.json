@@ -1,0 +1,588 @@
+{
+  "schemaVersion": 1,
+  "id": "cafe",
+  "name": "산책 카페",
+  "glb": "/assets/life/cafe-seating-v5/cafe.glb",
+  "floorY": 0.005,
+  "walkBounds": {
+    "minX": -3.65,
+    "maxX": 3.15,
+    "minZ": -4.65,
+    "maxZ": 4.9
+  },
+  "spawn": [
+    0,
+    1.655,
+    4.1
+  ],
+  "lookAt": [
+    -0.4,
+    1.3,
+    -1.5
+  ],
+  "spawns": {
+    "entrance": {
+      "position": [
+        0,
+        1.655,
+        4.1
+      ],
+      "lookAt": [
+        -0.4,
+        1.3,
+        -1.5
+      ]
+    }
+  },
+  "orbit": {
+    "target": [
+      0,
+      1.3,
+      0
+    ],
+    "alpha": 1,
+    "beta": 1.25,
+    "radius": 7
+  },
+  "colliders": [
+    {
+      "x": -3.52,
+      "z": -0.1,
+      "width": 0.58,
+      "depth": 6.75
+    },
+    {
+      "x": -3.1,
+      "z": 2.7,
+      "width": 0.42,
+      "depth": 0.42
+    },
+    {
+      "x": -3.1,
+      "z": 0.55,
+      "width": 0.42,
+      "depth": 0.42
+    },
+    {
+      "x": -3.1,
+      "z": -1.7,
+      "width": 0.42,
+      "depth": 0.42
+    },
+    {
+      "x": -1.1,
+      "z": -4.52,
+      "width": 4.95,
+      "depth": 0.9
+    },
+    {
+      "x": -2.3,
+      "z": -3.46,
+      "width": 0.7,
+      "depth": 0.67
+    },
+    {
+      "x": -2.3,
+      "z": -2.65,
+      "width": 0.49,
+      "depth": 0.52
+    },
+    {
+      "x": 0.25,
+      "z": -3.46,
+      "width": 0.7,
+      "depth": 0.67
+    },
+    {
+      "x": 0.25,
+      "z": -2.65,
+      "width": 0.49,
+      "depth": 0.52
+    },
+    {
+      "x": -0.75,
+      "z": -0.7,
+      "width": 0.7,
+      "depth": 0.67
+    },
+    {
+      "x": -0.75,
+      "z": -0.029999999999999916,
+      "width": 0.49,
+      "depth": 0.52
+    },
+    {
+      "x": -0.75,
+      "z": -1.37,
+      "width": 0.49,
+      "depth": 0.52
+    },
+    {
+      "x": 2.25,
+      "z": -0.7,
+      "width": 1.16,
+      "depth": 5.75
+    },
+    {
+      "x": -2.95,
+      "z": 3.95,
+      "width": 0.76,
+      "depth": 0.49
+    },
+    {
+      "x": 2.9,
+      "z": 3.89,
+      "width": 0.76,
+      "depth": 0.49
+    }
+  ],
+  "collisionPolygons": [],
+  "interactions": [
+    {
+      "id": "cafe-weather",
+      "label": "창밖 날씨와 실내 비교하기",
+      "position": [
+        -2.55,
+        0,
+        -1.65
+      ],
+      "radius": 1.9,
+      "action": "cafe-weather"
+    },
+    {
+      "id": "cafe-rest",
+      "label": "쉬고 물 보충하기",
+      "position": [
+        -2.45,
+        0,
+        3.4
+      ],
+      "radius": 1.6,
+      "action": "cafe-rest"
+    },
+    {
+      "id": "cafe-exit",
+      "label": "명동 가로로 나가기",
+      "position": [
+        0,
+        0,
+        4.3
+      ],
+      "radius": 1.2,
+      "targetZone": "myeongdong",
+      "targetSpawn": "from-cafe"
+    }
+  ],
+  "shelters": [
+    {
+      "id": "cafe-interior",
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "width": 8,
+      "depth": 10.2,
+      "rainBlock": 1,
+      "windBlock": 1,
+      "shade": 1,
+      "indoors": true
+    }
+  ],
+  "viewpoints": [
+    {
+      "id": "interior",
+      "label": "입구에서",
+      "position": [
+        0.25,
+        1.65,
+        3.7
+      ],
+      "target": [
+        -0.25,
+        1.42,
+        -1.3
+      ]
+    },
+    {
+      "id": "counter",
+      "label": "주문대 앞",
+      "position": [
+        -0.05,
+        1.65,
+        2.7
+      ],
+      "target": [
+        2.5,
+        1.18,
+        -1.25
+      ]
+    },
+    {
+      "id": "window",
+      "label": "창가에서",
+      "position": [
+        1,
+        1.65,
+        -2.15
+      ],
+      "target": [
+        -3.2,
+        1.25,
+        1
+      ]
+    }
+  ],
+  "source": {
+    "type": "research-led fictional cafe",
+    "referenceLedger": "data/processed/korean-cafe-reference-ledger.json",
+    "dimensions": "authored room 7.8x10m; equipment sized against manufacturer data",
+    "visualReview": "v2 first proof, not user approved"
+  },
+  "lightmap": "/assets/life/public-spaces-v2/cafe-irradiance.png",
+  "views": [
+    {
+      "id": "interior",
+      "position": [
+        0,
+        1.45,
+        3.9
+      ],
+      "target": [
+        -1.7,
+        1.15,
+        -1.4
+      ],
+      "fov": 0.88
+    },
+    {
+      "id": "counter",
+      "position": [
+        0.25,
+        1.45,
+        1.5
+      ],
+      "target": [
+        2.25,
+        1.15,
+        -0.6
+      ],
+      "fov": 0.88
+    },
+    {
+      "id": "window",
+      "position": [
+        -2.5,
+        1.45,
+        -1.9
+      ],
+      "target": [
+        -7.5,
+        1.2,
+        -1.9
+      ],
+      "fov": 0.9
+    }
+  ],
+  "lights": [
+    {
+      "position": [
+        -1.6,
+        2.78,
+        -3.5
+      ],
+      "intensity": 2.5,
+      "color": [
+        1,
+        0.86,
+        0.69
+      ]
+    },
+    {
+      "position": [
+        2.2,
+        2.78,
+        0.7
+      ],
+      "intensity": 2.5,
+      "color": [
+        1,
+        0.86,
+        0.69
+      ]
+    },
+    {
+      "position": [
+        2.2,
+        2.78,
+        -1.75
+      ],
+      "intensity": 2.5,
+      "color": [
+        1,
+        0.86,
+        0.69
+      ]
+    }
+  ],
+  "interiorRevision": "cafe-public-spaces-v2",
+  "signs": [
+    {
+      "position": [
+        -9.671,
+        3.43,
+        -9
+      ],
+      "key": "life.md.shop.04",
+      "side": -1,
+      "width": 4.08,
+      "height": 0.56,
+      "color": "#f4ebd6",
+      "background": "#20272b",
+      "font": "sans",
+      "weight": 500
+    },
+    {
+      "position": [
+        -9.04,
+        5.0775,
+        -10.805
+      ],
+      "side": 0,
+      "key": "life.md.shop.04",
+      "width": 0.64,
+      "height": 1.49,
+      "color": "#f1e6d3",
+      "background": "#20272b",
+      "font": "sans"
+    },
+    {
+      "position": [
+        -8.94,
+        9,
+        -10.721999999999998
+      ],
+      "side": 0,
+      "key": "life.md.tenant.yeoul",
+      "width": 0.67,
+      "height": 2.34,
+      "color": "#f6eddb",
+      "background": "#642530",
+      "font": "sans"
+    },
+    {
+      "position": [
+        -9.774000000000001,
+        4.2,
+        -9
+      ],
+      "side": -1,
+      "key": "life.md.tenant.yeoul",
+      "width": 4.1499999999999995,
+      "height": 0.35,
+      "color": "#f4ebd6",
+      "background": "#642530",
+      "font": "sans",
+      "weight": 500
+    },
+    {
+      "position": [
+        -9.04,
+        5.0775,
+        -10.599
+      ],
+      "side": 0,
+      "key": "life.md.shop.04",
+      "width": 0.64,
+      "height": 1.49,
+      "color": "#f1e6d3",
+      "background": "#20272b",
+      "font": "sans"
+    },
+    {
+      "position": [
+        -8.94,
+        9,
+        -10.497999999999998
+      ],
+      "side": 0,
+      "key": "life.md.tenant.yeoul",
+      "width": 0.67,
+      "height": 2.34,
+      "color": "#f6eddb",
+      "background": "#642530",
+      "font": "sans"
+    },
+    {
+      "position": [
+        -9.671,
+        3.31,
+        -3
+      ],
+      "key": "life.md.shop.05",
+      "side": -1,
+      "width": 4.779999809265137,
+      "height": 0.7,
+      "color": "#f4ebd6",
+      "background": "#8b622a",
+      "font": "serif",
+      "weight": 650
+    },
+    {
+      "position": [
+        -9.671,
+        3.31,
+        3
+      ],
+      "key": "life.md.shop.06",
+      "side": -1,
+      "width": 4.279999809265137,
+      "height": 0.33,
+      "color": "#f4ebd6",
+      "background": "#244b7a",
+      "font": "sans",
+      "weight": 650
+    },
+    {
+      "position": [
+        -9.04,
+        5.2875,
+        1.1210000705719008
+      ],
+      "side": 0,
+      "key": "life.md.shop.06",
+      "width": 0.54,
+      "height": 2.09,
+      "color": "#f1e6d3",
+      "background": "#244b7a",
+      "font": "sans"
+    },
+    {
+      "position": [
+        -8.94,
+        6.3,
+        1.2080000667572026
+      ],
+      "side": 0,
+      "key": "life.md.tenant.goun",
+      "width": 0.67,
+      "height": 2.34,
+      "color": "#f6eddb",
+      "background": "#17392d",
+      "font": "sans"
+    },
+    {
+      "position": [
+        -9.774000000000001,
+        4.2,
+        3
+      ],
+      "side": -1,
+      "key": "life.md.tenant.goun",
+      "width": 4.349999809265136,
+      "height": 0.35,
+      "color": "#f4ebd6",
+      "background": "#17392d",
+      "font": "sans",
+      "weight": 650
+    },
+    {
+      "position": [
+        -9.04,
+        5.2875,
+        1.3270000705719003
+      ],
+      "side": 0,
+      "key": "life.md.shop.06",
+      "width": 0.54,
+      "height": 2.09,
+      "color": "#f1e6d3",
+      "background": "#244b7a",
+      "font": "sans"
+    },
+    {
+      "position": [
+        -8.94,
+        6.3,
+        1.4320000667572028
+      ],
+      "side": 0,
+      "key": "life.md.tenant.goun",
+      "width": 0.67,
+      "height": 2.34,
+      "color": "#f6eddb",
+      "background": "#17392d",
+      "font": "sans"
+    },
+    {
+      "position": [
+        -9.671,
+        3.31,
+        9
+      ],
+      "key": "life.md.shop.07",
+      "side": -1,
+      "width": 4.980000095367432,
+      "height": 0.7,
+      "color": "#f4ebd6",
+      "background": "#914a32",
+      "font": "serif",
+      "weight": 650
+    }
+  ],
+  "frontageBake": {
+    "texture": "/assets/life/myeongdong-street-v3/irradiance-clean.png",
+    "scale": 9
+  },
+  "streetFrontageRevision": "cafe-street-v4",
+  "seatingRevision": "window-aisle-v5",
+  "roomIndexLod": {
+    "sourceUrl": "/assets/life/cafe-seating-v5/cafe.glb",
+    "sourceSha256": "2f7a7ab0b34eede65ceac89d3f73d9c67ced9bf2c9bca0feee8f034b0ebf6ac7",
+    "cameraBounds": {
+      "min": [
+        -6,
+        0,
+        -6
+      ],
+      "max": [
+        6,
+        3.5,
+        6
+      ]
+    },
+    "parts": [
+      {
+        "name": "cafe_cement",
+        "originalIndices": 590214,
+        "reducedIndices": 119388
+      },
+      {
+        "name": "cafe_oakLight",
+        "originalIndices": 314964,
+        "reducedIndices": 210036
+      }
+    ],
+    "indexBuffer": {
+      "url": "/assets/life/cafe-seating-v5/cafe-room-lod-10928e6454c4.bin",
+      "sha256": "10928e6454c441aa2bfba137a7205953bfc3745ce313735481077cfcc6edd9cf",
+      "bytes": 334232,
+      "ranges": [
+        {
+          "level": 1,
+          "id": "cafe_cement",
+          "offset": 0,
+          "bytes": 122209,
+          "count": 119388
+        },
+        {
+          "level": 1,
+          "id": "cafe_oakLight",
+          "offset": 122209,
+          "bytes": 212023,
+          "count": 210036
+        }
+      ]
+    }
+  }
+}

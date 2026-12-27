@@ -1,0 +1,222 @@
+{
+  "id": "observatory",
+  "glb": "/assets/life/public-spaces-v2/observatory-delivery.glb",
+  "views": [
+    {
+      "id": "room",
+      "position": [
+        -0.6,
+        1.45,
+        -8.7
+      ],
+      "target": [
+        0,
+        0.5,
+        -18
+      ],
+      "fov": 0.86
+    },
+    {
+      "id": "down",
+      "position": [
+        0.45,
+        1.45,
+        -10.75
+      ],
+      "target": [
+        0.45,
+        -100,
+        -220
+      ],
+      "fov": 0.82
+    },
+    {
+      "id": "dusk",
+      "position": [
+        0.68,
+        1.45,
+        -10.2
+      ],
+      "target": [
+        -650,
+        -220,
+        -2300
+      ],
+      "fov": 0.8097835725701668
+    }
+  ],
+  "lights": [
+    {
+      "position": [
+        -2.8,
+        2.65,
+        -8.25
+      ],
+      "intensity": 1.6,
+      "color": [
+        1,
+        0.88,
+        0.72
+      ]
+    },
+    {
+      "position": [
+        2.8,
+        2.65,
+        -8.25
+      ],
+      "intensity": 1.6,
+      "color": [
+        1,
+        0.88,
+        0.72
+      ]
+    }
+  ],
+  "bounds": [
+    -4,
+    4,
+    -11.35,
+    -8
+  ],
+  "cityGlb": "/assets/life/seoul-north.glb",
+  "floorElevationM": 400,
+  "viewBearingDegrees": 0,
+  "lightmap": "/assets/life/public-spaces-v2/observatory-irradiance.png",
+  "interiorRevision": "observatory-public-spaces-v2",
+  "walkBounds": {
+    "minX": -3.7,
+    "maxX": 3.7,
+    "minZ": -11.05,
+    "maxZ": -8.1
+  },
+  "colliders": [
+    {
+      "x": 3.95,
+      "z": -9.8,
+      "width": 0.52,
+      "depth": 0.62
+    }
+  ],
+  "cityForestIndexLod": {
+    "sourceUrl": "/assets/life/seoul-north.glb",
+    "sourceSha256": "4e5bf737323f32308d436c2abc31a876d0edab26acc4e383ab5285579d6459cb",
+    "cameraBounds": {
+      "min": [
+        -64,
+        -32,
+        -64
+      ],
+      "max": [
+        64,
+        48,
+        64
+      ]
+    },
+    "parts": [
+      {
+        "name": "seoul-north_Forest0",
+        "originalIndices": 312024,
+        "reducedIndices": 186162
+      },
+      {
+        "name": "seoul-north_Forest1",
+        "originalIndices": 298728,
+        "reducedIndices": 180984
+      },
+      {
+        "name": "seoul-north_Forest2",
+        "originalIndices": 294024,
+        "reducedIndices": 179016
+      },
+      {
+        "name": "seoul-north_Forest3",
+        "originalIndices": 289128,
+        "reducedIndices": 172542
+      },
+      {
+        "name": "seoul-north_Forest4",
+        "originalIndices": 303408,
+        "reducedIndices": 181668
+      },
+      {
+        "name": "seoul-north_Forest5",
+        "originalIndices": 308736,
+        "reducedIndices": 184182
+      },
+      {
+        "name": "seoul-north_Forest6",
+        "originalIndices": 308856,
+        "reducedIndices": 186738
+      },
+      {
+        "name": "seoul-north_Forest7",
+        "originalIndices": 306408,
+        "reducedIndices": 182694
+      }
+    ],
+    "indexBuffer": {
+      "url": "/assets/life/observatory-forest-lod-ba60b855db1e.bin",
+      "sha256": "ba60b855db1e543093ee9b49c55bd4b6d4f26f799dfd5f201befd088751f9ade",
+      "bytes": 1468445,
+      "ranges": [
+        {
+          "level": 1,
+          "id": "seoul-north_Forest0",
+          "offset": 0,
+          "bytes": 188036,
+          "count": 186162
+        },
+        {
+          "level": 1,
+          "id": "seoul-north_Forest1",
+          "offset": 188036,
+          "bytes": 182761,
+          "count": 180984
+        },
+        {
+          "level": 1,
+          "id": "seoul-north_Forest2",
+          "offset": 370797,
+          "bytes": 180754,
+          "count": 179016
+        },
+        {
+          "level": 1,
+          "id": "seoul-north_Forest3",
+          "offset": 551551,
+          "bytes": 174250,
+          "count": 172542
+        },
+        {
+          "level": 1,
+          "id": "seoul-north_Forest4",
+          "offset": 725801,
+          "bytes": 183476,
+          "count": 181668
+        },
+        {
+          "level": 1,
+          "id": "seoul-north_Forest5",
+          "offset": 909277,
+          "bytes": 186034,
+          "count": 184182
+        },
+        {
+          "level": 1,
+          "id": "seoul-north_Forest6",
+          "offset": 1095311,
+          "bytes": 188574,
+          "count": 186738
+        },
+        {
+          "level": 1,
+          "id": "seoul-north_Forest7",
+          "offset": 1283885,
+          "bytes": 184560,
+          "count": 182694
+        }
+      ]
+    }
+  }
+}

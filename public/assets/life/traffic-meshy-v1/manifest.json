@@ -1,0 +1,50 @@
+[
+  {
+    "id": "audi",
+    "source": "Meshy_AI_Black_Audi_on_City_St_0917005119_texture.glb",
+    "sha256": "ce83ea656d04bdb94f58b371e02a6bb0d8d258952d4e790ae1f798c186ce1c89",
+    "length": 4.6,
+    "trianglesBefore": 4372,
+    "triangles": 4372,
+    "bytes": 181168,
+    "dimensions": [
+      2.353902578353882,
+      4.599999904632568,
+      1.7609351873397827
+    ],
+    "forwardBlender": "-Y",
+    "groundZ": 0
+  },
+  {
+    "id": "coupe",
+    "source": "Meshy_AI_a_car_0917005705_texture.glb",
+    "sha256": "20d3c112bf17b7b4c02a00becebeb62814f24cec974f6bd425409ba00d78e918",
+    "length": 4.55,
+    "trianglesBefore": 415553,
+    "triangles": 37949,
+    "bytes": 986064,
+    "dimensions": [
+      2.168820381164551,
+      4.549999713897705,
+      1.3656717538833618
+    ],
+    "forwardBlender": "-Y",
+    "groundZ": 0
+  },
+  {
+    "id": "jeep",
+    "source": "Meshy_AI_Black_Jeep_Wrangler_i_0917005642_texture.glb",
+    "sha256": "1e1c9e7899a63bc04b6923745b81a4cd59b735ce23febe6d122078ba5242206d",
+    "length": 4.5,
+    "trianglesBefore": 1705870,
+    "triangles": 317386,
+    "bytes": 5320692,
+    "dimensions": [
+      2.0820207595825195,
+      4.5,
+      2.0313024520874023
+    ],
+    "forwardBlender": "-Y",
+    "groundZ": 0
+  }
+]

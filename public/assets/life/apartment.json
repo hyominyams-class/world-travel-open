@@ -1,0 +1,207 @@
+{
+  "id": "apartment",
+  "glb": "/assets/life/architecture/apartment-context-7924bb0b4893.glb",
+  "floorY": 0.025,
+  "walkBounds": {
+    "minX": -3.49,
+    "maxX": 3.49,
+    "minZ": -3.88,
+    "maxZ": 3.88
+  },
+  "spawn": [
+    0.35,
+    1.475,
+    1.9
+  ],
+  "lookAt": [
+    -0.3,
+    1.1,
+    -3.4
+  ],
+  "meterPosition": [
+    -0.35,
+    0.955,
+    -3.28
+  ],
+  "windowPlaneZ": -4.06,
+  "windowWidth": 6.05,
+  "views": [
+    {
+      "id": "forecast",
+      "position": [
+        0.35,
+        1.475,
+        1.9
+      ],
+      "target": [
+        -0.3,
+        1.1,
+        -3.4
+      ]
+    },
+    {
+      "id": "pack",
+      "position": [
+        0.35,
+        1.475,
+        2.5
+      ],
+      "target": [
+        -1.76,
+        1.2,
+        4
+      ]
+    },
+    {
+      "id": "home",
+      "position": [
+        0.1,
+        1.475,
+        0.9
+      ],
+      "target": [
+        2.2,
+        1,
+        -1.3
+      ]
+    }
+  ],
+  "colliders": [
+    {
+      "x": -0.3,
+      "z": -3.43,
+      "width": 2.4,
+      "depth": 0.68
+    },
+    {
+      "x": -0.2,
+      "z": -2.76,
+      "width": 0.51,
+      "depth": 0.52
+    },
+    {
+      "x": 2.6,
+      "z": -1.3,
+      "width": 1.76,
+      "depth": 2.4
+    },
+    {
+      "x": 1.3,
+      "z": -2.05,
+      "width": 0.6,
+      "depth": 0.62
+    },
+    {
+      "x": -3.23,
+      "z": -1.38,
+      "width": 0.7,
+      "depth": 2.45
+    },
+    {
+      "x": -2.3,
+      "z": 1.95,
+      "width": 2.2,
+      "depth": 0.9
+    },
+    {
+      "x": -2.25,
+      "z": 0.49,
+      "width": 0.94,
+      "depth": 0.94
+    },
+    {
+      "x": 3.25,
+      "z": 2.34,
+      "width": 0.57,
+      "depth": 2.06
+    },
+    {
+      "x": -3.27,
+      "z": 3.16,
+      "width": 0.63,
+      "depth": 1.19
+    }
+  ],
+  "collisionPolygons": [],
+  "lights": [
+    {
+      "position": [
+        0,
+        2.92,
+        0
+      ],
+      "intensity": 6,
+      "color": [
+        1,
+        0.88,
+        0.73
+      ]
+    },
+    {
+      "position": [
+        -0.3,
+        2.8,
+        -3
+      ],
+      "intensity": 4,
+      "color": [
+        0.88,
+        0.94,
+        1
+      ]
+    },
+    {
+      "position": [
+        -2.3,
+        2.7,
+        1.9
+      ],
+      "intensity": 3,
+      "color": [
+        1,
+        0.86,
+        0.7
+      ]
+    }
+  ],
+  "source": {
+    "script": "tools/blender/build_third_person_apartment.py",
+    "editable": "assets-src/blender/life/apartment-third-person.blend",
+    "authoredDimensionsM": [
+      7.4,
+      8.2,
+      3.1
+    ],
+    "priorInteriorDimensionsM": [
+      3.5,
+      4,
+      2.3
+    ],
+    "scope": "Fictional walkable apartment; authored dimensions, not surveyed property",
+    "materials": "Existing ambientCG/Poly Haven CC0 source ledger; no new generated texture"
+  },
+  "architectureAssets": [
+    {
+      "id": "authored-residence-0",
+      "static": true,
+      "url": "/assets/life/architecture/residential-prototype-f39c2995a237.glb",
+      "bounds": [
+        -14.5,
+        -5.5,
+        -26,
+        -18
+      ],
+      "lodDistances": [
+        25,
+        140
+      ]
+    }
+  ],
+  "restExteriorLod": {
+    "sourceUrl": "/assets/life/architecture/apartment-context-7924bb0b4893.glb",
+    "sourceSha256": "7924bb0b4893f064c43b8fbe61758a25fa1d950fab14db590a3310c1a2def464",
+    "url": "/assets/life/architecture/apartment-visit-lod-bfbdea78e15e.glb",
+    "sha256": "bfbdea78e15e7413da90c13bf4fefeca4530d64f4ee9b2a679dee40adfbd5848",
+    "triangles": 77420
+  }
+}
